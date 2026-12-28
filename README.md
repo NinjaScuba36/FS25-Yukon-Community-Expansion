@@ -1,0 +1,33 @@
+# NinjaScuba — Yukon Valley Community Expansion
+
+An independently developed, free community expansion for Farming Simulator 25 and RGC's Yukon Valley 16x. The goal is a believable northern industrial town, with accessible deliveries, coherent production chains, and a small installation footprint.
+
+**Status: private development scaffold. No playable release yet.** No affiliation with or endorsement by RGC or GIANTS Software is implied. Mod for Farming Simulator.
+
+## Design direction
+
+- Distinct commercial, agricultural, forestry, industrial, energy and freight districts.
+- Preserve existing base-map businesses, field boundaries, transport corridors and the animal dealer yard.
+- Repave established streets, clear genuine collision conflicts, and restore purposeful vegetation and decor after validating access.
+- Side receiving yards for storefronts, rear receiving for military logistics, and large, accessible industrial delivery areas.
+- NPC/public commerce; current economy prices retained, missing prices addressed only after validation.
+- Optional interoperability with equipment and realism mods instead of requiring a personal mod collection.
+
+## Installation (planned, not yet available)
+
+1. Obtain the original [RGC Yukon Valley 16x map](https://realisticgamingcrew.itch.io/yukon-valley-16x) from its creator.
+2. Install the eventual community expansion ZIP and only its documented mandatory dependencies.
+3. Start a new career using the supported map version and enable the expansion and its required dependencies.
+
+No purchase, donation, or subscription will be required. The goal is fewer than ten required ZIPs including the map, ideally fewer. The dependency count remains unverified.
+
+## Development
+
+- `main`: stable release baseline; no playable release yet.
+- `develop`: integration work.
+- `experimental`: isolated experiments.
+- `release-candidate`: tested candidate builds.
+
+Read [development workflow](docs/DEVELOPMENT.md), [release checklist](docs/RELEASE_CHECKLIST.md), [design brief](design/TOWN_PLAN.md), and [dependency manifest](manifests/dependencies.json) before contributing.
+
+Player saves, logs, third-party mods, unpublished asset files, credentials and personal paths must not be committed. Do not repackage an existing mod or map without authorization. See [credits](CREDITS.md) and [rights policy](LICENSE.md).

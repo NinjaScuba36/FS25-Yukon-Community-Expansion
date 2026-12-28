@@ -1,0 +1,10 @@
+name: Validate project manifest
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/validate_manifest.py

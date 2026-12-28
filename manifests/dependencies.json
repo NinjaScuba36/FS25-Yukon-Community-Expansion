@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "project": "FS25-Yukon-Community-Expansion",
+  "status": "AUDIT_PENDING",
+  "target": {"game": "Farming Simulator 25", "platform": "PC", "max_required_zip_goal": 9},
+  "baseline_map": {"name": "RGC Yukon Valley 16x", "id_hint": "RGC_Yukon_Valley", "source_url": "https://realisticgamingcrew.itch.io/yukon-valley-16x", "version": null, "distribution": "DOWNLOAD_FROM_CREATOR", "redistribution_permission": "UNVERIFIED"},
+  "candidate_core": ["Townworks", "Northern Industries", "NPC Buyers", "Economy", "Industrial Contracts", "Mining Water", "Road Infrastructure", "World Obstacles"],
+  "candidate_optional_compatibility": ["Advanced Damage System", "Extended Vehicle Maintenance", "Road on Mud", "Smart Crane Attachments", "Equipment Lighting", "Container Logistics"],
+  "dependencies": [],
+  "dependency_record_required_fields": ["mod_id", "version", "author", "source_url", "classification", "required_by", "asset_references", "permission_status", "evidence", "test_status"],
+  "allowed_classifications": ["CORE_INTEGRATED", "REQUIRED_EXTERNAL", "OPTIONAL_COMPATIBILITY", "PERSONAL_GAMEPLAY_ONLY", "UNUSED", "PERMISSION_REQUIRED"],
+  "verified_required_zip_count": null,
+  "public_release_approved": false
+}

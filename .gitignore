@@ -1,0 +1,32 @@
+# No game archives, saves, personal diagnostics or third-party content
+*.zip
+*.bak
+*.bak[0-9]*
+*.log
+*.cache
+*.tmp
+*.i3d.shapes
+*.dds
+*.grle
+*.gdm
+*.pdf
+*.webp
+*.png
+*.jpg
+*.jpeg
+*.exe
+*.dll
+.env
+.env.*
+*credentials*
+*token*
+**/savegame[0-9]*/
+**/savegameBackup/
+**/mods/
+**/third-party/
+**/private/
+**/local/
+__pycache__/
+.DS_Store
+Thumbs.db
+# Deliberate, rights-cleared original assets can be added with a reviewed exception.
