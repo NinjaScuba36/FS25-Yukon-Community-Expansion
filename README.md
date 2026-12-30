@@ -30,4 +30,4 @@ No purchase, donation, or subscription will be required. The goal is fewer than 
 
 Read [development workflow](docs/DEVELOPMENT.md), [release checklist](docs/RELEASE_CHECKLIST.md), [design brief](design/TOWN_PLAN.md), and [dependency manifest](manifests/dependencies.json) before contributing.
 
-Player saves, logs, third-party mods, unpublished asset files, credentials and personal paths must not be committed. Do not repackage an existing mod or map without authorization. See [credits](CREDITS.md) and [rights policy](LICENSE.md).
+Logs, third-party mods, unpublished asset files and credentials must not be committed. Player saves stay out too, with one exception the owner asked for: Save 10 "Yukon Recovery" and the original Yukon mods on branch `save10-yukon-recovery` (see [saves/README.md](saves/README.md) and [the required mod list](manifests/SAVE10_REQUIRED_MODS.md)). Do not repackage an existing mod or map without authorization. See [credits](CREDITS.md) and [rights policy](LICENSE.md).

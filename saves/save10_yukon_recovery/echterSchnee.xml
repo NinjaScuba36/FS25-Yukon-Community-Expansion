@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<echterSchnee freshSnowTotal="0.279735">
+    <water>
+        <puddle x="-1124.276245" y="23.875486" z="-60.925308" liters="0.428186" sealed="false"/>
+        <puddle x="-1420.325195" y="9.914397" z="-1562.049194" liters="3.723273" sealed="false"/>
+        <puddle x="-1353.941406" y="23.898832" z="67.381691" liters="0.521398" sealed="false"/>
+        <puddle x="-1356.892212" y="23.898834" z="56.133202" liters="0.275140" sealed="false"/>
+        <puddle x="-1366.880371" y="23.898832" z="45.908031" liters="1.214077" sealed="false"/>
+        <puddle x="-1331.851074" y="23.898834" z="101.402298" liters="27.777580" sealed="false"/>
+        <puddle x="-1326.156250" y="23.898832" z="94.224846" liters="8.900211" sealed="false"/>
+    </water>
+</echterSchnee>

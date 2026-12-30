@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<rm_RlSettings version="1">
+    <foodScale value="2"/>
+    <accidentsChance value="11"/>
+    <useCustomAnimals value="1"/>
+    <mapCountry value="default"/>
+    <dealerQuality value="2"/>
+    <maxDealerAnimals value="4"/>
+    <maxNumMessages value="5"/>
+    <diseaseDifficulty value="3"/>
+    <sortByGenetics value="1"/>
+    <geneticsPosition value="1"/>
+    <geneticsDisplay value="1"/>
+    <messageSummary value="1"/>
+    <deathEnabled value="2"/>
+</rm_RlSettings>

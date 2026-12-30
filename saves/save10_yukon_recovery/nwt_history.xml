@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<history>
+    <farm/>
+    <farm>
+        <day/>
+        <day/>
+        <day/>
+        <day/>
+        <day/>
+        <day/>
+        <day/>
+        <day>
+            <total farmId="1" dayId="7" periodId="7" dayInPeriod="1" year="1" category="total" amount="26950804.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="8" periodId="7" dayInPeriod="2" year="1" category="total" amount="24653246.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="9" periodId="7" dayInPeriod="3" year="1" category="total" amount="32935850.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="10" periodId="8" dayInPeriod="1" year="1" category="total" amount="45148884.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="11" periodId="8" dayInPeriod="2" year="1" category="total" amount="415894400.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="12" periodId="8" dayInPeriod="3" year="1" category="total" amount="448822336.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="13" periodId="9" dayInPeriod="1" year="1" category="total" amount="448341952.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="14" periodId="9" dayInPeriod="2" year="1" category="total" amount="446655456.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="15" periodId="9" dayInPeriod="3" year="1" category="total" amount="446959264.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="16" periodId="10" dayInPeriod="1" year="1" category="total" amount="442817120.000000"/>
+        </day>
+        <day>
+            <total farmId="1" dayId="17" periodId="10" dayInPeriod="2" year="1" category="total" amount="428944160.000000"/>
+        </day>
+    </farm>
+</history>

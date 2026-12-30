@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<easyDevControls buildId="1.200000" version="1.2.0.1" type="GIANTS MODHUB">
+    <settings>
+        <setting name="openMenuKeyVisible" boolValue="false"/>
+        <setting name="hudVisibilityKeyVisible" boolValue="false"/>
+        <setting name="runSpeedKeyVisible" boolValue="false"/>
+        <setting name="superStrengthKeyVisible" boolValue="false"/>
+        <setting name="extraTimeScales" boolValue="false"/>
+        <setting name="hudVisibilityKey" boolValue="true"/>
+        <setting name="showBaleLocations" boolValue="false"/>
+        <setting name="showPalletLocations" boolValue="false"/>
+        <setting name="superStrengthKey" boolValue="false"/>
+        <setting name="jumpDelayIndex" intValue="1"/>
+        <setting name="jumpHeightIndex" intValue="1"/>
+        <setting name="runSpeedIndex" intValue="15"/>
+        <setting name="runSpeedState" boolValue="true"/>
+        <setting name="runSpeedKey" boolValue="true"/>
+    </settings>
+</easyDevControls>
