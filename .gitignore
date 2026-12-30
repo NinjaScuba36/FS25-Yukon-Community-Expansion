@@ -30,3 +30,11 @@ __pycache__/
 .DS_Store
 Thumbs.db
 # Deliberate, rights-cleared original assets can be added with a reviewed exception.
+
+# --- Exception (owner request 2026-12-29, branch save10-yukon-recovery) ---
+# The owner's Save 10 "Yukon Recovery" and the original Yukon mods are stored on purpose.
+# Third-party mods and the map are still never committed.
+!saves/save10_yukon_recovery/
+!saves/save10_yukon_recovery/**
+!yukon-mods/
+!yukon-mods/*.zip

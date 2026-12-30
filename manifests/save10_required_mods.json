@@ -1,0 +1,1442 @@
+{
+ "save": "savegame10 \"Yukon Recovery\"",
+ "generated": "2026-12-29",
+ "required": [
+  {
+   "mod": "FNG_MiningAssets",
+   "title": "FNG Mining Assets",
+   "version": "1.3.0.0",
+   "size_mb": 86.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 9 placeables"
+  },
+  {
+   "mod": "FS25_83_GoldProduction",
+   "title": "Gold Mining",
+   "version": "1.0.0.1",
+   "size_mb": 106.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_AdditionalFilltypes",
+   "title": "Additional Filltypes",
+   "version": "1.1.2.1",
+   "size_mb": 26.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_americanFarmBuildings",
+   "title": "American Farm Buildings",
+   "version": "1.0.0.0",
+   "size_mb": 35.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 10 placeables"
+  },
+  {
+   "mod": "FS25_ASM_DynamicCrushableRocksPack",
+   "title": "Dynamic Crushable Rocks Pack",
+   "version": "1.0.0.1",
+   "size_mb": 18.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 307 vehicles/objects"
+  },
+  {
+   "mod": "FS25_BasicProduction_Pack",
+   "title": "Basic Production-Pack",
+   "version": "1.0.0.4",
+   "size_mb": 26.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 4 placeables"
+  },
+  {
+   "mod": "FS25_BGA_Construction_Kit",
+   "title": "BGA Construction Set",
+   "version": "1.0.1.1",
+   "size_mb": 60.9,
+   "source": "download from the author / ModHub",
+   "why": "save contains 5 placeables"
+  },
+  {
+   "mod": "FS25_BigRedWashplant",
+   "title": "Big Red Washplant",
+   "version": "1.0.3.0",
+   "size_mb": 7.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FS25_biomassHeatingPlant",
+   "title": "Biomass Heating Plant",
+   "version": "1.0.0.1",
+   "size_mb": 0.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_centralEthanol",
+   "title": "Central Ethanol And Feed",
+   "version": "1.0.0.2",
+   "size_mb": 31.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_ChocolateMuesliFactory",
+   "title": "Chocolate Cereal Factory",
+   "version": "1.0.0.1",
+   "size_mb": 3.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Coal_Factory",
+   "title": "Coal Factory",
+   "version": "1.0.0.0",
+   "size_mb": 20.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_compostProduction",
+   "title": "Compost Production Pack",
+   "version": "1.3.0.1",
+   "size_mb": 36.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_ConstructiblesTwister",
+   "title": "Constructible Twister",
+   "version": "1.0.0.0",
+   "size_mb": null,
+   "source": "download from the author / ModHub",
+   "why": "save contains 18 placeables"
+  },
+  {
+   "mod": "FS25_cornProductionPack",
+   "title": "Corn Production Pack",
+   "version": "1.1.0.0",
+   "size_mb": 103.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_CrudeOilProduction",
+   "title": "Crude Oil Production",
+   "version": "1.1.0.0",
+   "size_mb": 63.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 5 placeables"
+  },
+  {
+   "mod": "FS25_crusher",
+   "title": "Future Tech Production",
+   "version": "2.2.0.0",
+   "size_mb": 70.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 10 placeables"
+  },
+  {
+   "mod": "FS25_DF_EcoDriveFactory_M54",
+   "title": "Eco Drive-In Factory M54",
+   "version": "1.1.0.0",
+   "size_mb": 19.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_DF_Oil_Powerplant",
+   "title": "DF Oil Powerplant",
+   "version": "1.2.0.0",
+   "size_mb": 7.9,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_DieselProduction",
+   "title": "Diesel Production Pack",
+   "version": "1.1.0.0",
+   "size_mb": 9.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_DoubleTroubleWashplant",
+   "title": "Double Trouble Washplant",
+   "version": "1.0.2.0",
+   "size_mb": 6.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FS25_electricChargeStation",
+   "title": "Wind Turbine Charging Station",
+   "version": "0.9.5.0",
+   "size_mb": 0.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_EmptyPalletProduction",
+   "title": "Empty Pallets Production",
+   "version": "1.0.0.0",
+   "size_mb": 7.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Fed_Produktions_Pack",
+   "title": "Fed Production Pack",
+   "version": "3.2.1.0",
+   "size_mb": 1583.9,
+   "source": "download from the author / ModHub",
+   "why": "save contains 47 placeables; lot 47 outpost uses 3.3.0.0 building files (installed copy is 3.2.1.0 - update if island buildings are missing)"
+  },
+  {
+   "mod": "FS25_FishFarming",
+   "title": "Fish Farming",
+   "version": "1.0.0.1",
+   "size_mb": 13.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_fishFoodProduction",
+   "title": "Fish Food Production",
+   "version": "1.0.0.0",
+   "size_mb": 4.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_FlashlightsHandsFree",
+   "title": "Flashlights. Hands-Free",
+   "version": "1.0.0.0",
+   "size_mb": 1.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 hand tools"
+  },
+  {
+   "mod": "FS25_ForestrySellPoint",
+   "title": "Forestry Sell Point",
+   "version": "1.0.0.0",
+   "size_mb": 4.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Goldcrest_Decoration_Pack",
+   "title": "Goldcrest Decoration Pack",
+   "version": "1.0.0.1",
+   "size_mb": 73.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_GrappleYarder",
+   "title": "Grapple Yarder",
+   "version": "1.0.0.0",
+   "size_mb": 24.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_GravelProduction",
+   "title": "Gravel Factory",
+   "version": "1.0.0.0",
+   "size_mb": 3.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_Greenhouse_With_Canned_Packaged_Foods_Production",
+   "title": "Greenhouse With Canned Packaged Foods Production",
+   "version": "1.0.0.1",
+   "size_mb": 7.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_groundwaterPump_V1_1",
+   "title": "Groundwater Pump",
+   "version": "1.1.0.0",
+   "size_mb": 2.8,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Hopper_Mining",
+   "title": "Mining Hopper with Auto Conveyor",
+   "version": "1.0.0.0",
+   "size_mb": 11.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_IceDealer",
+   "title": "Icecream Factory",
+   "version": "1.0.0.0",
+   "size_mb": 5.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Impex_Hannibal_T50_MY18",
+   "title": "Impex Hannibal T50 MY 2018",
+   "version": "1.0.0.0",
+   "size_mb": 19.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_Komatsu_HM300_Pack",
+   "title": "HM300 Articulated Truck Pack",
+   "version": "1.0.0.0",
+   "size_mb": 88.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_Komatsu_WA500",
+   "title": "Komatsu WA500",
+   "version": "1.0.0.0",
+   "size_mb": 60.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FS25_LeLachat_cheese_production",
+   "title": "Le Lachat Production",
+   "version": "1.0.0.0",
+   "size_mb": 28.9,
+   "source": "download from the author / ModHub",
+   "why": "save contains 4 placeables"
+  },
+  {
+   "mod": "FS25_LiebherrSC350T",
+   "title": "Liebherr SC350T",
+   "version": "1.0.0.0",
+   "size_mb": 19.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_LimeFactory",
+   "title": "Lime Factory",
+   "version": "1.0.0.0",
+   "size_mb": 3.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_LiquidManureDryer",
+   "title": "LiquidManureDryer",
+   "version": "1.0.0.2",
+   "size_mb": 13.8,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_liquidstation",
+   "title": "Liquidstation",
+   "version": "1.0.0.0",
+   "size_mb": 9.8,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Lizard_F28X_Forwarder",
+   "title": "Lizard F28X Forwarder",
+   "version": "1.0.0.5",
+   "size_mb": 37.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 3 vehicles/objects"
+  },
+  {
+   "mod": "FS25_LizardLogGrapplePack",
+   "title": "Lizard Log Grapple Pack",
+   "version": "1.0.0.0",
+   "size_mb": 2.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_MaltBullesFactory",
+   "title": "Malt Beverage Factory",
+   "version": "1.0.0.0",
+   "size_mb": 18.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_MapsSupplementaryPackage",
+   "title": "Maps Supplementary Package",
+   "version": "1.3.0.0",
+   "size_mb": 762.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_megaWashPlant",
+   "title": "Mega Wash Plant",
+   "version": "1.0.0.0",
+   "size_mb": 8.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_MidwestShouse",
+   "title": "American Midwest Shouse",
+   "version": "1.1.0.0",
+   "size_mb": 28.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_moreFlours",
+   "title": "More Flours",
+   "version": "1.1.0.0",
+   "size_mb": 0.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_Niges_Coastal_Log_Ship",
+   "title": "Nige&apos;s Coastal Log Ship",
+   "version": "0.1.0.11",
+   "size_mb": 6.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_OilFactory",
+   "title": "Oil And Diesel Production Plant",
+   "version": "1.0.0.2",
+   "size_mb": 6.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_oliveOilPress",
+   "title": "Olive Oil Press",
+   "version": "1.0.0.0",
+   "size_mb": 6.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Pallegney_Buildings_Pack",
+   "title": "Pallegney Buildings Pack",
+   "version": "1.2.0.0",
+   "size_mb": 89.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Portable_Construction_Signs",
+   "title": "Portable Construction/Emergency Sign",
+   "version": "1.0.0.1",
+   "size_mb": 5.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 6 vehicles/objects"
+  },
+  {
+   "mod": "FS25_ProductionContainer",
+   "title": "Yukon Cargo Container Terminal",
+   "version": "2.0.0.0",
+   "size_mb": 29.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_ProductionPointFirewood",
+   "title": "Firewood Production",
+   "version": "1.0.2.0",
+   "size_mb": 16.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_ProspectorBucketDredge",
+   "title": "Prospector 30 Bucket Dredge",
+   "version": "0.3.3.0",
+   "size_mb": 14.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_ProspectorDredge",
+   "title": "Prospector Suction Dredge",
+   "version": "0.9.6.0",
+   "size_mb": 5.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_refinedwoodchips",
+   "title": "Refined Wood Chips, Sawdust Factory And Fuel Production Pack",
+   "version": "1.0.0.3",
+   "size_mb": 13.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_RH_StoneQuarry",
+   "title": "Debris Crusher",
+   "version": "1.0.0.0",
+   "size_mb": 1.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_RiverBelle",
+   "title": "River Belle",
+   "version": "1.0.1.10",
+   "size_mb": 40.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_RoadSafetyPack",
+   "title": "Road Safety Pack",
+   "version": "1.1.0.0",
+   "size_mb": null,
+   "source": "download from the author / ModHub",
+   "why": "save contains 136 vehicles/objects"
+  },
+  {
+   "mod": "FS25_RoxanneWashplant",
+   "title": "Roxanne Washplant",
+   "version": "1.0.2.0",
+   "size_mb": 7.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FS25_saltProduction",
+   "title": "Salt Production",
+   "version": "1.0.0.0",
+   "size_mb": 57.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 3 placeables"
+  },
+  {
+   "mod": "FS25_SawyersPride",
+   "title": "Sawyer\u2019s Pride",
+   "version": "1.0.0.13",
+   "size_mb": 42.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_seedProductionPlant",
+   "title": "Seed Production Plant",
+   "version": "1.0.0.0",
+   "size_mb": 10.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_sellEverything",
+   "title": "Sell Everything",
+   "version": "1.0.0.2",
+   "size_mb": 1.8,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_SnowMelter",
+   "title": "Snow Melter",
+   "version": "1.0.0.0",
+   "size_mb": 2.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_SodFarming",
+   "title": "Sod Farming Pack - Yukon Turf",
+   "version": "1.2.1.1",
+   "size_mb": 280.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_soybean_oil_Factory",
+   "title": "Soybean Oil Factory",
+   "version": "1.0.0.1",
+   "size_mb": 8.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FS25_steelMill",
+   "title": "Steel Mill Complex",
+   "version": "1.0.0.47",
+   "size_mb": 40.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_stihlMS661C",
+   "title": "STIHL MS 661C",
+   "version": "1.0.0.0",
+   "size_mb": 9.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 hand tools"
+  },
+  {
+   "mod": "FS25_SunflowerBoutique",
+   "title": "Sunflower Boutique",
+   "version": "1.0.0.2",
+   "size_mb": 6.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_supermarketproductions",
+   "title": "Supermarket Productions",
+   "version": "1.2.0.2",
+   "size_mb": 75.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 14 placeables"
+  },
+  {
+   "mod": "FS25_SwitchbackGypsumQuarry",
+   "title": "Switchback Gypsum Quarry",
+   "version": "0.11.27.1",
+   "size_mb": 102.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables, 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_TerraCat_Scania_P_Service",
+   "title": "Terra Cat Scania P Service",
+   "version": "0.1.0.8",
+   "size_mb": 242.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_timberproTF840B",
+   "title": "Timberpro TF840-B",
+   "version": "1.0.0.0",
+   "size_mb": 44.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_TMR_Wooden_Mixing_Station",
+   "title": "TMR Wooden Mixing Station",
+   "version": "1.0.0.0",
+   "size_mb": 3.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_townproductions",
+   "title": "Town Productions",
+   "version": "1.1.0.0",
+   "size_mb": 135.9,
+   "source": "download from the author / ModHub",
+   "why": "save contains 10 placeables"
+  },
+  {
+   "mod": "FS25_TPA_Production_Pack",
+   "title": "TPA Production Pack",
+   "version": "1.0.0.0",
+   "size_mb": 30.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_UndergroundStoragePack",
+   "title": "Underfloor Storage For Bulk Materials Or Liquids",
+   "version": "1.0.1.0",
+   "size_mb": 17.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Volvo_Cranes",
+   "title": "Volvo Cranes SMV 4531 TC5",
+   "version": "1.0.0.0",
+   "size_mb": 36.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FS25_WarningSigns",
+   "title": "Traffic Warning Signs",
+   "version": "1.0.0.0",
+   "size_mb": 2.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 10 placeables"
+  },
+  {
+   "mod": "FS25_waterProduction_Pack",
+   "title": "Lizard Production, Hops-Yard And Store Pack",
+   "version": "1.0.0.0",
+   "size_mb": 116.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_weighing_Station_Large",
+   "title": "Weighing Station Large",
+   "version": "1.0.0.0",
+   "size_mb": 0.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_woodchipFactory",
+   "title": "Woodchip Factory",
+   "version": "1.0.0.0",
+   "size_mb": 1.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_WoodchipProduction",
+   "title": "Woodchip Production",
+   "version": "1.0.0.0",
+   "size_mb": 18.1,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_Woodchips_Processing",
+   "title": "Woodchips Processing Factory",
+   "version": "1.0.0.1",
+   "size_mb": 7.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_WoodChipSawmill",
+   "title": "OLD SAWMILL - Woodchips Production",
+   "version": "1.0.0.2",
+   "size_mb": 34.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_woodchipStorageDF",
+   "title": "Woodchips Storage",
+   "version": "1.0.0.0",
+   "size_mb": 7.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_woolAndCottonProcessing",
+   "title": "Wool And Cotton Processing",
+   "version": "1.0.0.0",
+   "size_mb": 34.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_YukonNorthernIndustries",
+   "title": "Yukon Northern Industries",
+   "version": "2.2.0.0",
+   "size_mb": 58.2,
+   "source": "local build with third-party assets - not uploaded (rights not cleared)",
+   "why": "save contains 18 placeables"
+  },
+  {
+   "mod": "FS25_YukonOutpost",
+   "title": "Yukon Outpost Prices",
+   "version": "1.0.0.0",
+   "size_mb": null,
+   "source": "in this repo (yukon-mods/)",
+   "why": "lot 47 top prices"
+  },
+  {
+   "mod": "FS25_YukonProductionLimit",
+   "title": "Yukon Production Limit",
+   "version": "1.0.1.0",
+   "size_mb": null,
+   "source": "in this repo (yukon-mods/)",
+   "why": "raises production cap 120->200 (save has >120 points)"
+  },
+  {
+   "mod": "FS25_YukonRockCrusher",
+   "title": "Yukon Rock Crusher and Mineral Separator",
+   "version": "1.0.0.1",
+   "size_mb": 4.4,
+   "source": "local build with third-party assets - not uploaded (rights not cleared)",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FS25_YukonSalvageYard",
+   "title": "Yukon Salvage Yard",
+   "version": "1.1.7.0",
+   "size_mb": null,
+   "source": "in this repo (yukon-mods/)",
+   "why": "salvage machines for sale, shop report"
+  },
+  {
+   "mod": "FS25_YukonTownworks",
+   "title": "Yukon Townworks",
+   "version": "2.5.9.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "town clearing, road paint, island roads"
+  },
+  {
+   "mod": "FS25_YukonWindfall",
+   "title": "Yukon Windfall",
+   "version": "2.7.2.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "storm logs, lot 27 grove, island logs"
+  },
+  {
+   "mod": "FS25_ZYX_CrushableLimestones",
+   "title": "Limestone Rocks",
+   "version": "1.0.0.1",
+   "size_mb": 12.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 346 placeables"
+  },
+  {
+   "mod": "FSM_CAT_349NG_FS25",
+   "title": "CAT 349 Excavator",
+   "version": "1.0.0.0",
+   "size_mb": 86.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 4 vehicles/objects"
+  },
+  {
+   "mod": "FSM_CrushableObjects_FS25",
+   "title": "Destructable Objects FSM",
+   "version": "1.0.0.1",
+   "size_mb": 0.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 26 placeables"
+  },
+  {
+   "mod": "FSM_Komatsu_575D_FS25",
+   "title": "Komatsu 575D",
+   "version": "1.0.0.0",
+   "size_mb": 39.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_830E_AC_FS25",
+   "title": "Komatsu 830E AC",
+   "version": "1.0.0.0",
+   "size_mb": 73.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_BR350_FS25",
+   "title": "Komatsu BR 350JG",
+   "version": "1.0.0.0",
+   "size_mb": 17.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_D155AXi_FS25",
+   "title": "Komatsu D155AXi Dozer",
+   "version": "1.0.0.0",
+   "size_mb": 44.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 4 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_D355C_FS25",
+   "title": "Komatsu D355C Dozer",
+   "version": "1.0.0.0",
+   "size_mb": 27.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_D375A_FS25",
+   "title": "Komatsu D375A Dozer",
+   "version": "1.0.0.0",
+   "size_mb": 37.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_GD655_FS25",
+   "title": "Komatsu GD 655",
+   "version": "1.0.0.0",
+   "size_mb": 30.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_HD605_Pack_FS25",
+   "title": "Komatsu HD605",
+   "version": "1.0.0.0",
+   "size_mb": 122.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_PC800_FS25",
+   "title": "Komatsu PC800 Excavator",
+   "version": "1.0.0.0",
+   "size_mb": 27.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_PC_8000_FS25",
+   "title": "Komatsu PC 8000",
+   "version": "1.0.0.0",
+   "size_mb": 40.7,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_WA1200_FS25",
+   "title": "Komatsu WA 1200",
+   "version": "1.0.0.0",
+   "size_mb": 88.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Komatsu_WA900A_FS25",
+   "title": "Komatsu WA900",
+   "version": "1.0.0.0",
+   "size_mb": 24.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Machinery_Sheds_FS25",
+   "title": "Machinery Shed Hangar",
+   "version": "1.0.0.0",
+   "size_mb": 33.5,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FSM_Material_Barge_FS25",
+   "title": "Material Barge",
+   "version": "1.0.0.0",
+   "size_mb": 9.0,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Placeable_Mining_Decorations_FS25",
+   "title": "Placeable Mining Decorations",
+   "version": "1.0.0.0",
+   "size_mb": 3.9,
+   "source": "download from the author / ModHub",
+   "why": "save contains 7 placeables"
+  },
+  {
+   "mod": "FSM_RecyclingFacilities_FS25",
+   "title": "Recycling Facilities",
+   "version": "1.0.0.0",
+   "size_mb": 12.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 placeables"
+  },
+  {
+   "mod": "FSM_RGC_Crushers_FS25",
+   "title": "FSM Single Line Crushers For RGC",
+   "version": "1.0.0.0",
+   "size_mb": 57.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 3 vehicles/objects"
+  },
+  {
+   "mod": "FSM_SeillingPoints_For_RGC_FS25",
+   "title": "Mining Selling Points For RGC",
+   "version": "1.0.0.0",
+   "size_mb": 0.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "FSM_Terex_Finlay_Crusher_Double_FS25",
+   "title": "Terex Finlay C 1540",
+   "version": "1.0.0.0",
+   "size_mb": 43.2,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FSM_Terex_Finlay_Screen_FS25",
+   "title": "Terex Finlay Power Screen",
+   "version": "1.0.0.0",
+   "size_mb": 41.6,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "FSM_TerexFinlay_ConeCrusher_Single_FS25",
+   "title": "Terex Finlay C 1540",
+   "version": "1.0.0.0",
+   "size_mb": 39.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 2 vehicles/objects"
+  },
+  {
+   "mod": "HS25_USSignPack",
+   "title": "HS - US Sign Pack",
+   "version": "1.0.0.0",
+   "size_mb": null,
+   "source": "download from the author / ModHub",
+   "why": "save contains 27 placeables"
+  },
+  {
+   "mod": "pdlc_highlandsFishingPack",
+   "title": "Highlands Fishing Expansion",
+   "version": "1.6.0.0",
+   "size_mb": null,
+   "source": "DLC (GIANTS store)",
+   "why": "save contains 1 placeables"
+  },
+  {
+   "mod": "RGC_FS25_EDITS",
+   "title": "RGC FS25 Edits",
+   "version": "1.0.0.1",
+   "size_mb": 5.9,
+   "source": "download from the author / ModHub",
+   "why": "save contains 6 placeables, 1 vehicles/objects"
+  },
+  {
+   "mod": "RGC_MarinePack",
+   "title": "RGC Marine Pack",
+   "version": "2.0.0.2",
+   "size_mb": 44.3,
+   "source": "download from the author / ModHub",
+   "why": "save contains 3 vehicles/objects"
+  },
+  {
+   "mod": "RGC_Productions",
+   "title": "RGC Productions",
+   "version": "1.0.0.3",
+   "size_mb": 392.4,
+   "source": "download from the author / ModHub",
+   "why": "save contains 4 placeables"
+  },
+  {
+   "mod": "RGC_Yukon_Valley",
+   "title": "Yukon Valley",
+   "version": "1.1.0.1",
+   "size_mb": 598.4,
+   "source": "https://realisticgamingcrew.itch.io/yukon-valley-16x",
+   "why": "the map; save contains 15 placeables, 16 vehicles/objects"
+  }
+ ],
+ "recommended_gameplay": [
+  {
+   "mod": "FS25_0_TerraFarm",
+   "title": "TerraFarm",
+   "version": "1.6.5.0",
+   "size_mb": 0.5,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (terraFarm)"
+  },
+  {
+   "mod": "FS25_0_TerraFarmMachines4MR",
+   "title": "TerraFarm - Machines Addon",
+   "version": "1.0.0.2",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (terraFarm)"
+  },
+  {
+   "mod": "FS25_AdvancedDamageSystem",
+   "title": "Advanced Damage System - Yukon battery display",
+   "version": "0.12.2.9",
+   "size_mb": 186.6,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (ads)"
+  },
+  {
+   "mod": "FS25_Courseplay",
+   "title": "CoursePlay",
+   "version": "8.2.0.1",
+   "size_mb": 4.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (Courseplay)"
+  },
+  {
+   "mod": "FS25_EasyDevControls",
+   "title": "Easy Development Controls",
+   "version": "1.2.0.1",
+   "size_mb": 0.5,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (easyDevControls)"
+  },
+  {
+   "mod": "FS25_EchterSchnee",
+   "title": "Real Snow - Vehicles, Tyres &amp; Implements",
+   "version": "1.0.0.1",
+   "size_mb": 0.2,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (echterSchnee)"
+  },
+  {
+   "mod": "FS25_EconomicInflation",
+   "title": "Economic Inflation System",
+   "version": "2.0.0.0",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (FS25_EconomicInflation)"
+  },
+  {
+   "mod": "FS25_EverythingConstructable",
+   "title": "Everything Constructable",
+   "version": "1.0.0.3",
+   "size_mb": null,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (EverythingConstructable)"
+  },
+  {
+   "mod": "FS25_ExtendedVehicleMaintenance",
+   "title": "Extended Vehicle Maintenance",
+   "version": "1.0.2.0",
+   "size_mb": 0.2,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (evm)"
+  },
+  {
+   "mod": "FS25_FactoryContracts",
+   "title": "GN Realism - Factory Contracts",
+   "version": "1.2.0.1",
+   "size_mb": 8.0,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (FactoryContracts)"
+  },
+  {
+   "mod": "FS25_FactoryUpgradeMP_60x",
+   "title": "Upgrade Your Factory MP 60x",
+   "version": "1.0.0.0",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (FactoryUpgradeMP)"
+  },
+  {
+   "mod": "FS25_Fresh",
+   "title": "Fresh",
+   "version": "1.1.0.1",
+   "size_mb": 0.4,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (rm_Fresh)"
+  },
+  {
+   "mod": "FS25_LongerLastingMud",
+   "title": "Longer Lasting Mud",
+   "version": "1.0.0.1",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (longer_lasting_mud)"
+  },
+  {
+   "mod": "FS25_maintenanceProduction",
+   "title": "Maintenance Production",
+   "version": "2.0.0.0",
+   "size_mb": 5.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (evm)"
+  },
+  {
+   "mod": "FS25_MudOnRoad",
+   "title": "Mud On Road",
+   "version": "2.8.2.0",
+   "size_mb": 5.3,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (longer_lasting_mud)"
+  },
+  {
+   "mod": "FS25_MudSystemPhysics",
+   "title": "Mud System Physics",
+   "version": "1.4.6.0",
+   "size_mb": 3.0,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (longer_lasting_mud, mudSystem)"
+  },
+  {
+   "mod": "FS25_Overburden",
+   "title": "Overburden",
+   "version": "1.1.0.0",
+   "size_mb": 3.4,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (overburdenMines)"
+  },
+  {
+   "mod": "FS25_PalletDegradation",
+   "title": "Storage Overhaul: Pallet Degradation System",
+   "version": "1.2.0.0",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (PalletDegradation)"
+  },
+  {
+   "mod": "FS25_ProductionControl",
+   "title": "Production Control",
+   "version": "1.0.0.2",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (ProductionControl)"
+  },
+  {
+   "mod": "FS25_Puncture",
+   "title": "Punctured Tires",
+   "version": "1.0.1.0",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (FS25_Puncture)"
+  },
+  {
+   "mod": "FS25_RandomWorldEvents",
+   "title": "Random World Events",
+   "version": "2.3.0.0",
+   "size_mb": 0.4,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (FS25_RandomWorldEvents)"
+  },
+  {
+   "mod": "FS25_RealisticLivestockRM",
+   "title": "Realistic Livestock - Ritter version",
+   "version": "1.5.0.0",
+   "size_mb": 34.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (rm_Rl)"
+  },
+  {
+   "mod": "FS25_RealSnow",
+   "title": "Real Snow",
+   "version": "1.0.0.0",
+   "size_mb": null,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (realSnow)"
+  },
+  {
+   "mod": "FS25_RedTape",
+   "title": "Red Tape",
+   "version": "1.0.3.0",
+   "size_mb": 0.3,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (RedTape)"
+  },
+  {
+   "mod": "FS25_SeasonalMilkProduction",
+   "title": "Seasonal Milk Production",
+   "version": "1.0.0.1",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (seasonalMilk)"
+  },
+  {
+   "mod": "FS25_SeasonalWoolProduction",
+   "title": "Seasonal Wool Production",
+   "version": "1.0.0.2",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (seasonalWool)"
+  },
+  {
+   "mod": "FS25_SecheresseIrrigation",
+   "title": "Drought and irrigation",
+   "version": "1.9.0.0",
+   "size_mb": 1.9,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (secheresse)"
+  },
+  {
+   "mod": "FS25_SlurryPipeSystem",
+   "title": "Slurry Pipe System",
+   "version": "1.0.2.3",
+   "size_mb": 193.0,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (FS25_SlurryPipeSystem)"
+  },
+  {
+   "mod": "FS25_SnowContracts",
+   "title": "Snow Contracts",
+   "version": "1.1.0.0",
+   "size_mb": 0.1,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (SnowContracts)"
+  },
+  {
+   "mod": "FS25_StaraTornado1300",
+   "title": "STARA TORNADO 1300",
+   "version": "1.0.0.0",
+   "size_mb": 4.3,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (TornadoDestruction)"
+  },
+  {
+   "mod": "FS25_TaxMod",
+   "title": "Tax Mod",
+   "version": "1.2.1.0",
+   "size_mb": 0.2,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (FS25_TaxMod)"
+  },
+  {
+   "mod": "FS25_Tornado_600_MD",
+   "title": "Stara Tornado 600 MD",
+   "version": "1.0.0.0",
+   "size_mb": 2.7,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (TornadoDestruction)"
+  },
+  {
+   "mod": "FS25_TornadoPhysics",
+   "title": "Tornado Physics",
+   "version": "4.0.0.0",
+   "size_mb": 0.9,
+   "source": "download from the author / ModHub",
+   "why": "this save keeps settings for it (TornadoDestruction)"
+  },
+  {
+   "mod": "pdlc_skyAgriculturePack",
+   "title": "SKY Agriculture Pack",
+   "version": "1.2.0.0",
+   "size_mb": null,
+   "source": "DLC (GIANTS store)",
+   "why": "this save keeps settings for it (aeroSpray)"
+  }
+ ],
+ "optional_yukon": [
+  {
+   "mod": "FS25_Yukon848Lift25MPH",
+   "title": "Yukon 848L-II Lift and 25 MPH",
+   "version": "1.0.0.0",
+   "size_mb": 0.1,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonCAT25MPH",
+   "title": "Yukon CAT D8T 25 MPH",
+   "version": "1.0.0.0",
+   "size_mb": 0.1,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonCityMapBranding",
+   "title": "Yukon City - Original Map Signage",
+   "version": "1.0.0.0",
+   "size_mb": 0.3,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonCortevaWater",
+   "title": "Corteva Water Irrigation",
+   "version": "1.0.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load (needs FS25_Corteva_Circular_Pivot_Irrigation, FS25_SecheresseIrrigation)"
+  },
+  {
+   "mod": "FS25_YukonExcavators25MPH",
+   "title": "Yukon Excavators 25 MPH",
+   "version": "1.0.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonForestryCutting",
+   "title": "Yukon Forestry Cutting",
+   "version": "1.2.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonGoldMinerals",
+   "title": "Yukon Gold Minerals - Existing Mining Integration",
+   "version": "1.0.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load (needs FS25_YukonNorthernIndustries)"
+  },
+  {
+   "mod": "FS25_YukonGroundFillExpansion",
+   "title": "Yukon Ground Fill Expansion",
+   "version": "1.0.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonMiningWater",
+   "title": "Yukon Mining Water Lines",
+   "version": "1.1.0.0",
+   "size_mb": 0.1,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonNorthDivide",
+   "title": "Yukon North Divide - Road Recovery",
+   "version": "1.0.1.0",
+   "size_mb": 0.1,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonNPCBuyers",
+   "title": "Yukon NPC Buyers",
+   "version": "1.2.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonReinkeWater",
+   "title": "Reinke Water Irrigation",
+   "version": "1.0.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load (needs FS25_Reinke_irrigation_system, FS25_SecheresseIrrigation)"
+  },
+  {
+   "mod": "FS25_YukonSprayerWater",
+   "title": "Yukon Sprayer Water",
+   "version": "1.0.2.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load (needs RGC_Yukon_Valley, FS25_SecheresseIrrigation)"
+  },
+  {
+   "mod": "FS25_YukonUSDisplay",
+   "title": "Yukon US Display",
+   "version": "1.1.0.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonValleyEconomy",
+   "title": "Yukon Valley Economy",
+   "version": "1.0.2.0",
+   "size_mb": 0.0,
+   "source": "in this repo (yukon-mods/)",
+   "why": "Yukon helper; not needed for the save to load"
+  },
+  {
+   "mod": "FS25_YukonWetScreen",
+   "title": "Klondike S7 Wet Screen",
+   "version": "1.0.0.0",
+   "size_mb": 4.3,
+   "source": "local build with third-party assets - not uploaded (rights not cleared)",
+   "why": "Yukon helper; not needed for the save to load"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<slurryPipeSystem selectedColorIndex="1" realismEnabled="true" ibcPersistWhenEmpty="false" tubPersistWhenEmpty="false" featureThicknessFlow="true" featureBlockages="true" featureLengthFalloff="true" featureChemMixing="false" featureChemRatio="9" featureChemRinses="3" featureWashoutValveManual="false" shearBoltEnabled="true" physicalPipesEnabled="true" pipeModeChosen="true" hoseDirtEnabled="true" hoseDirtSpeed="1.000000" spillEnabled="false" poolModelVersion="2" hudEnabled="true" hudImage="true" hudFill="true" hudCrust="true" hudThick="true" hudRisk="true" hudPump="true" hudScale="1.000000">
+    <chemMix>
+        <vehicle uniqueId="vehicle8dabe8b020a5103a1536702612919063" type="LIQUIDLIME" chemL="7506.500977" waterL="67558.507812" mixL="75065.007812" washing="false" dirtyWith="" residue="0.000000" rinsesDone="0" phase="0" washMaxL="0.000000" rinseTarget="false" poorRinse="false" contamType="" contamLevel="0.000000"/>
+    </chemMix>
+</slurryPipeSystem>

@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<productionPoints>
+  <production uniqueId="placeable5bfb9c9cd815db4b3085217f99174bc1">
+    <product productivity="100" id="WHISKEYFACTORY"/>
+  </production>
+  <production uniqueId="placeable1b5f2bcc7c4e608482dcb4f22ddb7e93">
+    <product productivity="100" id="fuelproduction"/>
+    <product productivity="100" id="fuelproduction2"/>
+  </production>
+  <production uniqueId="placeable15c820c05c1575cf933497285833ed44">
+    <product productivity="100" id="woodStorage01"/>
+  </production>
+  <production uniqueId="placeable045961247f45f12452122d5b0232790e">
+    <product productivity="100" id="Trommel Static"/>
+  </production>
+  <production uniqueId="placeable47f11a396d850a4ca00aee24a17c9b54">
+    <product productivity="100" id="firewood"/>
+  </production>
+  <production uniqueId="placeableaac042b10df86f1ee8e7c0aa32724f34">
+    <product productivity="100" id="GOLDSMELTER"/>
+  </production>
+  <production uniqueId="placeable87eaa5b987caaba2bca2fcad51b43c29">
+    <product productivity="100" id="STEELPRODUCTION"/>
+    <product productivity="100" id="PIPEPRODUCTION"/>
+  </production>
+  <production uniqueId="placeableec0ee6359672cc03610bb38503828056">
+    <product productivity="100" id="washKimberlite"/>
+  </production>
+  <production uniqueId="yukonTrade05">
+    <product productivity="100" id="flourWheat"/>
+    <product productivity="100" id="flourBarley"/>
+    <product productivity="100" id="flourOat"/>
+    <product productivity="100" id="flourSorghum"/>
+    <product productivity="100" id="flourRiceLongGrain"/>
+    <product productivity="100" id="flourRice"/>
+    <product productivity="100" id="flourMaize"/>
+    <product productivity="100" id="flourSoy"/>
+    <product productivity="100" id="flourPeas"/>
+  </production>
+  <production uniqueId="yukonTrade10">
+    <product productivity="100" id="fish"/>
+  </production>
+  <production uniqueId="yukonTrade16">
+    <product productivity="100" id="butter_milk"/>
+  </production>
+  <production uniqueId="yukonTrade17">
+    <product productivity="100" id="lachatmoule"/>
+  </production>
+  <production uniqueId="yukonSite007">
+    <product productivity="100" id="wood_woodchips"/>
+    <product productivity="100" id="refinedwoodchips"/>
+  </production>
+  <production uniqueId="yukonSite009">
+    <product productivity="100" id="strawEnergy"/>
+    <product productivity="100" id="woodchipEnergy"/>
+    <product productivity="100" id="methaneEnergy"/>
+  </production>
+  <production uniqueId="placeable425451947efd3efd24c4c83267a9df43">
+    <product productivity="100" id="boards"/>
+    <product productivity="100" id="planks"/>
+    <product productivity="100" id="woodBeam"/>
+    <product productivity="100" id="prefabWall"/>
+  </production>
+  <production uniqueId="yukonSite048">
+    <product productivity="100" id="polishDiamonds"/>
+  </production>
+  <production uniqueId="yukonSite053">
+    <product productivity="100" id="mixed_gravel"/>
+    <product productivity="100" id="sorted_gravel"/>
+    <product productivity="100" id="fine_gravel"/>
+    <product productivity="100" id="sand"/>
+  </production>
+  <production uniqueId="yukonTown5_08">
+    <product productivity="100" id="farmerlelachat"/>
+  </production>
+  <production uniqueId="placeable121533cd9ffc909e5c67b221d2b63289">
+    <product productivity="100" id="furnitureWood"/>
+    <product productivity="100" id="furnitureBoards"/>
+    <product productivity="100" id="furniturePlanks"/>
+  </production>
+  <production uniqueId="placeableaea134409b3f3311b0478f6971646307">
+    <product productivity="100" id="parafine"/>
+    <product productivity="100" id="kerosine"/>
+    <product productivity="100" id="motorOil"/>
+    <product productivity="100" id="bearingGrease"/>
+    <product productivity="100" id="diesel"/>
+    <product productivity="100" id="gasoline"/>
+    <product productivity="100" id="lpg"/>
+  </production>
+  <production uniqueId="placeable298088d32cde21991fa7d4ba7854fec2">
+    <product productivity="100" id="agua"/>
+  </production>
+  <production uniqueId="placeable1df8c2bfd181c83cfb729fd2152eddfe">
+    <product productivity="100" id="crushStone"/>
+    <product productivity="100" id="washRock"/>
+    <product productivity="100" id="limestone"/>
+    <product productivity="100" id="mixed"/>
+    <product productivity="100" id="tumbled"/>
+    <product productivity="100" id="pay"/>
+    <product productivity="100" id="dirt"/>
+    <product productivity="100" id="fine"/>
+    <product productivity="100" id="sand"/>
+    <product productivity="100" id="gypsumRock"/>
+    <product productivity="100" id="gypsumMix"/>
+    <product productivity="100" id="gypsumFines"/>
+    <product productivity="100" id="roadStone"/>
+  </production>
+  <production uniqueId="placeable7d27e8a1766c179fd2773cfb48791326">
+    <product productivity="100" id="CONCRETEFACTORY"/>
+  </production>
+  <production uniqueId="placeabled02656d5286f6a6c94e60f76649fcf25">
+    <product productivity="100" id="TMR"/>
+  </production>
+  <production uniqueId="placeableb02f55e14cfd632168cf3fcbae7a7b6c">
+    <product productivity="100" id="refineConcentrate"/>
+  </production>
+  <production uniqueId="placeable440754f35c2b6ed8baf714ed74afdd6b">
+    <product productivity="100" id="cementBags"/>
+    <product productivity="100" id="roofPlate"/>
+    <product productivity="100" id="cementBrick"/>
+  </production>
+  <production uniqueId="placeable5f5bf21812a50b77d2687e52ee5caf15">
+    <product productivity="100" id="washSilverOre"/>
+  </production>
+  <production uniqueId="placeablef4f57f268ea43b3231056c6db448b235">
+    <product productivity="100" id="washPaydirt"/>
+  </production>
+  <production uniqueId="yukonTrade13">
+    <product productivity="100" id="light"/>
+    <product productivity="100" id="amber"/>
+  </production>
+  <production uniqueId="yukonSite021">
+    <product productivity="100" id="SEEDS"/>
+    <product productivity="100" id="SEEDS2"/>
+    <product productivity="100" id="SEEDS3"/>
+  </production>
+  <production uniqueId="yukonSite023">
+    <product productivity="100" id="biogasSilage750kW"/>
+    <product productivity="100" id="biogasLiquidManure750kW"/>
+    <product productivity="100" id="biogasManure750kW"/>
+    <product productivity="100" id="biogasSugarbeetCut750kW"/>
+  </production>
+  <production uniqueId="yukonSite027">
+    <product productivity="100" id="VITAPLUS"/>
+    <product productivity="100" id="VITAPLUS2"/>
+    <product productivity="100" id="VITAPLUS3"/>
+    <product productivity="100" id="VITAPLUS4"/>
+    <product productivity="100" id="VITAPLUS5"/>
+    <product productivity="100" id="VITAPLUS6"/>
+  </production>
+  <production uniqueId="yukonSite030">
+    <product productivity="100" id="FertilizerFactory"/>
+    <product productivity="100" id="LimestoneFactory2"/>
+    <product productivity="100" id="FertilizerFactory3"/>
+    <product productivity="100" id="FertilizerFactory4"/>
+    <product productivity="100" id="FertilizerFactory5"/>
+    <product productivity="100" id="FertilizerFactory6"/>
+    <product productivity="100" id="LiquidManureDistribution"/>
+  </production>
+  <production uniqueId="yukonSite035">
+    <product productivity="100" id="petroleum"/>
+  </production>
+  <production uniqueId="yukonSite043">
+    <product productivity="100" id="moltenMetalWithScrap"/>
+    <product productivity="100" id="moltenMetalOreOnly"/>
+  </production>
+  <production uniqueId="yukonSite044">
+    <product productivity="100" id="smeltAlumina"/>
+  </production>
+  <production uniqueId="yukonSite045">
+    <product productivity="100" id="refineBauxite"/>
+  </production>
+  <production uniqueId="yukonSite046">
+    <product productivity="100" id="rollAluminum"/>
+  </production>
+  <production uniqueId="yukonSite049">
+    <product productivity="100" id="smeltSilver"/>
+  </production>
+  <production uniqueId="yukonTown5_15">
+    <product productivity="100" id="factorybakery_2"/>
+    <product productivity="100" id="factorybakery_3"/>
+    <product productivity="100" id="factorybakery_4"/>
+    <product productivity="100" id="factorybakery_5"/>
+    <product productivity="100" id="factorybakery_6"/>
+    <product productivity="100" id="bread"/>
+  </production>
+  <production uniqueId="yukonSite5_05">
+    <product productivity="100" id="IRONPROCESSOR"/>
+    <product productivity="100" id="LIMEPROCESSOR"/>
+  </production>
+  <production uniqueId="yukonSite5_10">
+    <product productivity="100" id="saltmarshSmall"/>
+  </production>
+  <production uniqueId="yukonTrade11">
+    <product productivity="100" id="coinsupermarket4"/>
+    <product productivity="100" id="factoryfresh"/>
+    <product productivity="100" id="factorygrocery"/>
+    <product productivity="100" id="coinsupermarket7"/>
+    <product productivity="100" id="coinsupermarket8"/>
+    <product productivity="100" id="coinsupermarket9"/>
+    <product productivity="100" id="coinsupermarket10"/>
+    <product productivity="100" id="coinsupermarket11"/>
+    <product productivity="100" id="coinsupermarket12"/>
+    <product productivity="100" id="coinsupermarket13"/>
+    <product productivity="100" id="coinsupermarket14"/>
+    <product productivity="100" id="coinsupermarket15"/>
+    <product productivity="100" id="coinsupermarket16"/>
+  </production>
+  <production uniqueId="yukonTown5_18">
+    <product productivity="100" id="coinsupermarket"/>
+    <product productivity="100" id="coinsupermarket2"/>
+    <product productivity="100" id="coinsupermarket3"/>
+    <product productivity="100" id="coinsupermarket4"/>
+  </production>
+  <production uniqueId="yukonTown14_02">
+    <product productivity="100" id="coinsupermarket4"/>
+    <product productivity="100" id="factoryfresh"/>
+    <product productivity="100" id="factorygrocery"/>
+    <product productivity="100" id="coinsupermarket7"/>
+    <product productivity="100" id="coinsupermarket8"/>
+    <product productivity="100" id="coinsupermarket9"/>
+    <product productivity="100" id="coinsupermarket10"/>
+    <product productivity="100" id="coinsupermarket11"/>
+    <product productivity="100" id="coinsupermarket12"/>
+    <product productivity="100" id="coinsupermarket13"/>
+    <product productivity="100" id="coinsupermarket14"/>
+    <product productivity="100" id="coinsupermarket15"/>
+    <product productivity="100" id="coinsupermarket16"/>
+  </production>
+  <production uniqueId="placeableb8a6b97ea559b620ea93240092432fe2">
+    <product productivity="100" id="gems0"/>
+  </production>
+  <production uniqueId="placeable2747f8910be044900956338e016da5a1">
+    <product productivity="100" id="iron0"/>
+    <product productivity="100" id="iron1"/>
+    <product productivity="100" id="iron3"/>
+  </production>
+  <production uniqueId="placeableb2e280034e7765b1c9088b4fb13f5cde">
+    <product productivity="100" id="ore0"/>
+    <product productivity="100" id="ore1"/>
+    <product productivity="100" id="ore2"/>
+    <product productivity="100" id="ore3"/>
+  </production>
+  <production uniqueId="yukonTrade15">
+    <product productivity="100" id="fishfoodWheat"/>
+    <product productivity="100" id="fishfoodOat"/>
+    <product productivity="100" id="fishfoodSorghum"/>
+  </production>
+  <production uniqueId="yukonTown5_09">
+    <product productivity="100" id="olive_oil"/>
+    <product productivity="100" id="TAPENADE"/>
+  </production>
+  <production uniqueId="yukonSite036">
+    <product productivity="100" id="oilPlant_canola"/>
+    <product productivity="100" id="oilPlant_sunflower"/>
+    <product productivity="100" id="oilPlant_corn"/>
+    <product productivity="100" id="oilPlant_olive"/>
+    <product productivity="100" id="oilPlant_rice"/>
+    <product productivity="100" id="oilPlant_diesel"/>
+    <product productivity="100" id="oilPlant_ethanol"/>
+    <product productivity="100" id="oilPlant_methane"/>
+  </production>
+  <production uniqueId="placeable19279f7b2636268864b7f24c8e9ad67d">
+    <product productivity="100" id="snowWaterConverter"/>
+  </production>
+  <production uniqueId="placeable1549c59365e0c8fd14fcdf1dfd177b98">
+    <product productivity="100" id="crushRock"/>
+    <product productivity="100" id="stoneGravel"/>
+    <product productivity="100" id="sortMix"/>
+    <product productivity="100" id="screenFines"/>
+  </production>
+  <production uniqueId="yukonSite003">
+    <product productivity="100" id="fireLogs"/>
+    <product productivity="100" id="mdfBoards"/>
+    <product productivity="100" id="osbBoards"/>
+    <product productivity="100" id="naturalWoodMulch"/>
+    <product productivity="100" id="darkBrownWoodMulch"/>
+    <product productivity="100" id="redWoodMulch"/>
+    <product productivity="100" id="smokerPellets"/>
+    <product productivity="100" id="wood"/>
+  </production>
+  <production uniqueId="yukonSite020">
+    <product productivity="100" id="kompost1"/>
+    <product productivity="100" id="kompost2"/>
+    <product productivity="100" id="kompost3"/>
+  </production>
+  <production uniqueId="yukonSite5_02">
+    <product productivity="100" id="factorynonfood_1"/>
+    <product productivity="100" id="fabric_wool"/>
+    <product productivity="100" id="fabric_cotton"/>
+    <product productivity="100" id="clothes"/>
+    <product productivity="100" id="ropePalletWool"/>
+    <product productivity="100" id="ropePalletCotton"/>
+    <product productivity="100" id="paperRoll"/>
+    <product productivity="100" id="furnitureWood"/>
+    <product productivity="100" id="furnitureBoards"/>
+    <product productivity="100" id="furniturePlanks"/>
+  </production>
+  <production uniqueId="yukonSite5_04">
+    <product productivity="100" id="RiverSand Trommel"/>
+  </production>
+  <production uniqueId="placeableac0673a9d8686333e472de895ec26b72">
+    <product productivity="100" id="Siliconproduction"/>
+    <product productivity="100" id="Goldproduction"/>
+    <product productivity="100" id="Copperproduction"/>
+  </production>
+  <production uniqueId="placeable06b0028a24d6b85f7e7a2508f6ede904">
+    <product productivity="100" id="metal"/>
+    <product productivity="100" id="metalrefined"/>
+  </production>
+  <production uniqueId="placeable3ab3c6fe092305c371d75dc7962fa58e">
+    <product productivity="100" id="hammerproduction"/>
+    <product productivity="100" id="Premium  hammerproduction"/>
+    <product productivity="100" id="shovelproduction"/>
+    <product productivity="100" id="Premium  shovelproduction"/>
+    <product productivity="100" id="spadeproduction"/>
+    <product productivity="100" id="Premium  spadeproduction"/>
+  </production>
+  <production uniqueId="yukonTown5_14">
+    <product productivity="100" id="fabric_wool"/>
+    <product productivity="100" id="fabric_cotton"/>
+  </production>
+  <production uniqueId="placeable4d6a586d2eb383e65da2155b2eafffb5">
+    <product productivity="100" id="Semiconductor"/>
+  </production>
+  <production uniqueId="yukonSite024">
+    <product productivity="100" id="MineralFeed1"/>
+    <product productivity="100" id="MineralFeed2"/>
+    <product productivity="100" id="futtermischung1"/>
+    <product productivity="100" id="futtermischung2"/>
+    <product productivity="100" id="pigFood1"/>
+    <product productivity="100" id="pigFood2"/>
+  </production>
+  <production uniqueId="yukonSite033">
+    <product productivity="100" id="DIESEL"/>
+  </production>
+  <production uniqueId="placeable276330d7e88d152626691952a61d924e">
+    <product productivity="100" id="gamingPC"/>
+    <product productivity="100" id="graphicsCards"/>
+  </production>
+  <production uniqueId="placeablee6ced7d05f6c1175e6e050a4360cd83d">
+    <product productivity="100" id="Circuitboard Production"/>
+    <product productivity="100" id="Caseparts Production"/>
+  </production>
+  <production uniqueId="placeable3b1a2b62c1329722b4b4d9621927f6cc">
+    <product productivity="100" id="preservedFoodCarrots"/>
+    <product productivity="100" id="preservedFoodParsnip"/>
+    <product productivity="100" id="preservedFoodBeetRoot"/>
+    <product productivity="100" id="preservedFoodCannedPea"/>
+    <product productivity="100" id="preservedFoodSpinachBags"/>
+    <product productivity="100" id="preservedFoodRiceBags"/>
+    <product productivity="100" id="preservedFoodRiceBoxes"/>
+    <product productivity="100" id="preservedFoodjarredGreenbean"/>
+    <product productivity="100" id="preservedFoodFermentedNapaCabbage"/>
+    <product productivity="100" id="noodleSoupFlour"/>
+    <product productivity="100" id="noodleSoupRiceFlour"/>
+    <product productivity="100" id="riceRollsRiceLongGrain"/>
+    <product productivity="100" id="riceRollsRice"/>
+  </production>
+  <production uniqueId="yukonTown5_11">
+    <product productivity="100" id="factorybiscuit_2"/>
+    <product productivity="100" id="factorybiscuit_3"/>
+    <product productivity="100" id="factorybiscuit_4"/>
+    <product productivity="100" id="factorybiscuit_5"/>
+    <product productivity="100" id="factorybiscuit_6"/>
+  </production>
+  <production uniqueId="yukonTrade01">
+    <product productivity="100" id="butter_milk"/>
+    <product productivity="100" id="butter_goatMilk"/>
+    <product productivity="100" id="butter_buffaloMilk"/>
+    <product productivity="100" id="cheese"/>
+    <product productivity="100" id="goatcheese"/>
+    <product productivity="100" id="buffalomozzarella"/>
+    <product productivity="100" id="chocolate"/>
+    <product productivity="100" id="milkBottled"/>
+    <product productivity="100" id="goatmilkBottled"/>
+    <product productivity="100" id="buffalomilkBottled"/>
+  </production>
+  <production uniqueId="yukonTrade02">
+    <product productivity="100" id="bread"/>
+    <product productivity="100" id="breadRiceFlour"/>
+    <product productivity="100" id="cake"/>
+    <product productivity="100" id="cakeRiceFlour"/>
+  </production>
+  <production uniqueId="yukonTrade04">
+    <product productivity="100" id="tomato"/>
+    <product productivity="100" id="lettuce"/>
+    <product productivity="100" id="strawberry"/>
+    <product productivity="100" id="springOnion"/>
+    <product productivity="100" id="napaCabbage"/>
+    <product productivity="100" id="chilli"/>
+    <product productivity="100" id="garlic"/>
+    <product productivity="100" id="CARROT"/>
+    <product productivity="100" id="PARSNIP"/>
+    <product productivity="100" id="BEETROOT"/>
+    <product productivity="100" id="peas"/>
+    <product productivity="100" id="greenBean"/>
+    <product productivity="100" id="Spinach"/>
+    <product productivity="100" id="preservedFoodCarrots"/>
+    <product productivity="100" id="preservedFoodParsnip"/>
+    <product productivity="100" id="preservedFoodBeetRoot"/>
+    <product productivity="100" id="preservedFoodCannedPea"/>
+    <product productivity="100" id="preservedFoodSpinachBags"/>
+    <product productivity="100" id="preservedFoodRiceBags"/>
+    <product productivity="100" id="preservedFoodRiceBoxes"/>
+    <product productivity="100" id="preservedFoodjarredGreenbean"/>
+    <product productivity="100" id="preservedFoodFermentedNapaCabbage"/>
+    <product productivity="100" id="noodleSoupFlour"/>
+    <product productivity="100" id="noodleSoupRiceFlour"/>
+    <product productivity="100" id="riceRollsRiceLongGrain"/>
+    <product productivity="100" id="riceRollsRice"/>
+  </production>
+  <production uniqueId="yukonTrade07">
+    <product productivity="100" id="clothes"/>
+  </production>
+  <production uniqueId="yukonTrade08">
+    <product productivity="100" id="cereal_chocolate"/>
+  </production>
+  <production uniqueId="yukonTown5_12">
+    <product productivity="100" id="factorycereal_2"/>
+    <product productivity="100" id="factorycereal_3"/>
+    <product productivity="100" id="factorycereal_4"/>
+    <product productivity="100" id="factorycereal_5"/>
+    <product productivity="100" id="factorycereal_6"/>
+  </production>
+  <production uniqueId="yukonTrade14">
+    <product productivity="100" id="asiantakeaway_coins1"/>
+    <product productivity="100" id="asiantakeaway_coins2"/>
+    <product productivity="100" id="asiantakeaway_coins3"/>
+    <product productivity="100" id="asiantakeaway_coins4"/>
+    <product productivity="100" id="asiantakeaway_coins5"/>
+    <product productivity="100" id="asiantakeaway_coins6"/>
+    <product productivity="100" id="asiantakeaway_coins7"/>
+  </production>
+  <production uniqueId="yukonTrade18">
+    <product productivity="100" id="cafe_coins1"/>
+    <product productivity="100" id="cafe_coins2"/>
+    <product productivity="100" id="cafe_coins3"/>
+    <product productivity="100" id="cafe_coins4"/>
+    <product productivity="100" id="cafe_coins5"/>
+    <product productivity="100" id="cafe_coins6"/>
+    <product productivity="100" id="cafe_coins7"/>
+  </production>
+  <production uniqueId="yukonSite002">
+    <product productivity="100" id="boards"/>
+    <product productivity="100" id="planks"/>
+    <product productivity="100" id="woodBeam"/>
+    <product productivity="100" id="cartonRoll"/>
+    <product productivity="100" id="paperRoll"/>
+  </production>
+  <production uniqueId="yukonSite004">
+    <product productivity="100" id="furnitureWood"/>
+    <product productivity="100" id="furnitureBoards"/>
+    <product productivity="100" id="furniturePlanks"/>
+    <product productivity="100" id="emptyPallets"/>
+    <product productivity="100" id="emptyPallets2"/>
+    <product productivity="100" id="emptyPallets3"/>
+  </production>
+  <production uniqueId="yukonSite005">
+    <product productivity="100" id="woodchips"/>
+  </production>
+  <production uniqueId="yukonSite008">
+    <product productivity="100" id="Charcoal"/>
+  </production>
+  <production uniqueId="yukonSite019">
+    <product productivity="100" id="Duenger1"/>
+    <product productivity="100" id="Duenger2"/>
+    <product productivity="100" id="Duenger3"/>
+    <product productivity="100" id="FluessigDuenger1"/>
+    <product productivity="100" id="FluessigDuenger2"/>
+    <product productivity="100" id="Siliermittel1"/>
+  </production>
+  <production uniqueId="yukonSite022">
+    <product productivity="100" id="compost01"/>
+    <product productivity="100" id="compost02"/>
+  </production>
+  <production uniqueId="yukonSite037">
+    <product productivity="100" id="sunflower_oil"/>
+    <product productivity="100" id="canola_oil"/>
+    <product productivity="100" id="olive_oil"/>
+    <product productivity="100" id="rice_oil_longGrainRice"/>
+    <product productivity="100" id="rice_oil_rice"/>
+  </production>
+  <production uniqueId="yukonSite047">
+    <product productivity="100" id="lime"/>
+  </production>
+  <production uniqueId="yukonSite5_08">
+    <product productivity="100" id="raisins"/>
+    <product productivity="100" id="grapejuice"/>
+  </production>
+  <production uniqueId="yukonSite054">
+    <product productivity="100" id="coal"/>
+  </production>
+  <production uniqueId="yukonSite055">
+    <product productivity="100" id="roadsaltProduction"/>
+  </production>
+  <production uniqueId="yukonTown5_01">
+    <product productivity="100" id="soupCansMixed"/>
+    <product productivity="100" id="soupCansCarrots"/>
+    <product productivity="100" id="soupCansParsnip"/>
+    <product productivity="100" id="soupCansBeetroot"/>
+    <product productivity="100" id="soupCansPotato"/>
+    <product productivity="100" id="coffeeYogurtSugar"/>
+    <product productivity="100" id="coffeeYogurt"/>
+  </production>
+  <production uniqueId="yukonTown5_02">
+    <product productivity="100" id="factorycreamery_1"/>
+    <product productivity="100" id="factorycreamery_2"/>
+    <product productivity="100" id="factorycreamery_3"/>
+    <product productivity="100" id="factorycreamery_4"/>
+    <product productivity="100" id="milkBottled"/>
+    <product productivity="100" id="cheese"/>
+    <product productivity="100" id="goatcheese"/>
+    <product productivity="100" id="buffalomozzarella"/>
+    <product productivity="100" id="chocolate"/>
+    <product productivity="100" id="butter_milk"/>
+  </production>
+  <production uniqueId="yukonTown5_04">
+    <product productivity="100" id="waffle_coins1"/>
+    <product productivity="100" id="waffle_coins2"/>
+    <product productivity="100" id="waffle_coins3"/>
+    <product productivity="100" id="waffle_coins4"/>
+    <product productivity="100" id="waffle_coins5"/>
+    <product productivity="100" id="waffle_coins6"/>
+    <product productivity="100" id="waffle_coins7"/>
+  </production>
+  <production uniqueId="yukonTown5_05">
+    <product productivity="100" id="soupCansMixed"/>
+    <product productivity="100" id="soupCansCarrots"/>
+    <product productivity="100" id="soupCansParsnip"/>
+    <product productivity="100" id="soupCansBeetroot"/>
+    <product productivity="100" id="soupCansPotato"/>
+    <product productivity="100" id="cannedSweetCornGrain"/>
+    <product productivity="100" id="cannedSweetCornCobs"/>
+  </production>
+  <production uniqueId="yukonTown5_06">
+    <product productivity="100" id="water"/>
+    <product productivity="100" id="strawberryIceCream"/>
+    <product productivity="100" id="chocolateIceCream"/>
+  </production>
+  <production uniqueId="yukonTown5_07">
+    <product productivity="100" id="pizza_coins1"/>
+    <product productivity="100" id="pizza_coins2"/>
+    <product productivity="100" id="pizza_coins3"/>
+    <product productivity="100" id="pizza_coins4"/>
+    <product productivity="100" id="pizza_coins5"/>
+    <product productivity="100" id="pizza_coins6"/>
+    <product productivity="100" id="pizza_coins7"/>
+  </production>
+  <production uniqueId="yukonTown5_10">
+    <product productivity="100" id="enoki_pigmanure"/>
+    <product productivity="100" id="oyster_pigmanure"/>
+    <product productivity="100" id="enoki"/>
+    <product productivity="100" id="oyster"/>
+  </production>
+  <production uniqueId="yukonTown5_13">
+    <product productivity="100" id="restaurant_coins1"/>
+    <product productivity="100" id="restaurant_coins2"/>
+    <product productivity="100" id="restaurant_coins3"/>
+    <product productivity="100" id="restaurant_coins4"/>
+    <product productivity="100" id="restaurant_coins5"/>
+    <product productivity="100" id="restaurant_coins7"/>
+  </production>
+  <production uniqueId="yukonTown14_06">
+    <product productivity="100" id="restaurant_coins1"/>
+    <product productivity="100" id="restaurant_coins2"/>
+    <product productivity="100" id="restaurant_coins3"/>
+    <product productivity="100" id="restaurant_coins4"/>
+    <product productivity="100" id="restaurant_coins5"/>
+    <product productivity="100" id="restaurant_coins6"/>
+    <product productivity="100" id="restaurant_coins7"/>
+  </production>
+  <production uniqueId="yukonTown5_16">
+    <product productivity="100" id="factorysandwich_2"/>
+    <product productivity="100" id="factorysandwich_3"/>
+    <product productivity="100" id="factorysandwich_4"/>
+    <product productivity="100" id="factorysandwich_5"/>
+    <product productivity="100" id="factorysandwich_6"/>
+  </production>
+  <production uniqueId="yukonTown5_17">
+    <product productivity="100" id="factorysalad_2"/>
+    <product productivity="100" id="factorysalad_3"/>
+    <product productivity="100" id="factorysalad_4"/>
+    <product productivity="100" id="factorysalad_5"/>
+    <product productivity="100" id="factorysalad_6"/>
+  </production>
+  <production uniqueId="yukonTown5_19">
+    <product productivity="100" id="icecreamparlour_coins1"/>
+    <product productivity="100" id="icecreamparlour_coins2"/>
+    <product productivity="100" id="icecreamparlour_coins3"/>
+    <product productivity="100" id="icecreamparlour_coins4"/>
+    <product productivity="100" id="icecreamparlour_coins5"/>
+    <product productivity="100" id="icecreamparlour_coins6"/>
+    <product productivity="100" id="icecreamparlour_coins7"/>
+  </production>
+  <production uniqueId="yukonTown5_20">
+    <product productivity="100" id="juicebar_coins1"/>
+    <product productivity="100" id="juicebar_coins2"/>
+    <product productivity="100" id="juicebar_coins3"/>
+    <product productivity="100" id="juicebar_coins4"/>
+    <product productivity="100" id="juicebar_coins5"/>
+    <product productivity="100" id="juicebar_coins6"/>
+    <product productivity="100" id="juicebar_coins7"/>
+  </production>
+  <production uniqueId="yukonTown5_21">
+    <product productivity="100" id="fastfood_coins1"/>
+    <product productivity="100" id="fastfood_coins2"/>
+    <product productivity="100" id="fastfood_coins3"/>
+    <product productivity="100" id="fastfood_coins4"/>
+    <product productivity="100" id="fastfood_coins5"/>
+    <product productivity="100" id="fastfood_coins7"/>
+  </production>
+  <production uniqueId="yukonTown14_03">
+    <product productivity="100" id="fastfood_coins1"/>
+    <product productivity="100" id="fastfood_coins2"/>
+    <product productivity="100" id="fastfood_coins3"/>
+    <product productivity="100" id="fastfood_coins4"/>
+    <product productivity="100" id="fastfood_coins5"/>
+    <product productivity="100" id="fastfood_coins6"/>
+    <product productivity="100" id="fastfood_coins7"/>
+  </production>
+  <production uniqueId="yukonSite5_01">
+    <product productivity="100" id="factoryreadymeal_2"/>
+    <product productivity="100" id="factoryreadymeal_3"/>
+    <product productivity="100" id="factoryreadymeal_4"/>
+    <product productivity="100" id="factoryreadymeal_5"/>
+    <product productivity="100" id="factoryreadymeal_6"/>
+  </production>
+  <production uniqueId="yukonSite5_03">
+    <product productivity="100" id="factorycrisps_2"/>
+    <product productivity="100" id="factorycrisps_3"/>
+    <product productivity="100" id="factorycrisps_4"/>
+    <product productivity="100" id="factorycrisps_5"/>
+    <product productivity="100" id="factorycrisps_6"/>
+  </production>
+  <production uniqueId="yukonSite5_07">
+    <product productivity="100" id="maizecob_maize"/>
+  </production>
+  <production uniqueId="yukonSite5_09">
+    <product productivity="100" id="sugarbeet_sugar"/>
+    <product productivity="100" id="sugarbeetCut_sugar"/>
+    <product productivity="100" id="sugarcane_sugar"/>
+  </production>
+  <production uniqueId="yukonSite5_11">
+    <product productivity="100" id="Soybean_oil"/>
+  </production>
+  <production uniqueId="yukonSite010">
+    <product productivity="100" id="boards"/>
+    <product productivity="100" id="planks"/>
+    <product productivity="100" id="woodBeam"/>
+    <product productivity="100" id="prefabWall"/>
+    <product productivity="100" id="woodChips"/>
+  </production>
+</productionPoints>

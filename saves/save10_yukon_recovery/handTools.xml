@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<handTools>
+    <handTool modName="FS25_FlashlightsHandsFree" filename="$moddir$FS25_FlashlightsHandsFree/headflashlight.xml" uniqueId="HandTool1f54485d71a44ad706b5c5277f7f5e96" farmId="1" age="4.000000">
+        <holder uniqueId="H2fVLNHh1pgF30CAwF02k21PRZItcjb5Njx+QY5Yq/A="/>
+    </handTool>
+    <handTool modName="FS25_FlashlightsHandsFree" filename="$moddir$FS25_FlashlightsHandsFree/neckflashlight.xml" uniqueId="HandTool11e035ac5937a7627c092cfa6e7a4855" farmId="1" age="4.000000">
+        <holder uniqueId="H2fVLNHh1pgF30CAwF02k21PRZItcjb5Njx+QY5Yq/A="/>
+    </handTool>
+    <handTool modName="FS25_stihlMS661C" filename="$moddir$FS25_stihlMS661C/661C.xml" uniqueId="HandTool888d77550fea64b958ac0222f42f6cb4" farmId="1" age="4.000000">
+        <holder uniqueId="H2fVLNHh1pgF30CAwF02k21PRZItcjb5Njx+QY5Yq/A="/>
+    </handTool>
+</handTools>

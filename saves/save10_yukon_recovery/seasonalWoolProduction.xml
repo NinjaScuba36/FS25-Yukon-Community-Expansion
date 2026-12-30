@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<seasonalWoolProduction lastProcessedMonth="10">
+    <userSettings shearingCostPerSheep="5" notifyNextMonth="true" notifyShearingBegins="true" notifyShearingComplete="true" notifyShearingCost="true" notifyLargeWool="true"/>
+</seasonalWoolProduction>

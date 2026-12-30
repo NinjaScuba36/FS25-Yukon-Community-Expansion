@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<areas>
+    <landscaping>
+        <area uniqueId="ilifpchnszak" className="LandscapingAreaPolygon" name="ilifpchnszak" restrictArea="true" icon="1" color="1" forceFillType="KIMBERLITE" forceInputLayer="MUD_GRASS" forceOutputLayer="MUD_GRASS" targetY="23.900000">
+            <points>
+                <point position="-1604.6756591796875 0 -136.2869110107422"/>
+                <point position="-1590.82177734375 0 -140.40771484375"/>
+                <point position="-1575.0498046875 0 -144.6702117919922"/>
+                <point position="-1552.9962158203125 0 -157.69619750976562"/>
+                <point position="-1472.019287109375 0 -192.60769653320312"/>
+                <point position="-1429.917724609375 0 -200.07054138183594"/>
+                <point position="-1378.8203125 0 -193.96096801757812"/>
+                <point position="-1323.43359375 0 -168.36172485351562"/>
+                <point position="-1296.5478515625 0 -152.9991455078125"/>
+                <point position="-1263.526611328125 0 -143.46914672851562"/>
+                <point position="-1227.32373046875 0 -141.34112548828125"/>
+                <point position="-1189.209716796875 0 -143.68336486816406"/>
+                <point position="-1140.3763427734375 0 -155.5162811279297"/>
+                <point position="-1096.813232421875 0 -181.51885986328125"/>
+                <point position="-1063.408935546875 0 -208.33932495117188"/>
+                <point position="-1024.182373046875 0 -59.561466217041016"/>
+                <point position="-1092.290283203125 0 -43.113773345947266"/>
+                <point position="-1120.2850341796875 0 -31.641508102416992"/>
+                <point position="-1155.9576416015625 0 0.2724008560180664"/>
+                <point position="-1195.279296875 0 47.122032165527344"/>
+                <point position="-1200.5274658203125 0 88.51982879638672"/>
+                <point position="-1213.7349853515625 0 126.39788818359375"/>
+                <point position="-1249.827392578125 0 166.6927490234375"/>
+                <point position="-1281.2470703125 0 160.00222778320312"/>
+                <point position="-1303.193115234375 0 147.47833251953125"/>
+                <point position="-1337.90283203125 0 151.14418029785156"/>
+                <point position="-1391.026123046875 0 171.2869110107422"/>
+                <point position="-1437.545654296875 0 144.24266052246094"/>
+                <point position="-1478.691650390625 0 98.89547729492188"/>
+                <point position="-1496.2294921875 0 71.34504699707031"/>
+                <point position="-1528.6507568359375 0 -5.106137275695801"/>
+                <point position="-1549.0400390625 0 -65.70632934570312"/>
+                <point position="-1562.693603515625 0 -89.0132827758789"/>
+            </points>
+        </area>
+    </landscaping>
+</areas>

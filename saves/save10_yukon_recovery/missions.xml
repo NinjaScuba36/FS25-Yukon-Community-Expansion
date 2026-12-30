@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<missions version="0">
+    <meta>
+        <wildlifeFeederPlacementMission nextDay="19"/>
+    </meta>
+    <wildlifeFeederPlacementMission uniqueId="mission7e4865312b85e3ff297eb4d411101e92" status="CREATED" finishState="NONE" numFeedersTarget="3" numFeedersPlaced="0">
+        <info reward="1500" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="18" endDayTime="36000000"/>
+    </wildlifeFeederPlacementMission>
+    <productionSupply uniqueId="mission910fa72db0e0db9bb43836f5e5ff14c2" status="CREATED" finishState="NONE" farmId="0" fillType="CANOLA" kind="supply" rewardFactor="1.150000" expectedLitres="250000.000000" deliveredLitres="0.000000" pricePerLitre="0.728870" reward="209550.078125" productionName="1x - Oil Mill" isAnnual="false" isPallet="false">
+        <info reward="209550" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="40" endDayTime="13317377"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission75436d4ca6dffa1ff1c27255da070295" status="CREATED" finishState="NONE" farmId="0" fillType="YN_RUBY" kind="demand" rewardFactor="0.350000" expectedLitres="230000.000000" deliveredLitres="0.000000" pricePerLitre="125.000000" reward="10062500.000000" productionName="Aurora Jewelry Works" isAnnual="true" isPallet="true" palletCount="0" monthlyQuota="5000.000000" contractMonths="46" deliveredThisPeriod="0.000000" bankedLitres="0.000000" periodIndex="0" annualBonus="2012500.000000" annualShortfall="false">
+        <info reward="10062500" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="154" endDayTime="10078176"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission59d043ee2375edf921fcad5dc5f865ea" status="CREATED" finishState="NONE" farmId="0" fillType="CANOLA" kind="supply" rewardFactor="1.150000" expectedLitres="245000.000000" deliveredLitres="0.000000" pricePerLitre="0.728798" reward="205338.750000" productionName="1x - Oil Mill" isAnnual="false" isPallet="false">
+        <info reward="205339" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="40" endDayTime="50043673"/>
+    </productionSupply>
+    <productionSupply uniqueId="missionbfcc7464515a528adb30c6c6e3716b3b" status="CREATED" finishState="NONE" farmId="0" fillType="DIESEL" kind="demand" rewardFactor="0.350000" expectedLitres="8000.000000" deliveredLitres="0.000000" pricePerLitre="8.893622" reward="24902.142578" productionName="Small refinery" isAnnual="false" isPallet="true" palletCount="8">
+        <info reward="24902" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="25" endDayTime="25205346"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission9c2d96ed9648a7ca1b48923adb184b55" status="CREATED" finishState="NONE" farmId="0" fillType="SAND" kind="supply" rewardFactor="1.150000" expectedLitres="159000.000000" deliveredLitres="0.000000" pricePerLitre="0.037165" reward="6795.649902" productionName="1x - Bonanza Mineral Recovery - Roadside" isAnnual="true" isPallet="true" palletCount="0" monthlyQuota="3000.000000" contractMonths="53" deliveredThisPeriod="0.000000" bankedLitres="0.000000" periodIndex="0" annualBonus="1359.130005" annualShortfall="false">
+        <info reward="6796" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="175" endDayTime="11171906"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission358a7d536e5fa5b85460200dc68f33bd" status="CREATED" finishState="NONE" farmId="0" fillType="CANOLA" kind="supply" rewardFactor="1.150000" expectedLitres="150000.000000" deliveredLitres="0.000000" pricePerLitre="0.728685" reward="125698.234375" productionName="1x - Oil Mill" isAnnual="false" isPallet="false">
+        <info reward="125698" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="40" endDayTime="47534697"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission37cebbb16a9431707b1cd8490554c1af" status="CREATED" finishState="NONE" farmId="0" fillType="SUNFLOWER" kind="supply" rewardFactor="1.150000" expectedLitres="11000000.000000" deliveredLitres="0.000000" pricePerLitre="0.433004" reward="5477500.000000" productionName="1x - Oil Mill" isAnnual="true" isPallet="false" monthlyQuota="250000.000000" contractMonths="44" deliveredThisPeriod="0.000000" bankedLitres="0.000000" periodIndex="0" annualBonus="1095500.000000" annualShortfall="false">
+        <info reward="5477500" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="148" endDayTime="11897325"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission462e2db70c8277b7b4b75e3c9d0dee10" status="CREATED" finishState="NONE" farmId="0" fillType="OLIVE" kind="supply" rewardFactor="1.150000" expectedLitres="250000.000000" deliveredLitres="0.000000" pricePerLitre="0.508289" reward="146133.062500" productionName="1x - Oil Mill" isAnnual="false" isPallet="false">
+        <info reward="146133" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="37" endDayTime="48261325"/>
+    </productionSupply>
+    <productionSupply uniqueId="missiond00dbc46502529c4731ee1ba98a15a41" status="CREATED" finishState="NONE" farmId="0" fillType="CANOLA" kind="supply" rewardFactor="1.150000" expectedLitres="240000.000000" deliveredLitres="0.000000" pricePerLitre="0.728569" reward="201084.968750" productionName="1x - Oil Mill" isAnnual="false" isPallet="false">
+        <info reward="201085" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="40" endDayTime="55823819"/>
+    </productionSupply>
+    <productionSupply uniqueId="missionc3fd2a581e19da1208bcfd72742f930a" status="CREATED" finishState="NONE" farmId="0" fillType="SUNFLOWER" kind="supply" rewardFactor="1.150000" expectedLitres="12005000.000000" deliveredLitres="0.000000" pricePerLitre="0.432645" reward="5972992.000000" productionName="1x - Oil Mill" isAnnual="true" isPallet="false" monthlyQuota="245000.000000" contractMonths="49" deliveredThisPeriod="0.000000" bankedLitres="0.000000" periodIndex="0" annualBonus="1194598.375000" annualShortfall="false">
+        <info reward="5972992" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="163" endDayTime="12988291"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission0954fd9f998ce19bfc8cf076759338aa" status="CREATED" finishState="NONE" farmId="0" fillType="SUNFLOWER" kind="supply" rewardFactor="1.150000" expectedLitres="150000.000000" deliveredLitres="0.000000" pricePerLitre="0.432527" reward="74610.843750" productionName="1x - Oil Mill" isAnnual="false" isPallet="false">
+        <info reward="74611" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="40" endDayTime="34954412"/>
+    </productionSupply>
+    <productionSupply uniqueId="missionc4ca3715756d4f44d25517ba376b58b8" status="CREATED" finishState="NONE" farmId="0" fillType="YN_SILVER" kind="demand" rewardFactor="0.350000" expectedLitres="196000.000000" deliveredLitres="0.000000" pricePerLitre="32.000000" reward="2195200.000000" productionName="Yukon Aggregate Exchange" isAnnual="true" isPallet="true" palletCount="0" monthlyQuota="7000.000000" contractMonths="28" deliveredThisPeriod="0.000000" bankedLitres="0.000000" periodIndex="0" annualBonus="439040.000000" annualShortfall="false">
+        <info reward="2195200" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="100" endDayTime="13672764"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission5fd5cebbf1475f1e84b6ae25e6d10b75" status="CREATED" finishState="NONE" farmId="0" fillType="CANOLA" kind="supply" rewardFactor="1.150000" expectedLitres="120000.000000" deliveredLitres="0.000000" pricePerLitre="0.728411" reward="100520.656250" productionName="1x - Oil Mill" isAnnual="false" isPallet="false">
+        <info reward="100521" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="40" endDayTime="21236132"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission258f1e09678fcaf2490f2475d5d832fe" status="CREATED" finishState="NONE" farmId="0" fillType="BARLEY" kind="supply" rewardFactor="1.150000" expectedLitres="250000.000000" deliveredLitres="0.000000" pricePerLitre="0.354944" reward="102046.406250" productionName="1x - Whiskey Factory" isAnnual="false" isPallet="false">
+        <info reward="102046" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="40" endDayTime="35997593"/>
+    </productionSupply>
+    <productionSupply uniqueId="mission9d5434bc578a8425cfdee2a8a0b36128" status="CREATED" finishState="NONE" farmId="0" fillType="DIESEL" kind="demand" rewardFactor="0.350000" expectedLitres="130000.000000" deliveredLitres="0.000000" pricePerLitre="8.901386" reward="405013.062500" productionName="Small refinery" isAnnual="true" isPallet="true" palletCount="0" monthlyQuota="5000.000000" contractMonths="26" deliveredThisPeriod="0.000000" bankedLitres="0.000000" periodIndex="0" annualBonus="81002.609375" annualShortfall="false">
+        <info reward="405013" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="94" endDayTime="14761917"/>
+    </productionSupply>
+    <productionSupply uniqueId="missione90e32d89ff31abf2148fc87678192b3" status="CREATED" finishState="NONE" farmId="0" fillType="RICE" kind="supply" rewardFactor="1.150000" expectedLitres="5180000.000000" deliveredLitres="0.000000" pricePerLitre="1.109269" reward="6607914.500000" productionName="1x - Oil Mill" isAnnual="true" isPallet="false" monthlyQuota="185000.000000" contractMonths="28" deliveredThisPeriod="0.000000" bankedLitres="0.000000" periodIndex="0" annualBonus="1321582.875000" annualShortfall="false">
+        <info reward="6607914" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="0"/>
+        <endDate endDay="100" endDayTime="15123275"/>
+    </productionSupply>
+    <deadwoodMission uniqueId="mission8ec74cd69b444e2b857761641d9ce3b2" status="CREATED" finishState="NONE" spotIndex="5" treeTypeNameIndex="21">
+        <info reward="4200" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="2"/>
+        <endDate endDay="18" endDayTime="46800000"/>
+        <originalTree splitShapePart1="1" splitShapePart2="49242" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48492" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="49220" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48491" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48616" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48380" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="49206" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48371" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48559" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="49118" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48459" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48870" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48724" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="49062" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48708" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48781" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48480" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="49120" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48936" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48448" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="54417" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48704" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48947" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48978" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48829" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48629" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48391" splitShapePart3="0"/>
+        <originalTree splitShapePart1="1" splitShapePart2="48753" splitShapePart3="0"/>
+    </deadwoodMission>
+    <supplyTransportMission uniqueId="missionc63720994c6bf58cefc3ead0d48cf4ad" status="CREATED" finishState="NONE">
+        <contract npcIndex="1" fillType="OAT" expectedLiters="247000.000000" depositedLiters="0.000000" pricePerLitre="0.595347"/>
+        <sellingStation placeableUniqueId="placeable671df424d060e9a652560cc3949d7809" unloadingStationIndex="1"/>
+        <info reward="176461" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="18" endDayTime="28264444"/>
+    </supplyTransportMission>
+    <supplyTransportMission uniqueId="mission795684d39e6f2117cd5f24eebb6e1282" status="CREATED" finishState="NONE">
+        <contract npcIndex="4" fillType="OSBPALLET" expectedLiters="12000.000000" depositedLiters="0.000000" pricePerLitre="0.516151"/>
+        <sellingStation placeableUniqueId="placeable062952b4b9ae67c385ddddbfae265c1c" unloadingStationIndex="1"/>
+        <info reward="7433" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="18" endDayTime="23648649"/>
+    </supplyTransportMission>
+    <treeTransportMission numTrees="21" uniqueId="mission9b315d836034fb191b1a666d731b8f60" status="CREATED" finishState="NONE" spotIndex="10" numDeliveredTrees="0" numDeletedTrees="0">
+        <info reward="5355" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="2"/>
+        <endDate endDay="19" endDayTime="61200000"/>
+        <sellingStation uniqueId="yukonSite010" unloadingStationIndex="1"/>
+    </treeTransportMission>
+    <supplyTransportMission uniqueId="missione66c6e0d18f220fd233d5c0efd175b66" status="CREATED" finishState="NONE">
+        <contract npcIndex="6" fillType="GRAPE" expectedLiters="24000.000000" depositedLiters="0.000000" pricePerLitre="0.538669"/>
+        <sellingStation placeableUniqueId="placeable6caed923d26efac940defeaea73764a1" unloadingStationIndex="1"/>
+        <info reward="15514" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="18" endDayTime="1902513"/>
+    </supplyTransportMission>
+    <supplyTransportMission uniqueId="missionb8d78af1f0cd4be37ee36844bc98b0cb" status="CREATED" finishState="NONE">
+        <contract npcIndex="2" fillType="POTATO" expectedLiters="16000.000000" depositedLiters="0.000000" pricePerLitre="0.251659"/>
+        <sellingStation placeableUniqueId="yukonTown5_01" unloadingStationIndex="1"/>
+        <info reward="4832" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="19" endDayTime="28362506"/>
+    </supplyTransportMission>
+    <supplyTransportMission uniqueId="mission4a9016c15db436e6c93fbec4d8efed06" status="CREATED" finishState="NONE">
+        <contract npcIndex="5" fillType="PEAR" expectedLiters="110000.000000" depositedLiters="0.000000" pricePerLitre="0.573395"/>
+        <sellingStation placeableUniqueId="placeable062952b4b9ae67c385ddddbfae265c1c" unloadingStationIndex="1"/>
+        <info reward="75688" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="17" endDayTime="82266900"/>
+    </supplyTransportMission>
+</missions>

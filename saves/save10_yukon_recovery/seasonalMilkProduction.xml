@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<seasonalMilkProduction lastPeriod="10" lastNotificationPeriod="10">
+    <userSettings healthImpactEnabled="true" notifySeasonChange="true" notifyPeakSeason="true" notifyDryPeriod="true" notifyHealthWarning="true" seasonalCowsEnabled="true" seasonalBuffaloEnabled="true" seasonalGoatsEnabled="true"/>
+</seasonalMilkProduction>

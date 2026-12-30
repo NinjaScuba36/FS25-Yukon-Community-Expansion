@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<sales>
+    <item timeLeft="2" isGenerated="true" xmlFilename="data/vehicles/macDon/fd250/fd250.xml" age="37" price="48882" damage="0.445116" wear="0.663338" operatingTime="127310.398438"/>
+    <item timeLeft="23" isGenerated="true" xmlFilename="$moddir$FSM_Faymonville_4axle_FS25/combi.xml" age="26" price="16154" damage="0.221308" wear="0.766683" operatingTime="55714.582031">
+        <boughtConfiguration name="rimColor" id="CASEIH_RED1"/>
+    </item>
+    <item timeLeft="13" isGenerated="true" xmlFilename="$moddir$FS25_BigRedWashplant/bigRed.xml" age="12" price="285509" damage="0.254884" wear="0.549299" operatingTime="51465.597656"/>
+</sales>

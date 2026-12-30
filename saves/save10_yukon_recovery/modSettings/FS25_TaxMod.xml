@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<settings>
+    <enabled>true</enabled>
+    <taxRate>medium</taxRate>
+    <returnPercentage>20</returnPercentage>
+    <minimumBalance>1000</minimumBalance>
+    <showNotification>true</showNotification>
+    <showStatistics>true</showStatistics>
+    <showHUD>false</showHUD>
+    <debugLevel>1</debugLevel>
+    <annualTaxRate>0.100000</annualTaxRate>
+    <stats>
+        <totalTaxesPaid>0</totalTaxesPaid>
+        <totalTaxesReturned>0</totalTaxesReturned>
+        <taxesThisMonth>0</taxesThisMonth>
+        <daysTaxed>1</daysTaxed>
+        <monthsReturned>0</monthsReturned>
+        <taxesAccumulatedAnnual>232998</taxesAccumulatedAnnual>
+        <lastTaxYear>0</lastTaxYear>
+    </stats>
+    <lastDay>29</lastDay>
+    <lastMonth>12</lastMonth>
+    <farmTax>
+        <farm farmId="1" accumulated="232998" daysTaxed="1" lastTaxYear="0"/>
+    </farmTax>
+    <ledger>
+        <farm farmId="1" creditTotal="12500.000000" debitTotal="60000.000000"/>
+    </ledger>
+</settings>

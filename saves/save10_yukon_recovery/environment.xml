@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<environment>
+    <dayTime>1217.880615</dayTime>
+    <currentDay>29</currentDay>
+    <currentMonotonicDay>17</currentMonotonicDay>
+    <realHourTimer>2162836</realHourTimer>
+    <daysPerPeriod>3</daysPerPeriod>
+    <lighting>
+        <toneMapping slope="1.000000" toe="0.400000" shoulder="1.000000" blackClip="0.000000" whiteClip="0.040000"/>
+    </lighting>
+    <weather timeSinceLastRain="772">
+        <forecast>
+            <instance typeName="SUN" season="WINTER" variationIndex="1" startDay="17" startDayTime="57600000" duration="28800000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="2" startDay="18" startDayTime="0" duration="18000000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="1" startDay="18" startDayTime="18000000" duration="25200000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="4" startDay="18" startDayTime="43200000" duration="21600000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="4" startDay="18" startDayTime="64800000" duration="36000000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="1" startDay="19" startDayTime="14400000" duration="28800000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="4" startDay="19" startDayTime="43200000" duration="21600000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="4" startDay="19" startDayTime="64800000" duration="7200000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="1" startDay="19" startDayTime="72000000" duration="21600000"/>
+            <instance typeName="SUN" season="WINTER" variationIndex="3" startDay="20" startDayTime="7200000" duration="39600000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="2" startDay="20" startDayTime="46800000" duration="14400000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="2" startDay="20" startDayTime="61200000" duration="28800000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="4" startDay="21" startDayTime="3600000" duration="28800000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="3" startDay="21" startDayTime="32400000" duration="18000000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="2" startDay="21" startDayTime="50400000" duration="14400000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="2" startDay="21" startDayTime="64800000" duration="25200000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="4" startDay="22" startDayTime="3600000" duration="32400000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="2" startDay="22" startDayTime="36000000" duration="14400000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="3" startDay="22" startDayTime="50400000" duration="28800000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="2" startDay="22" startDayTime="79200000" duration="21600000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="4" startDay="23" startDayTime="14400000" duration="21600000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="2" startDay="23" startDayTime="36000000" duration="21600000"/>
+            <instance typeName="SUN" season="WINTER" variationIndex="4" startDay="23" startDayTime="57600000" duration="39600000"/>
+            <instance typeName="CLOUDY" season="WINTER" variationIndex="3" startDay="24" startDayTime="10800000" duration="25200000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="3" startDay="24" startDayTime="36000000" duration="21600000"/>
+            <instance typeName="SNOW" season="WINTER" variationIndex="3" startDay="24" startDayTime="57600000" duration="18000000"/>
+            <instance typeName="SUN" season="WINTER" variationIndex="3" startDay="24" startDayTime="75600000" duration="10800000"/>
+            <instance typeName="SUN" season="SPRING" variationIndex="3" startDay="25" startDayTime="0" duration="39600000"/>
+            <instance typeName="RAIN" season="SPRING" variationIndex="3" startDay="25" startDayTime="39600000" duration="7200000"/>
+            <instance typeName="RAIN" season="SPRING" variationIndex="2" startDay="25" startDayTime="46800000" duration="3600000"/>
+            <instance typeName="SUN" season="SPRING" variationIndex="3" startDay="25" startDayTime="50400000" duration="43200000"/>
+            <instance typeName="RAIN" season="SPRING" variationIndex="2" startDay="26" startDayTime="7200000" duration="3600000"/>
+        </forecast>
+        <fog alpha="1.000000" visibilityAlpha="0.000000" duration="3600000.000000">
+            <target>
+                <groundFog coverageEdge0="0.017039" coverageEdge1="0.059692" extraHeight="0.000000" groundLevelDensity="0.007468" minValleyDepth="0.823609" startDayTimeMinutes="118" endDayTimeMinutes="510" weatherTypes="SUN CLOUDY"/>
+                <heightFog maxHeight="0.000000" groundLevelDensity="0.006776"/>
+            </target>
+            <last>
+                <groundFog coverageEdge0="0.006147" coverageEdge1="0.055961" extraHeight="0.000000" groundLevelDensity="0.006404" minValleyDepth="0.862980" startDayTimeMinutes="109" endDayTimeMinutes="506" weatherTypes="SUN CLOUDY"/>
+                <heightFog maxHeight="0.000000" groundLevelDensity="0.008511"/>
+            </last>
+        </fog>
+        <snow height="0.075547"/>
+        <ground wetness="0.000000"/>
+        <twister position="0.00 0.00 0.00" isSpawned="false" fadeDirection="0" fadeValue="0.000000" metersPerHour="0.000000"/>
+    </weather>
+    <snow physicalHeight="0.062746" height="0.075547"/>
+</environment>
