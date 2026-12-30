@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<sales>
+    <item timeLeft="31" isGenerated="true" xmlFilename="data/vehicles/antonioCarraro/mach4R/mach4R.xml" age="25" price="40388" damage="0.584001" wear="0.821267" operatingTime="110077.343750"/>
+    <item timeLeft="39" isGenerated="true" xmlFilename="data/vehicles/international/cvSeries/cvSeries.xml" age="26" price="33365" damage="0.333777" wear="0.510141" operatingTime="58385.003906">
+        <boughtConfiguration name="enterablePassenger" id="2"/>
+    </item>
+    <item timeLeft="39" isGenerated="true" xmlFilename="data/vehicles/horsch/avatar1225/avatar1225.xml" age="26" price="80767" damage="0.472535" wear="0.702724" operatingTime="78468.734375"/>
+    <item timeLeft="36" isGenerated="true" xmlFilename="data/vehicles/kuhn/gmd8730/gmd8730.xml" age="17" price="18825" damage="0.466193" wear="0.309464" operatingTime="51010.058594"/>
+</sales>

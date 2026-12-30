@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<sales>
+    <item timeLeft="21" isGenerated="true" xmlFilename="data/vehicles/holmer/terraDosT540/terraDosT540.xml" age="12" price="342522" damage="0.591170" wear="0.921835" operatingTime="49060.792969"/>
+    <item timeLeft="31" isGenerated="true" xmlFilename="data/vehicles/faresin/pf224/pf224.xml" age="39" price="19457" damage="0.479911" wear="0.546520" operatingTime="120044.531250"/>
+    <item timeLeft="37" isGenerated="true" xmlFilename="data/vehicles/kverneland/optimaRS9m/optimaRS9m.xml" age="10" price="50502" damage="0.390343" wear="0.603946" operatingTime="37117.867188"/>
+    <item timeLeft="24" isGenerated="true" xmlFilename="data/vehicles/fliegl/ruby/ruby.xml" age="30" price="7223" damage="0.246233" wear="0.499321" operatingTime="57261.250000"/>
+</sales>

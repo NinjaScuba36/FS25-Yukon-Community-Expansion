@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<missions version="0">
+    <treeTransportMission numTrees="11" uniqueId="mission000171435c3744a8fda8c9fd3f08d379" status="CREATED" finishState="NONE" spotIndex="11" numDeliveredTrees="0" numDeletedTrees="0">
+        <info reward="2805" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="8" endDayTime="46800000"/>
+        <sellingStation uniqueId="preplaced_sawmillUS_437337621e9c6c506305c70d1344f267" unloadingStationIndex="1"/>
+    </treeTransportMission>
+</missions>

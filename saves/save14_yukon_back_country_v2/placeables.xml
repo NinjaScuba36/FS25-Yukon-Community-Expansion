@@ -1,0 +1,1307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeables version="1">
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/gasStation/gasStation01.xml" uniqueId="placeableb3fbc479ff7abebd2f3f0da52f18883e" position="-733.100 19.914 -481.240" rotation="0.00 12.36 0.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/maps/mapUS/textures/buildings/gasStation02/mapIcon_gasStation02.png" />
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/trainSystem/trainSystem.xml" uniqueId="trainSystem" position="0.000 0.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="1.000000" farmId="0">
+        <customImage filename="data/maps/mapUS/textures/buildings/trainStation/mapIcon_trainStation.png" />
+        <trainSystem splineTime="0.027716" isRented="false" rentFarmId="0" currentPrice="0.000000">
+            <railroadVehicle vehicleUniqueId="vehicle12fece57fb024bba662fcc1c94f48c2f" />
+            <railroadVehicle vehicleUniqueId="vehicleee5273369dff6205a88f71a297258979" />
+            <railroadVehicle vehicleUniqueId="vehicle6aa1757d846771b8e67666fd955c36c5" />
+            <railroadVehicle vehicleUniqueId="vehicledadc435a0cc97d296bf9c4903075e09d" />
+            <railroadVehicle vehicleUniqueId="vehicle7e618d579ceec721a7ba2550863c5726" />
+            <railroadVehicle vehicleUniqueId="vehicle89d66580c1f0c866a70a2b1b318bccb1" />
+            <railroadVehicle vehicleUniqueId="vehicle1ee5cc744c51f89877c5a4fbdd2040fd" />
+            <railroadVehicle vehicleUniqueId="vehiclefc92e77644dcfb9d64c0f1f78b50e50b" />
+            <railroadVehicle vehicleUniqueId="vehicle6b80275839f66fe67323f348840acf0a" />
+            <railroadVehicle vehicleUniqueId="vehicle5d0ea979412bfa5665da64ccbf84c82a" />
+        </trainSystem>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/trainSystem/trainSystem2.xml" uniqueId="trainSystem2" position="0.000 0.000 0.000" rotation="0.00 -0.00 0.00" age="0.000000" price="1.000000" farmId="0">
+        <customImage filename="data/maps/mapUS/textures/buildings/trainStation/mapIcon_trainStation.png" />
+        <trainSystem splineTime="0.030110" isRented="false" rentFarmId="0" currentPrice="0.000000">
+            <railroadVehicle vehicleUniqueId="vehicle60976e408949106a743381c1d781bc75" />
+            <railroadVehicle vehicleUniqueId="vehicle483d98d46984d25e1bd9a3ade92a2310" />
+            <railroadVehicle vehicleUniqueId="vehicle207ae33355503a1670184e770584d5f7" />
+            <railroadVehicle vehicleUniqueId="vehiclee85d98077c8a65ec100c1e7dc64b0066" />
+            <railroadVehicle vehicleUniqueId="vehicledbaca63e87e6356f3329dcf19bdf2c55" />
+            <railroadVehicle vehicleUniqueId="vehicle3cd76cfd32107d4a8805608ce9c17e07" />
+            <railroadVehicle vehicleUniqueId="vehiclee05718d6448e7e59d67261f4e6b372df" />
+            <railroadVehicle vehicleUniqueId="vehiclecd3999a2b54012544b4486f9766376fa" />
+            <railroadVehicle vehicleUniqueId="vehicle5e73fd91e99e0ee10e304586e745f655" />
+            <railroadVehicle vehicleUniqueId="vehicle3f27e0ad3760f3f74cdba546200a7127" />
+        </trainSystem>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/sawmillUS/sawmillUS.xml" uniqueId="placeablebfc6bb73958c354878a23b816ecf6d62" position="569.500 13.500 -776.301" rotation="180.00 9.05 180.00" age="0.000000" price="400000.000000" farmId="0">
+        <customImage filename="data/placeables/mapUS/sawmillUS/mapIcon_sawmillUS.png" />
+        <productionPoint>
+            <production id="boards" isEnabled="true" />
+            <production id="planks" isEnabled="true" />
+            <production id="woodBeam" isEnabled="true" />
+            <production id="prefabWall" isEnabled="true" />
+            <storage farmId="0" />
+        </productionPoint>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/farmersMarketUS/sellingStationProducts.xml" uniqueId="placeable5460cfe6127a6372bb0443113a8541cc" position="-947.046 19.977 -421.299" rotation="0.00 -16.47 0.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/placeables/mapUS/cooperUS/mapIcon_cooperUS.png" />
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/workshop/workshop.xml" uniqueId="placeable7e1ba7472d3615cc591a0a342e0f75f1" position="-1453.977 9.907 -1586.478" rotation="-180.00 0.00 -180.00" age="0.000000" price="45000.000000" farmId="0">
+        <customImage filename="data/maps/mapUS/textures/buildings/vehicleTrader/mapIcon_vehicleTrader.png" />
+        <configuration name="solarPanels" id="1" isActive="true" />
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/animalTrader/sellingStationProducts.xml" uniqueId="placeablebba96b1182495eeded9717c1f580e9f4" position="-908.281 19.981 -211.059" rotation="-0.00 90.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/maps/mapUS/textures/buildings/animalTrader/mapIcon_animalTrader.png" />
+        <sellingStation>
+            <stats fillType="BUCKET" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="41826304.000000">
+                <curveBaseCurve nominalAmplitude="0.051600" nominalAmplitudeVariation="0.193500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.100940" period="72477320.000000" time="18119330.000000" />
+                <curve1 nominalAmplitude="0.025800" nominalAmplitudeVariation="0.025800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.008163" period="595662720.000000" time="126257400.000000" />
+            </stats>
+            <stats fillType="ROOFPLATES" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="47562312.000000">
+                <curveBaseCurve nominalAmplitude="0.063200" nominalAmplitudeVariation="0.237000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.098922" period="75615136.000000" time="56711348.000000" />
+                <curve1 nominalAmplitude="0.031600" nominalAmplitudeVariation="0.031600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.017314" period="573929024.000000" time="393661312.000000" />
+            </stats>
+            <stats fillType="SEEDS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.036000" nominalAmplitudeVariation="0.135000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.087556" period="77158312.000000" time="13614945.000000" />
+                <curve1 nominalAmplitude="0.018000" nominalAmplitudeVariation="0.018000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.035646" period="413885920.000000" time="330520224.000000" />
+            </stats>
+            <stats fillType="CLOTHES" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="45440676.000000">
+                <curveBaseCurve nominalAmplitude="0.340000" nominalAmplitudeVariation="1.275000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.105840" period="65860728.000000" time="49395548.000000" />
+                <curve1 nominalAmplitude="0.170000" nominalAmplitudeVariation="0.170000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.144003" period="410985152.000000" time="150958560.000000" />
+            </stats>
+            <stats fillType="BARREL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="42370264.000000">
+                <curveBaseCurve nominalAmplitude="0.071200" nominalAmplitudeVariation="0.267000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.146536" period="63343268.000000" time="15835817.000000" />
+                <curve1 nominalAmplitude="0.035600" nominalAmplitudeVariation="0.035600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.005826" period="544917952.000000" time="18027402.000000" />
+            </stats>
+            <stats fillType="FABRIC" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19781.910156">
+                <curveBaseCurve nominalAmplitude="0.160000" nominalAmplitudeVariation="0.600000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.429750" period="61607596.000000" time="15401899.000000" />
+                <curve1 nominalAmplitude="0.080000" nominalAmplitudeVariation="0.080000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.047007" period="596618048.000000" time="199404080.000000" />
+            </stats>
+            <stats fillType="PREFABWALL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="12356427.000000">
+                <curveBaseCurve nominalAmplitude="0.198000" nominalAmplitudeVariation="0.742500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.183991" period="53608940.000000" time="13402235.000000" />
+                <curve1 nominalAmplitude="0.099000" nominalAmplitudeVariation="0.099000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.038494" period="429830112.000000" time="206776800.000000" />
+            </stats>
+            <stats fillType="CEMENT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="31734100.000000">
+                <curveBaseCurve nominalAmplitude="0.042000" nominalAmplitudeVariation="0.157500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.036493" period="49251904.000000" time="36938928.000000" />
+                <curve1 nominalAmplitude="0.021000" nominalAmplitudeVariation="0.021000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.006165" period="593457728.000000" time="2996436.250000" />
+            </stats>
+            <stats fillType="WOODBEAM" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="6268425.500000">
+                <curveBaseCurve nominalAmplitude="0.116480" nominalAmplitudeVariation="0.436800" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.308164" period="65182820.000000" time="48887116.000000" />
+                <curve1 nominalAmplitude="0.058240" nominalAmplitudeVariation="0.058240" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.108789" period="585848256.000000" time="195631376.000000" />
+            </stats>
+            <stats fillType="PLANKS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19781.910156">
+                <curveBaseCurve nominalAmplitude="0.077640" nominalAmplitudeVariation="0.291150" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.186023" period="83084928.000000" time="20771232.000000" />
+                <curve1 nominalAmplitude="0.038820" nominalAmplitudeVariation="0.038820" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.067770" period="569484864.000000" time="412666528.000000" />
+            </stats>
+            <stats fillType="CEMENTBRICKS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="40985064.000000">
+                <curveBaseCurve nominalAmplitude="0.063200" nominalAmplitudeVariation="0.237000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.005285" period="92633736.000000" time="69475304.000000" />
+                <curve1 nominalAmplitude="0.031600" nominalAmplitudeVariation="0.031600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.060967" period="488483808.000000" time="297966912.000000" />
+            </stats>
+            <stats fillType="BATHTUB" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="37255280.000000">
+                <curveBaseCurve nominalAmplitude="0.068400" nominalAmplitudeVariation="0.256500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.172732" period="46514520.000000" time="11628630.000000" />
+                <curve1 nominalAmplitude="0.034200" nominalAmplitudeVariation="0.034200" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.038900" period="555364736.000000" time="460294240.000000" />
+            </stats>
+            <stats fillType="ROPE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.202000" nominalAmplitudeVariation="0.757500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.508810" period="67313136.000000" time="37389760.000000" />
+                <curve1 nominalAmplitude="0.101000" nominalAmplitudeVariation="0.101000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.182890" period="421893632.000000" time="4761818.500000" />
+            </stats>
+            <stats fillType="PAPERROLL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="48870988.000000">
+                <curveBaseCurve nominalAmplitude="0.128000" nominalAmplitudeVariation="0.480000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.061278" period="90349176.000000" time="22587294.000000" />
+                <curve1 nominalAmplitude="0.064000" nominalAmplitudeVariation="0.064000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000724" period="578547520.000000" time="159377216.000000" />
+            </stats>
+            <stats fillType="FURNITURE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19781.910156">
+                <curveBaseCurve nominalAmplitude="0.078000" nominalAmplitudeVariation="0.292500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.015435" period="81487512.000000" time="20371878.000000" />
+                <curve1 nominalAmplitude="0.039000" nominalAmplitudeVariation="0.039000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.052044" period="505452928.000000" time="230489072.000000" />
+            </stats>
+            <stats fillType="RICESAPLINGS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="22752070.000000">
+                <curveBaseCurve nominalAmplitude="0.133200" nominalAmplitudeVariation="0.499500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.041314" period="49146848.000000" time="12286712.000000" />
+                <curve1 nominalAmplitude="0.066600" nominalAmplitudeVariation="0.066600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.114056" period="428803232.000000" time="311814400.000000" />
+            </stats>
+            <stats fillType="BOARDS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="5990942.500000">
+                <curveBaseCurve nominalAmplitude="0.052000" nominalAmplitudeVariation="0.195000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.111999" period="94618760.000000" time="23654690.000000" />
+                <curve1 nominalAmplitude="0.026000" nominalAmplitudeVariation="0.026000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.004724" period="478572416.000000" time="54913556.000000" />
+            </stats>
+            <stats fillType="CARTONROLL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="41883304.000000">
+                <curveBaseCurve nominalAmplitude="0.116000" nominalAmplitudeVariation="0.435000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.089969" period="87803416.000000" time="21950854.000000" />
+                <curve1 nominalAmplitude="0.058000" nominalAmplitudeVariation="0.058000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.029767" period="501840736.000000" time="5901843.000000" />
+            </stats>
+        </sellingStation>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/whiskeyFactory/whiskeyFactory.xml" uniqueId="placeablec506ac548444f27045410d230317ad9e" position="-868.173 22.450 -739.521" rotation="0.00 18.48 0.00" age="0.000000" price="400000.000000" farmId="0">
+        <customImage filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/whiskeyFactory/store.png" />
+        <productionPoint>
+            <production id="WHISKEYFACTORY" isEnabled="true" />
+            <storage farmId="0" />
+        </productionPoint>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/carpentry/carpenterUS.xml" uniqueId="placeable0e6d00dd372cfc86bb0243542ad7d346" position="-932.204 19.977 -323.938" rotation="0.00 -88.49 0.00" age="0.000000" price="300000.000000" farmId="0">
+        <customImage filename="data/placeables/mapUS/carpenterUS/mapIcon_carpenterUS.png" />
+        <productionPoint>
+            <production id="furnitureWood" isEnabled="true" />
+            <production id="furnitureBoards" isEnabled="true" />
+            <production id="furniturePlanks" isEnabled="true" />
+            <storage farmId="0" />
+        </productionPoint>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/grainBargeTerminal/grainElevatorTriggers.xml" uniqueId="placeableaa22d8b2bf71aecbd723aa46e88ca374" position="-1680.134 18.648 -1458.636" rotation="0.00 -32.54 0.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/maps/mapUS/textures/buildings/grainElevator/mapIcon_grainElevator.png" />
+        <silo>
+            <storage index="1" farmId="1" />
+        </silo>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/grainBargeTerminal/grainElevatorTriggers2.xml" uniqueId="placeable6f936b9bd5827765605ad5e9698c0e1c" position="-887.784 21.047 -489.870" rotation="180.00 -9.94 180.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/maps/mapUS/textures/buildings/grainElevator/mapIcon_grainElevator.png" />
+        <silo>
+            <storage index="1" farmId="1" />
+        </silo>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/buyingStationLiquidManure/buyingStationLiquidManure.xml" uniqueId="placeabledb04e415d03156dd234524ffaff2fb1d" position="-995.258 19.981 -132.749" rotation="0.00 -0.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/placeables/shared/buyingStations/buyingStationLiquidManure/mapIcon_buyingStationLiquidManure.png" />
+        <sellingStation>
+            <stats fillType="LIQUIDMANURE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="3398906.000000">
+                <curveBaseCurve nominalAmplitude="0.001320" nominalAmplitudeVariation="0.004950" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.001811" period="73970400.000000" time="55477804.000000" />
+                <curve1 nominalAmplitude="0.000660" nominalAmplitudeVariation="0.000660" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000142" period="524553184.000000" time="48357740.000000" />
+            </stats>
+        </sellingStation>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/buyingStationManure/buyingStationManure.xml" uniqueId="placeable503c2e1cf3ac7a2272ae6bfceabbf6ad" position="-924.163 19.981 -141.460" rotation="0.00 -90.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/placeables/shared/buyingStations/buyingStationManure/mapIcon_buyingStationManure.png" />
+        <sellingStation>
+            <stats fillType="MANURE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="35166564.000000">
+                <curveBaseCurve nominalAmplitude="0.001320" nominalAmplitudeVariation="0.004950" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.001167" period="72630208.000000" time="54472656.000000" />
+                <curve1 nominalAmplitude="0.000660" nominalAmplitudeVariation="0.000660" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000788" period="401481536.000000" time="50842632.000000" />
+            </stats>
+        </sellingStation>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/warehouseLogisticUS/warehouseLogisticUS.xml" uniqueId="placeable7ca44d726123078dbd6bf6bd21924f80" position="-1572.520 19.050 -1421.530" rotation="180.00 -1.12 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <customImage filename="data/placeables/mapUS/warehouseLogisticUS/mapIcon_warehouseLogisticUS.png" />
+        <sellingStation>
+            <stats fillType="BUCKET" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="31281376.000000">
+                <curveBaseCurve nominalAmplitude="0.051600" nominalAmplitudeVariation="0.193500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.024414" period="94049440.000000" time="70537080.000000" />
+                <curve1 nominalAmplitude="0.025800" nominalAmplitudeVariation="0.025800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000469" period="556259008.000000" time="416458304.000000" />
+            </stats>
+            <stats fillType="CEMENTBRICKS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="46668172.000000">
+                <curveBaseCurve nominalAmplitude="0.063200" nominalAmplitudeVariation="0.237000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.149588" period="85974992.000000" time="21493748.000000" />
+                <curve1 nominalAmplitude="0.031600" nominalAmplitudeVariation="0.031600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.007659" period="470617248.000000" time="132557104.000000" />
+            </stats>
+            <stats fillType="CLOTHES" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.340000" nominalAmplitudeVariation="1.275000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="1.049829" period="70080024.000000" time="70012680.000000" />
+                <curve1 nominalAmplitude="0.170000" nominalAmplitudeVariation="0.170000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.171469" period="505555808.000000" time="25993748.000000" />
+            </stats>
+            <stats fillType="BARREL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="6898417.000000">
+                <curveBaseCurve nominalAmplitude="0.071200" nominalAmplitudeVariation="0.267000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.296542" period="58547560.000000" time="43910672.000000" />
+                <curve1 nominalAmplitude="0.035600" nominalAmplitudeVariation="0.035600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.041949" period="511954720.000000" time="366655392.000000" />
+            </stats>
+            <stats fillType="BATHTUB" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.068400" nominalAmplitudeVariation="0.256500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.101817" period="69322624.000000" time="50017908.000000" />
+                <curve1 nominalAmplitude="0.034200" nominalAmplitudeVariation="0.034200" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.058866" period="511414304.000000" time="180619568.000000" />
+            </stats>
+            <stats fillType="PREFABWALL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="39469336.000000">
+                <curveBaseCurve nominalAmplitude="0.198000" nominalAmplitudeVariation="0.742500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.267699" period="46478036.000000" time="11619509.000000" />
+                <curve1 nominalAmplitude="0.099000" nominalAmplitudeVariation="0.099000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.056697" period="459729280.000000" time="241195952.000000" />
+            </stats>
+            <stats fillType="RICESAPLINGS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19200.324219">
+                <curveBaseCurve nominalAmplitude="0.133200" nominalAmplitudeVariation="0.499500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.262920" period="69446416.000000" time="17361604.000000" />
+                <curve1 nominalAmplitude="0.066600" nominalAmplitudeVariation="0.066600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.007820" period="424484032.000000" time="135336640.000000" />
+            </stats>
+            <stats fillType="FABRIC" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="45159176.000000">
+                <curveBaseCurve nominalAmplitude="0.160000" nominalAmplitudeVariation="0.600000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.323974" period="70762592.000000" time="17690648.000000" />
+                <curve1 nominalAmplitude="0.080000" nominalAmplitudeVariation="0.080000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.136279" period="546501440.000000" time="181279392.000000" />
+            </stats>
+            <stats fillType="ROOFPLATES" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="15028631.000000">
+                <curveBaseCurve nominalAmplitude="0.063200" nominalAmplitudeVariation="0.237000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.152229" period="64155844.000000" time="48116884.000000" />
+                <curve1 nominalAmplitude="0.031600" nominalAmplitudeVariation="0.031600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.017989" period="562100736.000000" time="28750308.000000" />
+            </stats>
+            <stats fillType="WOODBEAM" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19200.324219">
+                <curveBaseCurve nominalAmplitude="0.116480" nominalAmplitudeVariation="0.436800" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.212345" period="73353208.000000" time="18338302.000000" />
+                <curve1 nominalAmplitude="0.058240" nominalAmplitudeVariation="0.058240" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.110258" period="586013632.000000" time="543785728.000000" />
+            </stats>
+            <stats fillType="CEMENT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="45627744.000000">
+                <curveBaseCurve nominalAmplitude="0.042000" nominalAmplitudeVariation="0.157500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.110828" period="77928288.000000" time="58446212.000000" />
+                <curve1 nominalAmplitude="0.021000" nominalAmplitudeVariation="0.021000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.038861" period="574477376.000000" time="486119104.000000" />
+            </stats>
+            <stats fillType="CARTONROLL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="47240312.000000">
+                <curveBaseCurve nominalAmplitude="0.116000" nominalAmplitudeVariation="0.435000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.300587" period="60270816.000000" time="15067704.000000" />
+                <curve1 nominalAmplitude="0.058000" nominalAmplitudeVariation="0.058000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.008712" period="443242208.000000" time="381004096.000000" />
+            </stats>
+            <stats fillType="FURNITURE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="946212.125000">
+                <curveBaseCurve nominalAmplitude="0.078000" nominalAmplitudeVariation="0.292500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.071593" period="68175704.000000" time="51131776.000000" />
+                <curve1 nominalAmplitude="0.039000" nominalAmplitudeVariation="0.039000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.016417" period="425148288.000000" time="231904288.000000" />
+            </stats>
+            <stats fillType="PAPERROLL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="18346272.000000">
+                <curveBaseCurve nominalAmplitude="0.128000" nominalAmplitudeVariation="0.480000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.211173" period="64003308.000000" time="16000827.000000" />
+                <curve1 nominalAmplitude="0.064000" nominalAmplitudeVariation="0.064000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.061122" period="513977280.000000" time="141749584.000000" />
+            </stats>
+            <stats fillType="PLANKS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="12885701.000000">
+                <curveBaseCurve nominalAmplitude="0.077640" nominalAmplitudeVariation="0.291150" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.099715" period="46557980.000000" time="11639495.000000" />
+                <curve1 nominalAmplitude="0.038820" nominalAmplitudeVariation="0.038820" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.046273" period="498374816.000000" time="458538560.000000" />
+            </stats>
+            <stats fillType="BOARDS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="6326433.000000">
+                <curveBaseCurve nominalAmplitude="0.052000" nominalAmplitudeVariation="0.195000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.083069" period="80170120.000000" time="60127588.000000" />
+                <curve1 nominalAmplitude="0.026000" nominalAmplitudeVariation="0.026000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.021044" period="490024640.000000" time="455521472.000000" />
+            </stats>
+            <stats fillType="ROPE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.202000" nominalAmplitudeVariation="0.757500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.524892" period="57892892.000000" time="5843490.000000" />
+                <curve1 nominalAmplitude="0.101000" nominalAmplitudeVariation="0.101000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.003057" period="598027648.000000" time="569130496.000000" />
+            </stats>
+        </sellingStation>
+    </placeable>
+    <placeable modName="RGC_Yukon_Back_Country_V2" filename="$moddir$RGC_Yukon_Back_Country_V2/maps/placeables/mapUS/farmersMarketUS/farmersMarketUS.xml" uniqueId="placeable7c3a9f3ccd2ae24cabe9441297cc4976" position="-841.562 19.971 -571.858" rotation="0.00 -0.00 0.00" age="0.000000" price="180000.000000" farmId="0">
+        <customImage filename="data/placeables/mapUS/farmersMarketUS/store_farmersMarketUS.png" />
+        <animatedObjects>
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+        </animatedObjects>
+        <sellingStation>
+            <stats fillType="WHEAT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="15526244.000000">
+                <curveBaseCurve nominalAmplitude="0.013480" nominalAmplitudeVariation="0.050550" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.031398" period="87579056.000000" time="21894764.000000" />
+                <curve1 nominalAmplitude="0.006740" nominalAmplitudeVariation="0.006740" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.002701" period="587109824.000000" time="390660608.000000" />
+            </stats>
+            <stats fillType="BARLEY" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="2434161.750000">
+                <curveBaseCurve nominalAmplitude="0.012520" nominalAmplitudeVariation="0.046950" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.002093" period="84281104.000000" time="63210828.000000" />
+                <curve1 nominalAmplitude="0.006260" nominalAmplitudeVariation="0.006260" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.011835" period="481897472.000000" time="188906864.000000" />
+            </stats>
+            <stats fillType="OAT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="41236796.000000">
+                <curveBaseCurve nominalAmplitude="0.021280" nominalAmplitudeVariation="0.079800" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.076245" period="93751608.000000" time="23437902.000000" />
+                <curve1 nominalAmplitude="0.010640" nominalAmplitudeVariation="0.010640" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.020951" period="465296736.000000" time="228116656.000000" />
+            </stats>
+            <stats fillType="CANOLA" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="43739716.000000">
+                <curveBaseCurve nominalAmplitude="0.024120" nominalAmplitudeVariation="0.090450" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.060553" period="84656456.000000" time="21164114.000000" />
+                <curve1 nominalAmplitude="0.012060" nominalAmplitudeVariation="0.012060" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.011600" period="488481920.000000" time="394786592.000000" />
+            </stats>
+            <stats fillType="SORGHUM" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="1758415.500000">
+                <curveBaseCurve nominalAmplitude="0.017200" nominalAmplitudeVariation="0.064500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.009187" period="67404248.000000" time="16851062.000000" />
+                <curve1 nominalAmplitude="0.008600" nominalAmplitudeVariation="0.008600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.014341" period="438666112.000000" time="330621472.000000" />
+            </stats>
+            <stats fillType="SUNFLOWER" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.026920" nominalAmplitudeVariation="0.100950" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.006932" period="82358336.000000" time="76474792.000000" />
+                <curve1 nominalAmplitude="0.013460" nominalAmplitudeVariation="0.013460" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.005801" period="547901824.000000" time="57170408.000000" />
+            </stats>
+            <stats fillType="SOYBEAN" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.031120" nominalAmplitudeVariation="0.116700" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.021532" period="54786284.000000" time="6266710.000000" />
+                <curve1 nominalAmplitude="0.015560" nominalAmplitudeVariation="0.015560" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.006594" period="525550880.000000" time="216680784.000000" />
+            </stats>
+            <stats fillType="MAIZE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="51757060.000000">
+                <curveBaseCurve nominalAmplitude="0.015200" nominalAmplitudeVariation="0.057000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.031512" period="94966304.000000" time="23741576.000000" />
+                <curve1 nominalAmplitude="0.007600" nominalAmplitudeVariation="0.007600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.009728" period="436001024.000000" time="122375688.000000" />
+            </stats>
+            <stats fillType="POTATO" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="21686242.000000">
+                <curveBaseCurve nominalAmplitude="0.008880" nominalAmplitudeVariation="0.033300" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.013191" period="84255752.000000" time="63191812.000000" />
+                <curve1 nominalAmplitude="0.004440" nominalAmplitudeVariation="0.004440" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.002702" period="406015520.000000" time="100238456.000000" />
+            </stats>
+            <stats fillType="SUGARBEET" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="5946768.500000">
+                <curveBaseCurve nominalAmplitude="0.006880" nominalAmplitudeVariation="0.025800" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.013107" period="73071760.000000" time="54803820.000000" />
+                <curve1 nominalAmplitude="0.003440" nominalAmplitudeVariation="0.003440" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.006668" period="409589344.000000" time="177910176.000000" />
+            </stats>
+            <stats fillType="BEETROOT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="2201919.000000">
+                <curveBaseCurve nominalAmplitude="0.004880" nominalAmplitudeVariation="0.018300" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.012277" period="74318128.000000" time="18579532.000000" />
+                <curve1 nominalAmplitude="0.002440" nominalAmplitudeVariation="0.002440" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.003150" period="453815936.000000" time="418157472.000000" />
+            </stats>
+            <stats fillType="CARROT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="44405792.000000">
+                <curveBaseCurve nominalAmplitude="0.005280" nominalAmplitudeVariation="0.019800" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.004529" period="85362296.000000" time="64021720.000000" />
+                <curve1 nominalAmplitude="0.002640" nominalAmplitudeVariation="0.002640" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000539" period="422967872.000000" time="125420104.000000" />
+            </stats>
+            <stats fillType="PARSNIP" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.005240" nominalAmplitudeVariation="0.019650" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.000685" period="59384468.000000" time="55304224.000000" />
+                <curve1 nominalAmplitude="0.002620" nominalAmplitudeVariation="0.002620" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.003052" period="407410048.000000" time="189699760.000000" />
+            </stats>
+            <stats fillType="COTTON" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="46628764.000000">
+                <curveBaseCurve nominalAmplitude="0.050080" nominalAmplitudeVariation="0.187800" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.006987" period="75832248.000000" time="18958062.000000" />
+                <curve1 nominalAmplitude="0.025040" nominalAmplitudeVariation="0.025040" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.022629" period="422562112.000000" time="291953600.000000" />
+            </stats>
+            <stats fillType="RICELONGGRAIN" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="29958842.000000">
+                <curveBaseCurve nominalAmplitude="0.021200" nominalAmplitudeVariation="0.079500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.048258" period="44296480.000000" time="11074120.000000" />
+                <curve1 nominalAmplitude="0.010600" nominalAmplitudeVariation="0.010600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.006716" period="563481152.000000" time="368507392.000000" />
+            </stats>
+            <stats fillType="RICE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="630444.250000">
+                <curveBaseCurve nominalAmplitude="0.044000" nominalAmplitudeVariation="0.165000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.095045" period="83930912.000000" time="62948180.000000" />
+                <curve1 nominalAmplitude="0.022000" nominalAmplitudeVariation="0.022000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.016382" period="525166080.000000" time="144657104.000000" />
+            </stats>
+            <stats fillType="GREENBEAN" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="18362766.000000">
+                <curveBaseCurve nominalAmplitude="0.028800" nominalAmplitudeVariation="0.108000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.075000" period="82122032.000000" time="61591524.000000" />
+                <curve1 nominalAmplitude="0.014400" nominalAmplitudeVariation="0.014400" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.026051" period="469615808.000000" time="67099148.000000" />
+            </stats>
+            <stats fillType="PEA" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="508511.437500">
+                <curveBaseCurve nominalAmplitude="0.041600" nominalAmplitudeVariation="0.156000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.030231" period="90719752.000000" time="22679938.000000" />
+                <curve1 nominalAmplitude="0.020800" nominalAmplitudeVariation="0.020800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.006433" period="594359488.000000" time="49970040.000000" />
+            </stats>
+            <stats fillType="SPINACH" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.008800" nominalAmplitudeVariation="0.033000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.001460" period="71643128.000000" time="71166408.000000" />
+                <curve1 nominalAmplitude="0.004400" nominalAmplitudeVariation="0.004400" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.005902" period="478237920.000000" time="436962400.000000" />
+            </stats>
+            <stats fillType="SUGARCANE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="49480288.000000">
+                <curveBaseCurve nominalAmplitude="0.004760" nominalAmplitudeVariation="0.017850" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.003270" period="89020096.000000" time="22255024.000000" />
+                <curve1 nominalAmplitude="0.002380" nominalAmplitudeVariation="0.002380" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.003176" period="558407424.000000" time="513708288.000000" />
+            </stats>
+            <stats fillType="WOODCHIPS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.012800" nominalAmplitudeVariation="0.048000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.038321" period="47496508.000000" time="38166396.000000" />
+                <curve1 nominalAmplitude="0.006400" nominalAmplitudeVariation="0.006400" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.009448" period="487470496.000000" time="294052320.000000" />
+            </stats>
+            <stats fillType="SUGARBEET_CUT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="36138524.000000">
+                <curveBaseCurve nominalAmplitude="0.008880" nominalAmplitudeVariation="0.033300" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.005618" period="81908976.000000" time="20477244.000000" />
+                <curve1 nominalAmplitude="0.004440" nominalAmplitudeVariation="0.004440" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.004181" period="441968576.000000" time="366974080.000000" />
+            </stats>
+            <stats fillType="SILAGE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.004840" nominalAmplitudeVariation="0.018150" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.007674" period="49149236.000000" time="10586221.000000" />
+                <curve1 nominalAmplitude="0.002420" nominalAmplitudeVariation="0.002420" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.001190" period="512145216.000000" time="458591104.000000" />
+            </stats>
+            <stats fillType="GRASS_WINDROW" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="3556114.750000">
+                <curveBaseCurve nominalAmplitude="0.001800" nominalAmplitudeVariation="0.006750" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.001641" period="61440884.000000" time="15360221.000000" />
+                <curve1 nominalAmplitude="0.000900" nominalAmplitudeVariation="0.000900" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000351" period="437189440.000000" time="214686000.000000" />
+            </stats>
+            <stats fillType="DRYGRASS_WINDROW" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="15817709.000000">
+                <curveBaseCurve nominalAmplitude="0.002240" nominalAmplitudeVariation="0.008400" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.004856" period="79512256.000000" time="59634192.000000" />
+                <curve1 nominalAmplitude="0.001120" nominalAmplitudeVariation="0.001120" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000466" period="429068352.000000" time="213574128.000000" />
+            </stats>
+            <stats fillType="STRAW" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.001640" nominalAmplitudeVariation="0.006150" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.001424" period="65730016.000000" time="43480720.000000" />
+                <curve1 nominalAmplitude="0.000820" nominalAmplitudeVariation="0.000820" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000007" period="511654400.000000" time="87556096.000000" />
+            </stats>
+            <stats fillType="GRAPE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="31203610.000000">
+                <curveBaseCurve nominalAmplitude="0.024120" nominalAmplitudeVariation="0.090450" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.029908" period="74545120.000000" time="55908840.000000" />
+                <curve1 nominalAmplitude="0.012060" nominalAmplitudeVariation="0.012060" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.006554" period="431008896.000000" time="248858048.000000" />
+            </stats>
+            <stats fillType="OLIVE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="16057867.000000">
+                <curveBaseCurve nominalAmplitude="0.024120" nominalAmplitudeVariation="0.090450" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.037250" period="74428568.000000" time="55821424.000000" />
+                <curve1 nominalAmplitude="0.012060" nominalAmplitudeVariation="0.012060" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.009910" period="513281856.000000" time="547399.687500" />
+            </stats>
+            <stats fillType="MILK" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="17786782.000000">
+                <curveBaseCurve nominalAmplitude="0.028000" nominalAmplitudeVariation="0.105000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.041192" period="92698216.000000" time="23174554.000000" />
+                <curve1 nominalAmplitude="0.014000" nominalAmplitudeVariation="0.014000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.007569" period="450646784.000000" time="214721856.000000" />
+            </stats>
+            <stats fillType="BUFFALOMILK" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="19729992.000000">
+                <curveBaseCurve nominalAmplitude="0.140000" nominalAmplitudeVariation="0.525000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.455001" period="60991816.000000" time="45743860.000000" />
+                <curve1 nominalAmplitude="0.070000" nominalAmplitudeVariation="0.070000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.026591" period="588374912.000000" time="364770880.000000" />
+            </stats>
+            <stats fillType="WOOL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="13740213.000000">
+                <curveBaseCurve nominalAmplitude="0.037600" nominalAmplitudeVariation="0.141000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.041952" period="83785320.000000" time="20946330.000000" />
+                <curve1 nominalAmplitude="0.018800" nominalAmplitudeVariation="0.018800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.024149" period="537554944.000000" time="484597856.000000" />
+            </stats>
+            <stats fillType="EGG" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.044800" nominalAmplitudeVariation="0.168000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.039548" period="90806032.000000" time="68025304.000000" />
+                <curve1 nominalAmplitude="0.022400" nominalAmplitudeVariation="0.022400" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.018945" period="570174656.000000" time="52906024.000000" />
+            </stats>
+            <stats fillType="HONEY" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="38388556.000000">
+                <curveBaseCurve nominalAmplitude="0.040000" nominalAmplitudeVariation="0.150000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.003450" period="79128640.000000" time="19782160.000000" />
+                <curve1 nominalAmplitude="0.020000" nominalAmplitudeVariation="0.020000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.020768" period="560829568.000000" time="238785216.000000" />
+            </stats>
+            <stats fillType="LETTUCE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="47397228.000000">
+                <curveBaseCurve nominalAmplitude="0.039600" nominalAmplitudeVariation="0.148500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.031742" period="74011984.000000" time="18502996.000000" />
+                <curve1 nominalAmplitude="0.019800" nominalAmplitudeVariation="0.019800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.021554" period="499538880.000000" time="140958816.000000" />
+            </stats>
+            <stats fillType="TOMATO" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="49679432.000000">
+                <curveBaseCurve nominalAmplitude="0.020000" nominalAmplitudeVariation="0.075000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.049300" period="61334332.000000" time="15333583.000000" />
+                <curve1 nominalAmplitude="0.010000" nominalAmplitudeVariation="0.010000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.005343" period="529008704.000000" time="152347104.000000" />
+            </stats>
+            <stats fillType="STRAWBERRY" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="4374942.500000">
+                <curveBaseCurve nominalAmplitude="0.018000" nominalAmplitudeVariation="0.067500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.046284" period="92843640.000000" time="69632728.000000" />
+                <curve1 nominalAmplitude="0.009000" nominalAmplitudeVariation="0.009000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.008870" period="560114496.000000" time="344057600.000000" />
+            </stats>
+            <stats fillType="SPRING_ONION" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="16719059.000000">
+                <curveBaseCurve nominalAmplitude="0.018000" nominalAmplitudeVariation="0.067500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.033745" period="80972056.000000" time="60729040.000000" />
+                <curve1 nominalAmplitude="0.009000" nominalAmplitudeVariation="0.009000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.002892" period="407939616.000000" time="217995024.000000" />
+            </stats>
+            <stats fillType="NAPACABBAGE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="3174104.500000">
+                <curveBaseCurve nominalAmplitude="0.014000" nominalAmplitudeVariation="0.052500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.029990" period="85822320.000000" time="64366744.000000" />
+                <curve1 nominalAmplitude="0.007000" nominalAmplitudeVariation="0.007000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.013857" period="437695008.000000" time="397760288.000000" />
+            </stats>
+            <stats fillType="CHILLI" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="27593310.000000">
+                <curveBaseCurve nominalAmplitude="0.018000" nominalAmplitudeVariation="0.067500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.003072" period="53174336.000000" time="39880752.000000" />
+                <curve1 nominalAmplitude="0.009000" nominalAmplitudeVariation="0.009000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.011332" period="559526080.000000" time="476273600.000000" />
+            </stats>
+            <stats fillType="GARLIC" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="3374670.000000">
+                <curveBaseCurve nominalAmplitude="0.018000" nominalAmplitudeVariation="0.067500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.047185" period="94587120.000000" time="70940344.000000" />
+                <curve1 nominalAmplitude="0.009000" nominalAmplitudeVariation="0.009000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.003912" period="473985184.000000" time="276867936.000000" />
+            </stats>
+            <stats fillType="ENOKI" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="3823826.750000">
+                <curveBaseCurve nominalAmplitude="0.016800" nominalAmplitudeVariation="0.063000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.000313" period="84351272.000000" time="63263452.000000" />
+                <curve1 nominalAmplitude="0.008400" nominalAmplitudeVariation="0.008400" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.002684" period="523383200.000000" time="16027374.000000" />
+            </stats>
+            <stats fillType="OYSTER" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="45165752.000000">
+                <curveBaseCurve nominalAmplitude="0.034600" nominalAmplitudeVariation="0.129750" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.020351" period="76523208.000000" time="57392404.000000" />
+                <curve1 nominalAmplitude="0.017300" nominalAmplitudeVariation="0.017300" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.015318" period="423559648.000000" time="155537408.000000" />
+            </stats>
+            <stats fillType="BOARDS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="18946696.000000">
+                <curveBaseCurve nominalAmplitude="0.052000" nominalAmplitudeVariation="0.195000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.070627" period="64030104.000000" time="48022576.000000" />
+                <curve1 nominalAmplitude="0.026000" nominalAmplitudeVariation="0.026000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.026146" period="481460576.000000" time="194067264.000000" />
+            </stats>
+            <stats fillType="PLANKS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.077640" nominalAmplitudeVariation="0.291150" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.133558" period="80026680.000000" time="1663311.000000" />
+                <curve1 nominalAmplitude="0.038820" nominalAmplitudeVariation="0.038820" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.013706" period="518209088.000000" time="353845344.000000" />
+            </stats>
+            <stats fillType="WOODBEAM" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="46135052.000000">
+                <curveBaseCurve nominalAmplitude="0.116480" nominalAmplitudeVariation="0.436800" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.189964" period="49397468.000000" time="12349367.000000" />
+                <curve1 nominalAmplitude="0.058240" nominalAmplitudeVariation="0.058240" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.077568" period="563116544.000000" time="149156944.000000" />
+            </stats>
+            <stats fillType="PREFABWALL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="4058081.500000">
+                <curveBaseCurve nominalAmplitude="0.198000" nominalAmplitudeVariation="0.742500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.413931" period="45646508.000000" time="34234880.000000" />
+                <curve1 nominalAmplitude="0.099000" nominalAmplitudeVariation="0.099000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.175910" period="512771008.000000" time="4842275.000000" />
+            </stats>
+            <stats fillType="FLOUR" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="11843416.000000">
+                <curveBaseCurve nominalAmplitude="0.027600" nominalAmplitudeVariation="0.103500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.002565" period="83609328.000000" time="20902332.000000" />
+                <curve1 nominalAmplitude="0.013800" nominalAmplitudeVariation="0.013800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.023706" period="435818688.000000" time="85867880.000000" />
+            </stats>
+            <stats fillType="RICEFLOUR" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.036400" nominalAmplitudeVariation="0.136500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.016000" period="75396944.000000" time="5432729.000000" />
+                <curve1 nominalAmplitude="0.018200" nominalAmplitudeVariation="0.018200" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.024000" period="444479360.000000" time="236587424.000000" />
+            </stats>
+            <stats fillType="BREAD" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.066000" nominalAmplitudeVariation="0.247500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.156672" period="67653128.000000" time="50663740.000000" />
+                <curve1 nominalAmplitude="0.033000" nominalAmplitudeVariation="0.033000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.032652" period="564085696.000000" time="93092248.000000" />
+            </stats>
+            <stats fillType="CAKE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="13212178.000000">
+                <curveBaseCurve nominalAmplitude="0.132000" nominalAmplitudeVariation="0.495000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.004082" period="64688044.000000" time="16172011.000000" />
+                <curve1 nominalAmplitude="0.066000" nominalAmplitudeVariation="0.066000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000380" period="489305312.000000" time="345626816.000000" />
+            </stats>
+            <stats fillType="MILK_BOTTLED" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.023200" nominalAmplitudeVariation="0.087000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.036696" period="55538944.000000" time="610541.062500" />
+                <curve1 nominalAmplitude="0.011600" nominalAmplitudeVariation="0.011600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.005135" period="584406912.000000" time="314365984.000000" />
+            </stats>
+            <stats fillType="GOATMILK_BOTTLED" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.084400" nominalAmplitudeVariation="0.316500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.109881" period="60912080.000000" time="14049976.000000" />
+                <curve1 nominalAmplitude="0.042200" nominalAmplitudeVariation="0.042200" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.042977" period="549251520.000000" time="507874176.000000" />
+            </stats>
+            <stats fillType="BUFFALOMILK_BOTTLED" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="35378896.000000">
+                <curveBaseCurve nominalAmplitude="0.099600" nominalAmplitudeVariation="0.373500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.424097" period="75676928.000000" time="18919232.000000" />
+                <curve1 nominalAmplitude="0.049800" nominalAmplitudeVariation="0.049800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.036010" period="468014528.000000" time="192174960.000000" />
+            </stats>
+            <stats fillType="BUTTER" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.044800" nominalAmplitudeVariation="0.168000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.097381" period="57728492.000000" time="41035484.000000" />
+                <curve1 nominalAmplitude="0.022400" nominalAmplitudeVariation="0.022400" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.012823" period="462683680.000000" time="424734496.000000" />
+            </stats>
+            <stats fillType="CHEESE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.072000" nominalAmplitudeVariation="0.270000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.191143" period="90619544.000000" time="1191530.500000" />
+                <curve1 nominalAmplitude="0.036000" nominalAmplitudeVariation="0.036000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.050388" period="493239968.000000" time="241777024.000000" />
+            </stats>
+            <stats fillType="BUFFALOMOZZARELLA" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="14651074.000000">
+                <curveBaseCurve nominalAmplitude="0.300000" nominalAmplitudeVariation="1.125000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.004403" period="81207136.000000" time="20301784.000000" />
+                <curve1 nominalAmplitude="0.150000" nominalAmplitudeVariation="0.150000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.227973" period="441440032.000000" time="209538848.000000" />
+            </stats>
+            <stats fillType="GOATCHEESE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="31581804.000000">
+                <curveBaseCurve nominalAmplitude="0.070400" nominalAmplitudeVariation="0.264000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.081818" period="89118512.000000" time="22279628.000000" />
+                <curve1 nominalAmplitude="0.035200" nominalAmplitudeVariation="0.035200" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.024143" period="444374912.000000" time="238748992.000000" />
+            </stats>
+            <stats fillType="CHOCOLATE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="19596422.000000">
+                <curveBaseCurve nominalAmplitude="0.080000" nominalAmplitudeVariation="0.300000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.105497" period="61306304.000000" time="45979728.000000" />
+                <curve1 nominalAmplitude="0.040000" nominalAmplitudeVariation="0.040000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.004436" period="535716640.000000" time="322810080.000000" />
+            </stats>
+            <stats fillType="POTATOCHIPS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.060000" nominalAmplitudeVariation="0.225000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.068771" period="90936112.000000" time="2830693.000000" />
+                <curve1 nominalAmplitude="0.030000" nominalAmplitudeVariation="0.030000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.016776" period="479957504.000000" time="206645072.000000" />
+            </stats>
+            <stats fillType="RICEROLLS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="108383.093750">
+                <curveBaseCurve nominalAmplitude="0.062000" nominalAmplitudeVariation="0.232500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.081751" period="44303372.000000" time="11075843.000000" />
+                <curve1 nominalAmplitude="0.031000" nominalAmplitudeVariation="0.031000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.061680" period="404806912.000000" time="335712896.000000" />
+            </stats>
+            <stats fillType="FERMENTEDNAPACABBAGE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="8207576.000000">
+                <curveBaseCurve nominalAmplitude="0.026000" nominalAmplitudeVariation="0.097500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.048779" period="66603232.000000" time="49952424.000000" />
+                <curve1 nominalAmplitude="0.013000" nominalAmplitudeVariation="0.013000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.023837" period="498434720.000000" time="121329648.000000" />
+            </stats>
+            <stats fillType="PRESERVEDCARROTS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="17813238.000000">
+                <curveBaseCurve nominalAmplitude="0.023200" nominalAmplitudeVariation="0.087000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.028891" period="69675032.000000" time="17418758.000000" />
+                <curve1 nominalAmplitude="0.011600" nominalAmplitudeVariation="0.011600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000240" period="494038016.000000" time="372301504.000000" />
+            </stats>
+            <stats fillType="PRESERVEDPARSNIP" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="47234876.000000">
+                <curveBaseCurve nominalAmplitude="0.023120" nominalAmplitudeVariation="0.086700" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.062792" period="90165608.000000" time="22541402.000000" />
+                <curve1 nominalAmplitude="0.011560" nominalAmplitudeVariation="0.011560" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.003495" period="582871360.000000" time="16502961.000000" />
+            </stats>
+            <stats fillType="PRESERVEDBEETROOT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="17537632.000000">
+                <curveBaseCurve nominalAmplitude="0.022400" nominalAmplitudeVariation="0.084000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.019522" period="93710072.000000" time="70282552.000000" />
+                <curve1 nominalAmplitude="0.011200" nominalAmplitudeVariation="0.011200" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.006213" period="519296672.000000" time="387286400.000000" />
+            </stats>
+            <stats fillType="NOODLESOUP" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="25924726.000000">
+                <curveBaseCurve nominalAmplitude="0.062000" nominalAmplitudeVariation="0.232500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.254567" period="71248872.000000" time="53436652.000000" />
+                <curve1 nominalAmplitude="0.031000" nominalAmplitudeVariation="0.031000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.018855" period="562809664.000000" time="343404160.000000" />
+            </stats>
+            <stats fillType="SOUPCANSMIXED" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="11257930.000000">
+                <curveBaseCurve nominalAmplitude="0.037600" nominalAmplitudeVariation="0.141000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.081293" period="88293520.000000" time="22073380.000000" />
+                <curve1 nominalAmplitude="0.018800" nominalAmplitudeVariation="0.018800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.012251" period="439979872.000000" time="271318944.000000" />
+            </stats>
+            <stats fillType="SOUPCANSCARROTS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="46788452.000000">
+                <curveBaseCurve nominalAmplitude="0.035400" nominalAmplitudeVariation="0.132750" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.021228" period="70871688.000000" time="17717922.000000" />
+                <curve1 nominalAmplitude="0.017700" nominalAmplitudeVariation="0.017700" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.026305" period="521729088.000000" time="512832736.000000" />
+            </stats>
+            <stats fillType="SOUPCANSPARSNIP" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="27680072.000000">
+                <curveBaseCurve nominalAmplitude="0.035200" nominalAmplitudeVariation="0.132000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.064921" period="78141648.000000" time="58606236.000000" />
+                <curve1 nominalAmplitude="0.017600" nominalAmplitudeVariation="0.017600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.030976" period="517803744.000000" time="161012208.000000" />
+            </stats>
+            <stats fillType="SOUPCANSBEETROOT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19783.470703">
+                <curveBaseCurve nominalAmplitude="0.033800" nominalAmplitudeVariation="0.126750" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.010443" period="66493276.000000" time="16623319.000000" />
+                <curve1 nominalAmplitude="0.016900" nominalAmplitudeVariation="0.016900" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.022324" period="427251328.000000" time="116956720.000000" />
+            </stats>
+            <stats fillType="SOUPCANSPOTATO" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.049800" nominalAmplitudeVariation="0.186750" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.087471" period="76415856.000000" time="39816012.000000" />
+                <curve1 nominalAmplitude="0.024900" nominalAmplitudeVariation="0.024900" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.026378" period="523658496.000000" time="51696728.000000" />
+            </stats>
+            <stats fillType="FABRIC" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19783.470703">
+                <curveBaseCurve nominalAmplitude="0.160000" nominalAmplitudeVariation="0.600000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.359142" period="84939800.000000" time="21234950.000000" />
+                <curve1 nominalAmplitude="0.080000" nominalAmplitudeVariation="0.080000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.075904" period="487219200.000000" time="408630560.000000" />
+            </stats>
+            <stats fillType="CLOTHES" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="12777042.000000">
+                <curveBaseCurve nominalAmplitude="0.340000" nominalAmplitudeVariation="1.275000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.112907" period="79271568.000000" time="59453680.000000" />
+                <curve1 nominalAmplitude="0.170000" nominalAmplitudeVariation="0.170000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.204735" period="534078112.000000" time="84581648.000000" />
+            </stats>
+            <stats fillType="SUGAR" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="48745776.000000">
+                <curveBaseCurve nominalAmplitude="0.020000" nominalAmplitudeVariation="0.075000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.046471" period="75142520.000000" time="18785630.000000" />
+                <curve1 nominalAmplitude="0.010000" nominalAmplitudeVariation="0.010000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.017712" period="428611072.000000" time="202300512.000000" />
+            </stats>
+            <stats fillType="CEREAL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.152000" nominalAmplitudeVariation="0.570000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.354572" period="52994924.000000" time="49417664.000000" />
+                <curve1 nominalAmplitude="0.076000" nominalAmplitudeVariation="0.076000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.088727" period="466159104.000000" time="108805856.000000" />
+            </stats>
+            <stats fillType="FURNITURE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="43257272.000000">
+                <curveBaseCurve nominalAmplitude="0.078000" nominalAmplitudeVariation="0.292500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.027859" period="57231296.000000" time="14307824.000000" />
+                <curve1 nominalAmplitude="0.039000" nominalAmplitudeVariation="0.039000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.003157" period="563879936.000000" time="201750528.000000" />
+            </stats>
+            <stats fillType="CARTONROLL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19783.470703">
+                <curveBaseCurve nominalAmplitude="0.116000" nominalAmplitudeVariation="0.435000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.139650" period="65341624.000000" time="16335406.000000" />
+                <curve1 nominalAmplitude="0.058000" nominalAmplitudeVariation="0.058000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.081905" period="575024384.000000" time="51867848.000000" />
+            </stats>
+            <stats fillType="PAPERROLL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="51198756.000000">
+                <curveBaseCurve nominalAmplitude="0.128000" nominalAmplitudeVariation="0.480000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.210018" period="61370804.000000" time="46028104.000000" />
+                <curve1 nominalAmplitude="0.064000" nominalAmplitudeVariation="0.064000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.046343" period="583810304.000000" time="397424448.000000" />
+            </stats>
+            <stats fillType="SUNFLOWER_OIL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="50201076.000000">
+                <curveBaseCurve nominalAmplitude="0.071200" nominalAmplitudeVariation="0.267000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.005288" period="74974848.000000" time="18743712.000000" />
+                <curve1 nominalAmplitude="0.035600" nominalAmplitudeVariation="0.035600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.069747" period="497055872.000000" time="354286336.000000" />
+            </stats>
+            <stats fillType="CANOLA_OIL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="25397022.000000">
+                <curveBaseCurve nominalAmplitude="0.065600" nominalAmplitudeVariation="0.246000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.136408" period="62631004.000000" time="46973256.000000" />
+                <curve1 nominalAmplitude="0.032800" nominalAmplitudeVariation="0.032800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.055155" period="536174720.000000" time="71050280.000000" />
+            </stats>
+            <stats fillType="OLIVE_OIL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="18075406.000000">
+                <curveBaseCurve nominalAmplitude="0.097600" nominalAmplitudeVariation="0.366000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.155049" period="59227156.000000" time="14806789.000000" />
+                <curve1 nominalAmplitude="0.048800" nominalAmplitudeVariation="0.048800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.068304" period="596736576.000000" time="594682304.000000" />
+            </stats>
+            <stats fillType="RICE_OIL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="43718892.000000">
+                <curveBaseCurve nominalAmplitude="0.071200" nominalAmplitudeVariation="0.267000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.129251" period="76870680.000000" time="57653008.000000" />
+                <curve1 nominalAmplitude="0.035600" nominalAmplitudeVariation="0.035600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.034281" period="512621664.000000" time="51854992.000000" />
+            </stats>
+            <stats fillType="RAISINS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="13036069.000000">
+                <curveBaseCurve nominalAmplitude="0.065200" nominalAmplitudeVariation="0.244500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.092003" period="73413232.000000" time="55059928.000000" />
+                <curve1 nominalAmplitude="0.032600" nominalAmplitudeVariation="0.032600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.000887" period="436582496.000000" time="430186368.000000" />
+            </stats>
+            <stats fillType="GRAPEJUICE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="19482120.000000">
+                <curveBaseCurve nominalAmplitude="0.066000" nominalAmplitudeVariation="0.247500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.155893" period="47848452.000000" time="35886340.000000" />
+                <curve1 nominalAmplitude="0.033000" nominalAmplitudeVariation="0.033000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.037033" period="422563808.000000" time="65459128.000000" />
+            </stats>
+            <stats fillType="CEMENT" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="6923319.000000">
+                <curveBaseCurve nominalAmplitude="0.042000" nominalAmplitudeVariation="0.157500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.113642" period="64798412.000000" time="16199603.000000" />
+                <curve1 nominalAmplitude="0.021000" nominalAmplitudeVariation="0.021000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.032084" period="465862016.000000" time="328429824.000000" />
+            </stats>
+            <stats fillType="BARREL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="40629500.000000">
+                <curveBaseCurve nominalAmplitude="0.071200" nominalAmplitudeVariation="0.267000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.085822" period="65481284.000000" time="49110964.000000" />
+                <curve1 nominalAmplitude="0.035600" nominalAmplitudeVariation="0.035600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.027872" period="547416704.000000" time="481884672.000000" />
+            </stats>
+            <stats fillType="BATHTUB" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.068400" nominalAmplitudeVariation="0.256500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.156652" period="84432936.000000" time="2807033.500000" />
+                <curve1 nominalAmplitude="0.034200" nominalAmplitudeVariation="0.034200" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.055614" period="482856320.000000" time="392913344.000000" />
+            </stats>
+            <stats fillType="BUCKET" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="19781.910156">
+                <curveBaseCurve nominalAmplitude="0.051600" nominalAmplitudeVariation="0.193500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.071003" period="73345776.000000" time="18336444.000000" />
+                <curve1 nominalAmplitude="0.025800" nominalAmplitudeVariation="0.025800" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.014279" period="403848448.000000" time="391794080.000000" />
+            </stats>
+            <stats fillType="ROOFPLATES" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="12023767.000000">
+                <curveBaseCurve nominalAmplitude="0.063200" nominalAmplitudeVariation="0.237000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.149280" period="55769308.000000" time="41826980.000000" />
+                <curve1 nominalAmplitude="0.031600" nominalAmplitudeVariation="0.031600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.022036" period="423707520.000000" time="409107232.000000" />
+            </stats>
+            <stats fillType="ROPE" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="21343570.000000">
+                <curveBaseCurve nominalAmplitude="0.202000" nominalAmplitudeVariation="0.757500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.378031" period="71777232.000000" time="53832928.000000" />
+                <curve1 nominalAmplitude="0.101000" nominalAmplitudeVariation="0.101000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.086804" period="580128320.000000" time="273650880.000000" />
+            </stats>
+            <stats fillType="CANNED_PEAS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="32922828.000000">
+                <curveBaseCurve nominalAmplitude="0.103840" nominalAmplitudeVariation="0.389400" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.266373" period="92885200.000000" time="69663896.000000" />
+                <curve1 nominalAmplitude="0.051920" nominalAmplitudeVariation="0.051920" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.091021" period="436162336.000000" time="360443264.000000" />
+            </stats>
+            <stats fillType="CEMENTBRICKS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="1823660.125000">
+                <curveBaseCurve nominalAmplitude="0.063200" nominalAmplitudeVariation="0.237000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.094113" period="80170808.000000" time="20042702.000000" />
+                <curve1 nominalAmplitude="0.031600" nominalAmplitudeVariation="0.031600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.038008" period="477883776.000000" time="256688224.000000" />
+            </stats>
+            <stats fillType="SPINACH_BAGS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="2227259.000000">
+                <curveBaseCurve nominalAmplitude="0.031000" nominalAmplitudeVariation="0.116250" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.065432" period="69411352.000000" time="17352838.000000" />
+                <curve1 nominalAmplitude="0.015500" nominalAmplitudeVariation="0.015500" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.027913" period="422660288.000000" time="109457392.000000" />
+            </stats>
+            <stats fillType="JARRED_GREENBEAN" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="41420344.000000">
+                <curveBaseCurve nominalAmplitude="0.075440" nominalAmplitudeVariation="0.282900" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.058557" period="92416312.000000" time="23104078.000000" />
+                <curve1 nominalAmplitude="0.037720" nominalAmplitudeVariation="0.037720" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.026755" period="462151488.000000" time="409760640.000000" />
+            </stats>
+            <stats fillType="RICE_BAGS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="10555204.000000">
+                <curveBaseCurve nominalAmplitude="0.058560" nominalAmplitudeVariation="0.219600" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.102669" period="91929376.000000" time="22982344.000000" />
+                <curve1 nominalAmplitude="0.029280" nominalAmplitudeVariation="0.029280" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.020980" period="472356096.000000" time="123532600.000000" />
+            </stats>
+            <stats fillType="RICE_BOXES" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.109200" nominalAmplitudeVariation="0.409500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.157291" period="91017648.000000" time="11770949.000000" />
+                <curve1 nominalAmplitude="0.054600" nominalAmplitudeVariation="0.054600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.093066" period="599588032.000000" time="459281792.000000" />
+            </stats>
+            <stats fillType="SEEDS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="34287988.000000">
+                <curveBaseCurve nominalAmplitude="0.011880" nominalAmplitudeVariation="0.044550" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.010443" period="73309096.000000" time="18327274.000000" />
+                <curve1 nominalAmplitude="0.005940" nominalAmplitudeVariation="0.005940" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.004023" period="594230016.000000" time="293421088.000000" />
+            </stats>
+            <stats fillType="WATER" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="33704672.000000">
+                <curveBaseCurve nominalAmplitude="0.004000" nominalAmplitudeVariation="0.015000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.005330" period="64083840.000000" time="16020960.000000" />
+                <curve1 nominalAmplitude="0.002000" nominalAmplitudeVariation="0.002000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.002238" period="447867776.000000" time="348842976.000000" />
+            </stats>
+            <stats fillType="CHAFF" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.001680" nominalAmplitudeVariation="0.006300" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.001278" period="65518508.000000" time="33333222.000000" />
+                <curve1 nominalAmplitude="0.000840" nominalAmplitudeVariation="0.000840" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.001296" period="537114560.000000" time="535437376.000000" />
+            </stats>
+            <stats fillType="DIESEL" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="45928496.000000">
+                <curveBaseCurve nominalAmplitude="0.060000" nominalAmplitudeVariation="0.225000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.048914" period="71302232.000000" time="17825558.000000" />
+                <curve1 nominalAmplitude="0.030000" nominalAmplitudeVariation="0.030000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.016422" period="484357376.000000" time="353378880.000000" />
+            </stats>
+            <stats fillType="DEF" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="true" nextPlateauNumber="1" plateauDuration="51840000" meanValue="0.000000" plateauTime="38634132.000000">
+                <curveBaseCurve nominalAmplitude="0.036000" nominalAmplitudeVariation="0.135000" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="-0.025739" period="70496832.000000" time="52872624.000000" />
+                <curve1 nominalAmplitude="0.018000" nominalAmplitudeVariation="0.018000" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.007805" period="570149120.000000" time="557944768.000000" />
+            </stats>
+            <stats fillType="RICESAPLINGS" received="0.000000" paid="0.000000" priceVersion="1" isInPlateau="false" nextPlateauNumber="0" plateauDuration="51840000" meanValue="0.000000" plateauTime="0.000000">
+                <curveBaseCurve nominalAmplitude="0.133200" nominalAmplitudeVariation="0.499500" amplitudeDistribution="2" nominalPeriod="172800000" nominalPeriodVariation="64800000" periodDistribution="1" amplitude="0.191120" period="85309744.000000" time="18092048.000000" />
+                <curve1 nominalAmplitude="0.066600" nominalAmplitudeVariation="0.066600" amplitudeDistribution="1" nominalPeriod="604800000" nominalPeriodVariation="120960000" periodDistribution="1" amplitude="0.104858" period="520608480.000000" time="306145632.000000" />
+            </stats>
+        </sellingStation>
+    </placeable>
+    <placeable modName="FS25_Niges_Coastal_Log_Ship" filename="$moddir$FS25_Niges_Coastal_Log_Ship/placeables/coastalLogShip.xml" uniqueId="placeablee14d468410c58842323bcf3322036fa2" position="-1563.634 9.914 -1586.619" rotation="0.00 -70.01 0.00" age="4.000000" price="185000.000000" farmId="0" yukonNpcPreviousFarm="1">
+        <FS25_Niges_Coastal_Log_Ship>
+            <coastalLogShip volume="0.000000" gross="0.000000" advance="0.000000" totalVolume="0.000000" totalAdvance="0.000000" totalExport="0.000000" remainingMs="0.000000" payable="0.000000" returnAtDay="0.000000" shipments="0" logs="0" cargoFarmId="0" mode="2" exporting="false" operating="true" craneWorking="true" />
+        </FS25_Niges_Coastal_Log_Ship>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonRoadworks001" position="-1955.659 18.623 -430.588" rotation="0.00 -15.00 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FSM_CrushableObjects_FS25" filename="$moddir$FSM_CrushableObjects_FS25/coreteBarriersSmall.xml" uniqueId="yukonRoadworks002" position="-1251.000 15.272 1759.000" rotation="-0.00 90.00 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FSM_CrushableObjects_FS25>
+            <placeableDestructibleObject groupId="2.000000" />
+        </FSM_CrushableObjects_FS25>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout001" position="-84.490 17.735 -775.350" rotation="0.00 -4.30 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="5.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout015" position="-980.710 9.992 -1732.130" rotation="0.00 -87.80 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="46.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout030" position="-1314.740 16.358 -944.780" rotation="180.00 58.10 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="64.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout031" position="-1321.990 16.350 -944.510" rotation="0.00 -75.60 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="66.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout034" position="397.650 11.984 -1753.800" rotation="0.00 69.40 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="69.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout035" position="416.920 11.626 -1738.700" rotation="0.00 -69.70 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="70.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout049" position="1480.180 10.405 513.190" rotation="180.00 -77.70 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="96.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout050" position="976.720 10.000 -315.250" rotation="180.00 30.10 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="98.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout053" position="218.660 10.062 -569.350" rotation="0.00 67.40 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="104.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout062" position="1939.300 13.626 -109.390" rotation="0.00 -6.80 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="122.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout064" position="1907.420 12.093 -101.770" rotation="180.00 77.80 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="124.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout065" position="504.440 9.992 223.730" rotation="180.00 -20.70 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="126.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout066" position="490.380 9.992 229.030" rotation="0.00 89.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="127.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout067" position="482.570 9.992 215.430" rotation="0.00 35.30 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="128.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout080" position="-3.440 10.996 634.360" rotation="180.00 -1.60 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="150.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout081" position="-12.230 10.996 635.520" rotation="0.00 9.40 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="152.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout083" position="1797.770 16.630 -743.030" rotation="0.00 36.10 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="155.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout084" position="1795.980 16.615 -748.240" rotation="0.00 58.70 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="156.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout085" position="1803.410 16.584 -759.460" rotation="0.00 29.20 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="157.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout095" position="-1062.680 10.996 -1213.260" rotation="180.00 1.50 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="167.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout096" position="-1053.400 10.988 -1238.350" rotation="0.00 79.40 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="168.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="placeable3ea770548f8a72e1ed499a42a571a7a1" position="1998.855 29.708 176.772" rotation="0.00 65.43 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="196.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0004" position="337.641 9.993 -1242.044" rotation="-180.00 32.62 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="198.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0031" position="262.673 6.821 -131.151" rotation="-180.00 5.34 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="211.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0037" position="942.737 141.919 -950.166" rotation="0.00 1.65 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="215.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0054" position="1674.669 11.003 240.619" rotation="0.00 -1.46 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="225.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0061" position="786.644 9.996 381.534" rotation="0.00 61.81 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="227.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0067" position="1676.713 10.999 292.195" rotation="-180.00 26.62 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="229.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0069" position="1674.833 11.000 296.030" rotation="-180.00 26.58 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="231.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0079" position="1038.440 6.068 1025.013" rotation="0.00 -85.21 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="235.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0089" position="2004.699 85.381 757.363" rotation="-180.00 62.85 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="243.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0097" position="2005.121 52.301 492.459" rotation="0.00 -13.83 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="245.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0129" position="-1131.251 20.472 1583.778" rotation="-180.00 -45.58 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="41.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0182" position="816.346 100.581 -1246.687" rotation="-180.00 39.53 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="87.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0184" position="810.345 98.152 -1249.532" rotation="-180.00 71.06 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="89.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0188" position="1658.700 126.499 1655.335" rotation="0.00 -83.51 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="93.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="yukonBackCountry0196" position="1397.694 130.011 1535.270" rotation="-180.00 39.10 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="99.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="yukonBackCountry0060" position="512.702 7.366 288.742" rotation="0.00 -53.52 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="130.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="yukonBackCountry0086" position="1723.309 120.093 1705.991" rotation="-180.00 34.17 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="134.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="yukonBackCountry0095" position="2000.072 52.418 493.786" rotation="-180.00 -3.73 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="136.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="yukonBackCountry0130" position="-1132.071 20.441 1590.251" rotation="-180.00 -22.88 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="141.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout002" position="-76.460 17.805 -765.110" rotation="0.00 -71.60 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="14.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_WarningSigns" filename="$moddir$FS25_WarningSigns/xml/roadBarrierDouble.xml" uniqueId="yukonRoadblock022" position="762.292 9.992 1662.051" rotation="-180.00 -8.14 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_WarningSigns" filename="$moddir$FS25_WarningSigns/xml/roadBarrierDouble.xml" uniqueId="yukonRoadblock029" position="514.855 11.899 1714.002" rotation="-180.00 -1.66 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_WarningSigns" filename="$moddir$FS25_WarningSigns/xml/drum.xml" uniqueId="yukonRoadblock037" position="678.755 9.992 1673.766" rotation="0.00 -0.00 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_WarningSigns" filename="$moddir$FS25_WarningSigns/xml/drum.xml" uniqueId="yukonRoadblock038" position="676.447 10.000 1674.425" rotation="0.00 -0.00 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_WarningSigns" filename="$moddir$FS25_WarningSigns/xml/drum.xml" uniqueId="yukonRoadblock072" position="354.470 15.245 1711.972" rotation="0.00 -0.00 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_WarningSigns" filename="$moddir$FS25_WarningSigns/xml/drum.xml" uniqueId="yukonRoadblock073" position="352.074 15.300 1711.844" rotation="0.00 -0.00 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout021" position="-317.080 14.374 -1899.250" rotation="0.00 -74.70 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="54.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout048" position="1508.210 10.786 512.310" rotation="180.00 59.80 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="94.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout051" position="984.760 10.000 -305.100" rotation="180.00 9.60 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="100.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout052" position="240.990 10.218 -565.900" rotation="180.00 53.80 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="102.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout063" position="1930.950 13.206 -103.760" rotation="180.00 -82.70 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="123.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout082" position="-9.560 10.996 626.910" rotation="0.00 54.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="154.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout097" position="-1057.020 10.996 -1225.390" rotation="180.00 86.80 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="169.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout103" position="-639.370 11.043 326.820" rotation="180.00 4.40 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="175.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout104" position="-637.870 11.035 313.080" rotation="0.00 10.60 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="176.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout105" position="-644.300 11.035 297.760" rotation="0.00 44.20 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="177.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout106" position="1062.960 12.078 814.160" rotation="0.00 -25.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="178.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout107" position="1055.990 11.930 798.390" rotation="180.00 -27.10 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="179.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout139" position="954.680 9.992 112.710" rotation="0.00 24.50 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="222.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout140" position="940.810 9.992 114.180" rotation="180.00 16.00 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="223.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout159" position="-1537.750 17.331 -1351.990" rotation="180.00 -20.40 180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="252.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout160" position="-1540.060 17.549 -1367.490" rotation="180.00 71.90 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="254.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout163" position="478.850 10.366 -1390.430" rotation="0.00 67.10 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout164" position="481.190 10.319 -1375.470" rotation="180.00 -66.40 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout171" position="-384.240 10.996 664.690" rotation="0.00 89.30 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout172" position="-377.730 10.996 662.780" rotation="0.00 -37.60 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout173" position="-849.050 20.529 1059.830" rotation="180.00 -58.60 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout174" position="-859.270 20.537 1068.300" rotation="0.00 -81.90 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout175" position="1330.140 20.039 -870.370" rotation="180.00 81.70 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout176" position="1320.880 20.023 -862.650" rotation="0.00 -56.90 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout180" position="1935.480 129.907 1150.550" rotation="180.00 27.90 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout181" position="1942.530 130.739 1142.960" rotation="0.00 -81.40 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout183" position="-619.550 10.023 -1451.290" rotation="180.00 -15.60 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout184" position="-623.640 10.016 -1458.580" rotation="0.00 62.60 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout185" position="-638.630 10.016 -1462.510" rotation="0.00 -53.70 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout186" position="322.490 13.121 -974.280" rotation="0.00 -63.90 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout187" position="307.860 12.732 -947.400" rotation="0.00 -80.90 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout196" position="-508.610 10.031 -231.290" rotation="180.00 -14.40 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout197" position="-519.270 10.039 -209.630" rotation="0.00 -65.50 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout198" position="973.300 9.992 1136.820" rotation="180.00 -39.80 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout199" position="986.930 9.992 1139.150" rotation="0.00 -11.90 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout200" position="977.150 9.992 1132.620" rotation="0.00 -16.40 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout205" position="1185.650 9.992 350.310" rotation="180.00 -34.40 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout206" position="1197.810 9.992 363.920" rotation="0.00 -47.90 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout225" position="29.610 13.525 -1877.920" rotation="180.00 40.20 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout226" position="11.760 13.486 -1865.980" rotation="0.00 -76.80 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout227" position="1415.630 142.724 -1542.280" rotation="180.00 -74.10 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout228" position="1411.680 143.362 -1546.050" rotation="180.00 8.90 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout229" position="1419.430 142.708 -1547.500" rotation="0.00 -40.70 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout230" position="1666.500 11.027 166.350" rotation="0.00 -30.20 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout231" position="1665.690 11.027 184.230" rotation="0.00 2.30 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout232" position="1675.640 11.035 163.710" rotation="0.00 -78.80 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout235" position="-210.010 11.518 -433.260" rotation="180.00 72.50 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout236" position="-194.140 11.533 -447.910" rotation="180.00 42.80 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout237" position="-219.510 10.981 -438.090" rotation="180.00 -60.40 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout242" position="-1029.730 19.128 1375.610" rotation="0.00 -79.40 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout243" position="-1015.940 19.105 1380.450" rotation="180.00 -46.90 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout244" position="-1027.290 19.105 1379.330" rotation="180.00 -15.10 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout245" position="-1715.340 19.603 -918.280" rotation="180.00 36.80 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout246" position="-1691.870 20.451 -915.140" rotation="180.00 -22.90 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout250" position="106.700 21.922 -93.520" rotation="0.00 41.40 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout251" position="120.850 20.669 -83.480" rotation="0.00 46.20 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout255" position="-1730.210 20.444 -591.520" rotation="0.00 53.80 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout256" position="-1739.920 20.397 -601.870" rotation="180.00 -20.60 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout257" position="-1746.510 20.451 -588.960" rotation="180.00 41.30 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout258" position="-697.760 21.160 756.610" rotation="0.00 44.80 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout259" position="-713.450 21.268 766.870" rotation="0.00 -40.00 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout260" position="-708.860 21.230 778.620" rotation="0.00 -16.70 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout261" position="-1765.390 20.163 -148.680" rotation="180.00 32.30 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout262" position="-1791.580 20.132 -142.760" rotation="180.00 -66.50 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout263" position="-1790.730 19.977 -152.790" rotation="0.00 82.20 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout264" position="-125.880 11.479 -1118.440" rotation="0.00 -70.60 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout265" position="-125.040 11.595 -1128.890" rotation="0.00 -22.20 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout266" position="2010.120 31.377 259.740" rotation="0.00 -69.70 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout267" position="2008.320 30.101 234.550" rotation="180.00 60.30 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout275" position="968.260 141.253 -890.730" rotation="0.00 -13.50 0.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="yukonWashout276" position="963.110 141.121 -869.530" rotation="180.00 66.10 -180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="yukonWashout277" position="972.280 140.887 -868.800" rotation="180.00 -1.40 180.00" age="0.000000" price="0.000000" farmId="0" />
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausBarricade/ausBarricade.xml" uniqueId="yukonSign001" position="915.936 10.708 -41.378" rotation="0.00 4.17 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausBeacon" id="opt1" isActive="false" />
+        <configuration name="ausBeacon" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausDevice" id="opt1" isActive="false" />
+        <configuration name="ausDevice" id="opt4" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausBarricade/ausBarricade.xml" uniqueId="yukonSign004" position="-1161.126 20.086 1643.781" rotation="0.00 -31.15 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausBeacon" id="opt1" isActive="false" />
+        <configuration name="ausBeacon" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausDevice" id="opt1" isActive="false" />
+        <configuration name="ausDevice" id="opt4" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausBarricade/ausBarricade.xml" uniqueId="yukonSign019" position="2003.945 127.074 1039.270" rotation="0.00 -2.09 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausBeacon" id="opt1" isActive="false" />
+        <configuration name="ausBeacon" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausDevice" id="opt1" isActive="false" />
+        <configuration name="ausDevice" id="opt4" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausBarricade/ausBarricade.xml" uniqueId="yukonSign022" position="999.183 10.381 1294.211" rotation="0.00 9.81 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausBeacon" id="opt1" isActive="false" />
+        <configuration name="ausBeacon" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausDevice" id="opt1" isActive="false" />
+        <configuration name="ausDevice" id="opt4" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausBarricade/ausBarricade.xml" uniqueId="yukonSign025" position="63.000 5.992 1782.450" rotation="0.00 -90.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausBeacon" id="opt1" isActive="false" />
+        <configuration name="ausBeacon" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausDevice" id="opt1" isActive="false" />
+        <configuration name="ausDevice" id="opt4" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign002" position="908.539 10.000 4.281" rotation="-180.00 -4.17 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign003" position="912.961 11.720 -86.281" rotation="0.00 4.17 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign005" position="-1184.663 19.805 1682.136" rotation="-180.00 31.15 180.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign006" position="-1130.401 20.358 1609.771" rotation="0.00 -31.15 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign020" position="1991.608 131.089 1083.849" rotation="-180.00 2.09 180.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign021" position="2005.889 120.817 994.311" rotation="0.00 -2.09 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign023" position="1006.553 11.735 1338.604" rotation="-180.00 -9.81 -180.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign024" position="1000.090 10.054 1248.386" rotation="0.00 9.81 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign026" position="18.000 9.930 1771.750" rotation="-0.00 90.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="HS25_USSignPack" filename="$moddir$HS25_USSignPack/placeables/ausConstructionSign/ausConstructionSign.xml" uniqueId="yukonSign027" position="108.000 6.000 1782.750" rotation="0.00 -90.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <configuration name="ausSnow" id="opt1" isActive="true" />
+        <configuration name="ausPlaque" id="opt1" isActive="true" />
+        <configuration name="ausPost" id="opt1" isActive="true" />
+        <configuration name="ausWear" id="opt1" isActive="false" />
+        <configuration name="ausWear" id="opt4" isActive="true" />
+        <configuration name="ausHeight" id="opt1" isActive="true" />
+        <configuration name="ausFace" id="opt1" isActive="false" />
+        <configuration name="ausFace" id="opt19" isActive="true" />
+        <configuration name="ausSize" id="opt2" isActive="true" />
+        <configuration name="ausRefl" id="opt1" isActive="true" />
+        <HS25_USSignPack>
+            <ausSign pack="lightMode=0;onHour=19.5;offHour=6.5;bright=100;snow=0;signal=1;sigGreen=18;sigAmber=4;sigRed=2;sigLeft=6;walk=1;beaconRate=55;reflMode=0;refl=100;defWear=0;railMode=0;railEvery=12;schoolAm=7;schoolPm=14;knock=1;knockSpeed=15;knockReset=0;bellVol=70" />
+        </HS25_USSignPack>
+    </placeable>
+    <placeable modName="FS25_americanFarmBuildings" filename="$moddir$FS25_americanFarmBuildings/farmhouseSmall1.xml" uniqueId="yukonFarmhouse01" position="-1175.000 23.331 45.000" rotation="0.00 -0.00 0.00" age="0.000000" price="0.000000" farmId="15">
+        <configuration name="color" id="1" isActive="true" />
+        <animatedObjects>
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+        </animatedObjects>
+        <farmhouse isFreeForAll="false" />
+        <wardrobe isFreeForAll="false" />
+    </placeable>
+    <placeable modName="RGC_FS25_EDITS" filename="$moddir$RGC_FS25_EDITS/placeables/spinnery/spinnery.xml" uniqueId="yukonTown5_14" position="-1083.000 19.977 -514.000" rotation="-0.00 90.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <productionPoint>
+            <production id="fabric_wool" isEnabled="true" />
+            <production id="fabric_cotton" isEnabled="true" />
+            <storage farmId="0" />
+            <pbsInputPriority fillType="COTTON" priority="10" />
+            <pbsInputPriority fillType="WOOL" priority="10" />
+        </productionPoint>
+        <FS25_GreenhouseAutomaticWatering>
+            <AutomaticWateringSpecialization AutoWatering="false" />
+        </FS25_GreenhouseAutomaticWatering>
+    </placeable>
+    <placeable modName="FS25_crusher" filename="$moddir$FS25_crusher/productionpoints/quarry/sandQuarry.xml" uniqueId="placeablebbe896810936657efcd09ae745302236" position="1594.000 124.751 1629.000" rotation="-0.00 -90.00 0.00" age="0.000000" price="99000.000000" farmId="15" />
+    <placeable modName="FS25_crusher" filename="$moddir$FS25_crusher/productionpoints/quarry/ironOreQuarry.xml" uniqueId="placeablec08e4d33433f7ce31d22adf197444ece" position="1557.500 124.751 1630.500" rotation="-0.00 -90.00 0.00" age="0.000000" price="99000.000000" farmId="15" />
+    <placeable modName="FS25_crusher" filename="$moddir$FS25_crusher/productionpoints/quarry/coalQuarry.xml" uniqueId="placeablea38d46e30644c17a4a2e20ee74d5186d" position="1520.500 124.751 1638.000" rotation="-0.00 -90.00 0.00" age="0.000000" price="99000.000000" farmId="15" />
+    <placeable modName="FS25_townproductions" filename="$moddir$FS25_townproductions/xml/placeables/tp_productionpoints/icecreamparlour.xml" uniqueId="yukonTown5_19" position="-1025.000 19.977 -466.500" rotation="0.00 -90.00 0.00" age="0.000000" price="0.000000" farmId="0">
+        <animatedObjects>
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+        </animatedObjects>
+        <productionPoint>
+            <production id="icecreamparlour_coins1" isEnabled="true" />
+            <production id="icecreamparlour_coins2" isEnabled="true" />
+            <production id="icecreamparlour_coins3" isEnabled="true" />
+            <production id="icecreamparlour_coins4" isEnabled="true" />
+            <production id="icecreamparlour_coins5" isEnabled="true" />
+            <production id="icecreamparlour_coins6" isEnabled="true" />
+            <production id="icecreamparlour_coins7" isEnabled="true" />
+            <storage farmId="0" />
+            <pbsInputPriority fillType="MILK" priority="10" />
+            <pbsInputPriority fillType="HONEY" priority="10" />
+            <pbsInputPriority fillType="STRAWBERRY" priority="10" />
+            <pbsInputPriority fillType="BUTTER" priority="10" />
+            <pbsInputPriority fillType="CHOCOLATE" priority="10" />
+            <pbsInputPriority fillType="SUGAR" priority="10" />
+            <pbsInputPriority fillType="RAISINS" priority="10" />
+            <pbsInputPriority fillType="WATER" priority="10" />
+            <pbsInputPriority fillType="GRAINFACTORY_2" priority="10" />
+            <pbsInputPriority fillType="SUPERGREENHOUSE_2" priority="10" />
+        </productionPoint>
+        <FS25_GreenhouseAutomaticWatering>
+            <AutomaticWateringSpecialization AutoWatering="false" />
+        </FS25_GreenhouseAutomaticWatering>
+    </placeable>
+</placeables>

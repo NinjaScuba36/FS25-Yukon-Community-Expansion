@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<players>
+    <player uniqueUserId="H2fVLNHh1pgF30CAwF02k21PRZItcjb5Njx+QY5Yq/A=" timeLastConnected="2026/12/30 07:05">
+        <style filename="dataS/character/playerM/playerM.xml">
+            <facegear color="1"/>
+            <onepiece color="1" name="empty"/>
+            <bottom color="2" name="leather"/>
+            <face color="1" name="head02"/>
+            <top color="16" name="topPlaidShirt"/>
+            <gloves color="1" name="empty"/>
+            <headgear color="5" name="cowboy"/>
+            <glasses color="1" name="empty"/>
+            <footwear color="1" name="workBoots2"/>
+            <hairStyle color="6" name="hair10"/>
+            <beard color="6" name="trimmedBeard_head02"/>
+        </style>
+    </player>
+</players>
