@@ -119,7 +119,6 @@
     <mod modName="FS25_Volvo_Cranes" title="Volvo Cranes SMV 4531 TC5" version="1.0.0.0" required="false" fileHash="ead2310dfdf16bec3370bacd86540ab6"/>
     <mod modName="FS25_WBG_GeologicalSurvey" title="WBG Geological Survey" version="0.1.0.5" required="false" fileHash="8f1898ec757d3d6f3711625ae0c66eca"/>
     <mod modName="FS25_WarningSigns" title="Traffic Warning Signs" version="1.0.0.0" required="false" fileHash="00d1bda568f98d12e2a33c0ca507996d"/>
-    <mod modName="FS25_WoodChipSawmill" title="OLD SAWMILL - Woodchips Production" version="1.0.0.2" required="false" fileHash="95cd742b18000ddf22e01a4372e6386f"/>
     <mod modName="FS25_WoodchipProduction" title="Woodchip Production" version="1.0.0.0" required="false" fileHash="23922b4ea93a96765ad4b924de2e397a"/>
     <mod modName="FS25_Woodchips_Processing" title="Woodchips Processing Factory" version="1.0.0.1" required="false" fileHash="05b74ba21e45b3b09de019050fda9a08"/>
     <mod modName="FS25_YHI_HeavyEquipment" title="YHI Heavy Equipment" version="1.1.0.0" required="false" fileHash="a726a5907de35f883be764cde948a3bd"/>
@@ -173,5 +172,4 @@
     <mod modName="RGC_MarinePack" title="RGC Marine Pack" version="2.0.0.2" required="false" fileHash="c5208aa7831c07fec464764c734c0e64"/>
     <mod modName="RGC_Productions" title="RGC Productions" version="1.0.0.3" required="false" fileHash="4fa6b8c9efe23bd15e09779ad8d1e7a8"/>
     <mod modName="RMC25_Oilfield_WaterStorage" title="Oilfield Placeable Storage Tanks" version="1.0.0.0" required="false" fileHash="4932fe0530f480a6f8c19cc3b8689cac"/>
-    <mod modName="pdlc_strawHarvestPack" title="Straw Harvest Pack" version="1.3.0.0" required="false" fileHash="9edcc38785aea13896cb1bfe678d5876"/>
 </careerSavegame>

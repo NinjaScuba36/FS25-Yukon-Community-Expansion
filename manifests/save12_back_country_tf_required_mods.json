@@ -260,11 +260,6 @@
   "version": "1.0.0.0"
  },
  {
-  "modName": "FS25_WoodChipSawmill",
-  "title": "OLD SAWMILL - Woodchips Production",
-  "version": "1.0.0.2"
- },
- {
   "modName": "FS25_WoodchipProduction",
   "title": "Woodchip Production",
   "version": "1.0.0.0"
@@ -528,10 +523,5 @@
   "modName": "RMC25_Oilfield_WaterStorage",
   "title": "Oilfield Placeable Storage Tanks",
   "version": "1.0.0.0"
- },
- {
-  "modName": "pdlc_strawHarvestPack",
-  "title": "Straw Harvest Pack",
-  "version": "1.3.0.0"
  }
 ]

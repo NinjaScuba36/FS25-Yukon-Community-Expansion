@@ -81,7 +81,6 @@ Equipment is **not** in this list on purpose: cranes, trucks and machines are yo
 | 71 | `FS25_woodchipFactory` | Woodchip Factory | 1.0.0.0 | 1.1 | 1 buildings/objects | download from the author / ModHub |
 | 72 | `FS25_WoodchipProduction` | Woodchip Production | 1.0.0.0 | 18.1 | 1 buildings/objects | download from the author / ModHub |
 | 73 | `FS25_Woodchips_Processing` | Woodchips Processing Factory | 1.0.0.1 | 7.7 | 1 buildings/objects | download from the author / ModHub |
-| 74 | `FS25_WoodChipSawmill` | OLD SAWMILL - Woodchips Production | 1.0.0.2 | 34.5 | 1 buildings/objects | download from the author / ModHub |
 | 75 | `FS25_woodchipStorageDF` | Woodchips Storage | 1.0.0.0 | 7.5 | 1 buildings/objects | download from the author / ModHub |
 | 76 | `FS25_YHI_HeavyEquipment` | YHI Heavy Equipment | 1.1.0.0 | 83.2 | gameplay script / dependency | **not public** (Yukon build, not released yet (83 MB, untested in game)) — the save loads without it; its items are skipped |
 | 77 | `FS25_YukonGeology` | Yukon Geology | 1.0.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
@@ -109,9 +108,9 @@ Equipment is **not** in this list on purpose: cranes, trucks and machines are yo
 | 99 | `FSM_SeillingPoints_For_RGC_FS25` | Mining Selling Points For RGC | 1.0.0.0 | 0.2 | 1 buildings/objects | download from the author / ModHub |
 | 100 | `FSM_Terex_Finlay_Screen_FS25` | Terex Finlay Power Screen | 1.0.0.0 | 41.6 | 1 vehicles/objects | download from the author / ModHub |
 | 101 | `HS25_USSignPack` | HS - US Sign Pack | 1.0.0.0 | 42.0 | 8 buildings/objects | download from the author / ModHub |
-| 102 | `pdlc_strawHarvestPack` | Straw Harvest Pack | 1.3.0.0 |  | gameplay script / dependency | GIANTS DLC |
 | 103 | `RGC_Back_Country_TF` | Back Country | 1.0.0.5 | 330.8 | the map | download from the author / ModHub |
 | 104 | `RGC_FS25_EDITS` | RGC FS25 Edits | 1.0.0.1 | 5.9 | 4 buildings/objects | download from the author / ModHub |
 | 105 | `RGC_MarinePack` | RGC Marine Pack | 2.0.0.2 | 44.3 | 1 vehicles/objects | download from the author / ModHub |
 | 106 | `RGC_Productions` | RGC Productions | 1.0.0.3 | 393.3 | gameplay script / dependency | download from the author / ModHub |
 | 107 | `RMC25_Oilfield_WaterStorage` | Oilfield Placeable Storage Tanks | 1.0.0.0 | 103.1 | gameplay script / dependency | download from the author / ModHub |
+
