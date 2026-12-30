@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<placeables version="1">
+    <placeable modName="FS25_RH_dieselPump" filename="$moddir$FS25_RH_dieselPump/dieselPump.xml" uniqueId="placeable583e9f7f8e3232fe1682bd28b7cd4541" position="301.558 476.769 1661.478" rotation="180.00 -52.22 180.00" age="0.000000" price="30000.000000" farmId="0" />
+    <placeable modName="FS25_RH_dieselPump" filename="$moddir$FS25_RH_dieselPump/dieselPump.xml" uniqueId="placeable3be347557beba8c63107d58e12de6fc6" position="308.907 476.973 1653.127" rotation="180.00 -52.22 180.00" age="0.000000" price="30000.000000" farmId="0" />
+    <placeable modName="FS25_Doublewall_CulvertSet" filename="$moddir$FS25_Doublewall_CulvertSet/xmls/twelveInchculvert.xml" uniqueId="placeable08e211fd66b945ca4d5464459e05d3c0" position="-52.243 458.845 -13.624" rotation="0.00 -34.90 0.00" age="0.000000" price="300.000000" farmId="15" />
+    <placeable modName="FS25_CCM_Shed" filename="$moddir$FS25_CCM_Shed/shed.xml" uniqueId="placeable8cdab6b357ce5d269a70b3a4edb52164" position="244.115 476.832 1542.824" rotation="0.00 -66.39 0.00" age="0.000000" price="200000.000000" farmId="0">
+        <animatedObjects>
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+            <animatedObject time="0.000000" direction="0" />
+        </animatedObjects>
+        <handToolHolders>
+            <handToolHolder index="1" uniqueId="1d9b7b6e47a0249035a78d57a3cb658a" />
+        </handToolHolders>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0001" position="2462.533 486.767 1586.924" rotation="0.00 222.30 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0002" position="1118.000 403.032 3932.500" rotation="0.00 177.62 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0003" position="2133.500 720.210 -2736.500" rotation="0.00 74.39 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0004" position="2693.500 493.161 1600.500" rotation="0.00 130.68 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0005" position="237.500 484.410 105.500" rotation="0.00 300.22 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0006" position="1171.500 468.636 2215.500" rotation="0.00 178.83 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0007" position="-823.500 464.996 3221.500" rotation="0.00 144.83 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0008" position="-989.753 457.524 3051.325" rotation="0.00 302.84 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0009" position="1220.572 550.187 -2450.344" rotation="0.00 46.85 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0010" position="-196.500 483.131 594.500" rotation="0.00 198.80 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0011" position="3370.027 625.821 488.785" rotation="0.00 246.51 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0012" position="535.964 480.365 -798.964" rotation="0.00 186.08 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0013" position="110.881 475.200 2230.231" rotation="0.00 143.96 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0014" position="3126.500 802.561 -3027.500" rotation="0.00 264.36 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0015" position="428.500 477.676 2328.500" rotation="0.00 78.90 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0016" position="2198.500 769.642 -3339.500" rotation="0.00 52.28 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0017" position="904.500 525.974 -2017.500" rotation="0.00 248.18 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0018" position="2008.913 696.078 -2956.517" rotation="0.00 275.16 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0019" position="-1382.500 500.308 2955.500" rotation="0.00 356.89 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0020" position="2507.500 807.871 -3609.500" rotation="0.00 188.03 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0021" position="-183.217 462.706 208.844" rotation="0.00 301.90 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0022" position="147.500 481.458 3288.500" rotation="0.00 160.44 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0023" position="3587.500 583.422 888.500" rotation="0.00 66.80 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0024" position="814.500 494.416 -1100.500" rotation="0.00 330.31 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0025" position="1768.934 607.881 -2567.133" rotation="0.00 199.47 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0026" position="1669.692 502.316 1352.236" rotation="0.00 59.92 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0027" position="-253.500 482.337 -1410.500" rotation="0.00 112.48 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0028" position="3432.500 784.457 -2884.500" rotation="0.00 231.69 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0029" position="1523.500 569.099 -2359.500" rotation="0.00 334.56 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0030" position="-1681.500 538.201 -1214.500" rotation="0.00 100.74 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0031" position="3074.397 807.687 -3473.702" rotation="0.00 132.23 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0032" position="-116.500 464.499 -25.500" rotation="0.00 129.41 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0033" position="1433.500 487.460 1509.500" rotation="0.00 142.46 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0034" position="2778.450 799.993 -3650.999" rotation="0.00 219.07 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0035" position="-92.500 481.442 -606.500" rotation="0.00 89.88 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0036" position="249.500 466.634 1971.500" rotation="0.00 334.66 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0037" position="449.295 483.320 1618.228" rotation="0.00 39.43 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0038" position="2251.255 506.414 1496.337" rotation="0.00 70.19 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0039" position="-359.853 608.425 -2692.791" rotation="0.00 101.38 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0040" position="3924.028 687.198 -1232.924" rotation="0.00 269.31 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0041" position="-573.419 475.440 3208.604" rotation="0.00 256.80 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0042" position="1983.500 525.923 1395.500" rotation="0.00 332.62 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0043" position="2251.789 754.896 -3109.551" rotation="0.00 329.48 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0044" position="3332.500 500.770 1732.500" rotation="0.00 147.09 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0045" position="745.500 441.215 3430.500" rotation="0.00 318.20 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0046" position="149.500 473.082 2534.500" rotation="0.00 322.19 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0047" position="1701.500 450.970 2699.500" rotation="0.00 265.18 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0048" position="3953.500 609.326 -738.500" rotation="0.00 157.15 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksM.xml" uniqueId="mgHazard0049" position="3453.500 666.981 189.500" rotation="0.00 343.50 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="195.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0050" position="3441.709 554.306 1081.929" rotation="0.00 149.93 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0051" position="962.500 508.926 -1299.500" rotation="0.00 200.70 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0052" position="985.161 482.683 2462.039" rotation="0.00 326.18 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksXL.xml" uniqueId="mgHazard0053" position="986.439 537.242 -2331.561" rotation="0.00 127.18 0.00" age="0.000000" price="1.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="191.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksS.xml" uniqueId="mgHazard0054" position="227.452 481.539 1350.535" rotation="0.00 321.63 0.00" age="1.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="1.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+    <placeable modName="FS25_ZYX_CrushableLimestones" filename="$moddir$FS25_ZYX_CrushableLimestones/xml/destructibleRocksL.xml" uniqueId="mgHazard0055" position="-334.500 485.512 -793.500" rotation="0.00 270.58 0.00" age="0.000000" price="0.000000" farmId="0">
+        <FS25_ZYX_CrushableLimestones>
+            <placeableDestructibleObject groupId="125.000000" />
+        </FS25_ZYX_CrushableLimestones>
+    </placeable>
+</placeables>

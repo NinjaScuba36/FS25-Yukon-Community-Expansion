@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<missions version="0">
+    <stonePickMission uniqueId="mission6adc57945781f46a6e49be180268004f" status="CREATED" finishState="NONE">
+        <info reward="0" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="3"/>
+        <endDate endDay="6" endDayTime="86399999"/>
+        <field id="3"/>
+    </stonePickMission>
+</missions>

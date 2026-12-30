@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<fields>
+    <field id="14" plannedFruit="FALLOW" fruitType="UNKNOWN" growthState="0" lastGrowthState="0" weedState="0" stoneLevel="0" groundType="NONE" sprayType="NONE" sprayLevel="0" limeLevel="0" rollerLevel="0" plowLevel="0" stubbleShredLevel="0" waterLevel="0"/>
+</fields>

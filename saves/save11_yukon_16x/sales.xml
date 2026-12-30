@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<sales>
+    <item timeLeft="29" isGenerated="true" xmlFilename="data/vehicles/summersMfg/samurai/samurai.xml" age="16" price="68287" damage="0.216394" wear="0.943999" operatingTime="44748.058594"/>
+    <item timeLeft="21" isGenerated="true" xmlFilename="data/vehicles/rudolphSohn/dk280RP/dk280RP.xml" age="26" price="12452" damage="0.563749" wear="0.828274" operatingTime="86023.023438"/>
+    <item timeLeft="31" isGenerated="true" xmlFilename="data/vehicles/valtra/sSeries/sSeries.xml" age="13" price="149145" damage="0.317605" wear="0.365866" operatingTime="54964.253906"/>
+    <item timeLeft="20" isGenerated="true" xmlFilename="data/vehicles/johnDeere/series7R/series7R.xml" age="8" price="200799" damage="0.240122" wear="0.224671" operatingTime="34053.878906"/>
+</sales>

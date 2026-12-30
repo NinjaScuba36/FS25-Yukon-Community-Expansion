@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<sales>
+    <item timeLeft="38" isGenerated="true" xmlFilename="data/vehicles/kemper/plus390/plus390.xml" age="11" price="69504" damage="0.577705" wear="0.593959" operatingTime="27491.962891"/>
+    <item timeLeft="27" isGenerated="true" xmlFilename="data/vehicles/andersonGroup/rbm2000/rbm2000.xml" age="31" price="20255" damage="0.216286" wear="0.524996" operatingTime="116285.085938">
+        <boughtConfiguration name="wheel" id="DEFAULT_MICHELIN_cargoXBibHD"/>
+    </item>
+    <item timeLeft="34" isGenerated="true" xmlFilename="data/vehicles/elmersMfg/haulMaster/haulMaster.xml" age="13" price="81951" damage="0.307245" wear="0.625094" operatingTime="31069.529297"/>
+    <item timeLeft="35" isGenerated="true" xmlFilename="data/vehicles/johnDeere/c441R/c441R.xml" age="12" price="60002" damage="0.388629" wear="0.687457" operatingTime="40451.023438"/>
+</sales>

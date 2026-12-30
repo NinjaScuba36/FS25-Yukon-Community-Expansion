@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<missions version="0">
+    <fertilizeMission uniqueId="missionfcfab306e8b13ea88abda211d44ed63c" status="CREATED" finishState="NONE" targetSprayLevel="1">
+        <info reward="0" reimbursement="0.000000" completion="0.000000"/>
+        <vehicles spawned="false" group="1"/>
+        <endDate endDay="6" endDayTime="86399999"/>
+        <field id="3"/>
+    </fertilizeMission>
+</missions>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<careerSavegame revision="2" valid="true">
+    <settings>
+        <savegameName>My game save</savegameName>
+        <creationDate>2026-12-30</creationDate>
+        <mapId>FS25_MountainGoldMine.MountainGoldMine</mapId>
+        <mapTitle>Mountain Gold 16x</mapTitle>
+        <saveDateFormatted>2026-12-30</saveDateFormatted>
+        <saveDate>2026-12-30</saveDate>
+        <initialMoney>100000</initialMoney>
+        <initialLoan>1000000</initialLoan>
+        <economicDifficulty>HARD</economicDifficulty>
+        <hasInitiallyOwnedFarmlands>false</hasInitiallyOwnedFarmlands>
+        <loadDefaultFarm>false</loadDefaultFarm>
+        <startWithGuidedTour>false</startWithGuidedTour>
+        <trafficEnabled>true</trafficEnabled>
+        <stopAndGoBraking>true</stopAndGoBraking>
+        <trailerFillLimit>false</trailerFillLimit>
+        <automaticMotorStartEnabled>true</automaticMotorStartEnabled>
+        <growthMode>1</growthMode>
+        <plannedDaysPerPeriod>1</plannedDaysPerPeriod>
+        <fruitDestruction>true</fruitDestruction>
+        <plowingRequiredEnabled>false</plowingRequiredEnabled>
+        <stonesEnabled>true</stonesEnabled>
+        <weedsEnabled>true</weedsEnabled>
+        <limeRequired>true</limeRequired>
+        <isSnowEnabled>true</isSnowEnabled>
+        <fuelUsage>2</fuelUsage>
+        <helperBuyFuel>true</helperBuyFuel>
+        <helperBuySeeds>true</helperBuySeeds>
+        <helperBuyFertilizer>true</helperBuyFertilizer>
+        <helperSlurrySource>2</helperSlurrySource>
+        <helperManureSource>2</helperManureSource>
+        <densityMapRevision>4</densityMapRevision>
+        <terrainTextureRevision>1</terrainTextureRevision>
+        <terrainLodTextureRevision>2</terrainLodTextureRevision>
+        <splitShapesRevision>2</splitShapesRevision>
+        <tipCollisionRevision>2</tipCollisionRevision>
+        <placementCollisionRevision>2</placementCollisionRevision>
+        <navigationCollisionRevision>2</navigationCollisionRevision>
+        <mapDensityMapRevision>1</mapDensityMapRevision>
+        <mapTerrainTextureRevision>1</mapTerrainTextureRevision>
+        <mapTerrainLodTextureRevision>1</mapTerrainLodTextureRevision>
+        <mapSplitShapesRevision>1</mapSplitShapesRevision>
+        <mapTipCollisionRevision>1</mapTipCollisionRevision>
+        <mapPlacementCollisionRevision>1</mapPlacementCollisionRevision>
+        <mapNavigationCollisionRevision>1</mapNavigationCollisionRevision>
+        <disasterDestructionState>ENABLED</disasterDestructionState>
+        <dirtInterval>3</dirtInterval>
+        <timeScale>5.000000</timeScale>
+        <autoSaveInterval>15.000000</autoSaveInterval>
+        <isCrossPlatformSavegame>false</isCrossPlatformSavegame>
+        <initialPlatformName>WIN</initialPlatformName>
+    </settings>
+    <map>
+        <foundHelpIcons>00000000000000000000</foundHelpIcons>
+    </map>
+    <introductionHelp active="false">
+        <shownElements></shownElements>
+        <shownHints></shownHints>
+    </introductionHelp>
+    <statistics>
+        <money>100000</money>
+        <playTime>0.228272</playTime>
+    </statistics>
+    <mapsSplitShapeFileIds count="1">
+        <id id="0"/>
+    </mapsSplitShapeFileIds>
+    <slotSystem slotUsage="861"/>
+    <mod modName="FS25_CCM_Shed" title="Crooked Creek Workshop" version="1.0.0.2" required="false" fileHash="6dc8b31256203cd33c0bb7bd53dbe4f3"/>
+    <mod modName="FS25_Doublewall_CulvertSet" title="Neat Distributing Corragated Culvert Set" version="1.2.0.1" required="false" fileHash="21801bd541dfb3dacfc6c7100e34573b"/>
+    <mod modName="FS25_0_TerraFarm" title="TerraFarm" version="1.6.5.0" required="false" fileHash="ce6ba3772afbfd87b853e6a25619c87c"/>
+    <mod modName="FS25_RH_dieselPump" title="Placeable Gas Station" version="1.0.0.0" required="false" fileHash="c7a3422607f1fab67fca4a6cd4c93409"/>
+    <mod modName="FS25_TipAnywhere" title="Tip Anywhere" version="1.0.2.0" required="false" fileHash="7d507e289634b50adc472fbf4e583ca5"/>
+    <mod modName="RGC_Productions" title="RGC Productions" version="1.0.0.3" required="false" fileHash="4fa6b8c9efe23bd15e09779ad8d1e7a8"/>
+    <mod modName="FS25_MountainGoldMine" title="Mountain Gold 16x" version="0.1.8.244" required="true" fileHash="d503844e749d0cf0095ed95d9c446ef8"/>
+    <mod modName="FSM_SeillingPoints_For_RGC_FS25" title="Mining Selling Points For RGC" version="1.0.0.0" required="false" fileHash="588bcc6711e4059c893d592ead046fc9"/>
+    <mod modName="FS25_83_GoldProduction" title="Gold Mining" version="1.0.0.1" required="false" fileHash="ed54c1a724766bb1b12785f29582cad3"/>
+    <mod modName="FS25_ASM_DynamicCrushableRocksPack" title="Dynamic Crushable Rocks Pack" version="1.0.0.1" required="false" fileHash="72c46f066bf513190e543fd8863bd60a"/>
+    <mod modName="FS25_AdditionalFilltypes" title="Additional Filltypes" version="1.1.2.1" required="false" fileHash="445ad890ccb22bd4eecf951c96cb2774"/>
+    <mod modName="FS25_AdvancedSilageTypes" title="Advanced Silage Types" version="1.4.0.1" required="false" fileHash="6ef03b9dbe55289e36f7d1060c4cf857"/>
+    <mod modName="FS25_CatDieselGeneratorTrailer" title="CAT Diesel Generator Trailer" version="1.2.0.3" required="false" fileHash="7317c4605e7c61cf43dc1de5bd79f9b3"/>
+    <mod modName="FS25_Construction_Pack" title="Construction Asset Pack" version="2.0.0.0" required="false" fileHash=""/>
+    <mod modName="FS25_CrudeOilProduction" title="Crude Oil Production" version="1.1.0.0" required="false" fileHash="a34145f306c6226d7229ade47e9ebeba"/>
+    <mod modName="FS25_DestructableObjects" title="Yukon Destructable Objects - Local Compatibility" version="1.0.0.0" required="false" fileHash=""/>
+    <mod modName="FS25_PV235E" title="PV-231 Diesel Rotary Drilling Rig" version="1.0.7.13" required="false" fileHash="3f75ce8c2e114b805c39088e3cd18397"/>
+    <mod modName="FS25_ProspectorWashplants" title="Prospector Washplants" version="1.4.4.1" required="false" fileHash="3cd74f7f946ae20fdf97f2ec1f142abe"/>
+    <mod modName="FS25_RoadSafetyPack" title="Road Safety Pack" version="1.1.0.0" required="false" fileHash="f6c218cceb3b40dc96490e73c8630839"/>
+    <mod modName="FS25_Sinolinking400TPH" title="Sinolinking 400 TPH Washplant" version="0.9.0.5" required="false" fileHash="1814c031031ffc9bdf13b7cb155ef70e"/>
+    <mod modName="FS25_SouthernStrawGoldBuyers" title="Southern Straw Gold Buyers" version="1.0.7.0" required="false" fileHash="f92698d4d61e000e0196e3826e9eaba8"/>
+    <mod modName="FS25_SouthernStrawPowerSluice" title="Southern Straw Power Sluice" version="1.9.8.1" required="false" fileHash="2e748538c0793c1e53d88b5083c0a8c3"/>
+    <mod modName="FS25_SwitchbackGypsumQuarry" title="Switchback Gypsum Quarry" version="0.11.27.1" required="false" fileHash="e6f2954af624a5526f6350ae9b7110b0"/>
+    <mod modName="FS25_SwitchbackWallboard" title="Switchback Gypsum &amp; Wallboard" version="0.7.12.0" required="false" fileHash="1fd21da1d9a1f33610d3ece8d51f8f54"/>
+    <mod modName="FS25_WBG_GeologicalSurvey" title="WBG Geological Survey" version="0.1.0.5" required="false" fileHash="8f1898ec757d3d6f3711625ae0c66eca"/>
+    <mod modName="FS25_YHI_HeavyEquipment" title="YHI Heavy Equipment" version="1.1.0.0" required="false" fileHash="a726a5907de35f883be764cde948a3bd"/>
+    <mod modName="FS25_YukonGoldMinerals" title="Yukon Gold Minerals - Existing Mining Integration" version="1.0.0.0" required="false" fileHash="19a4f06142b3350116cd65db3a64ac77"/>
+    <mod modName="FS25_YukonGroundFillExpansion" title="Yukon Ground Fill Expansion" version="1.0.0.0" required="false" fileHash="40e4bd1f7ccc87f068361d7bc3aa39d9"/>
+    <mod modName="FS25_YukonMiningWater" title="Yukon Mining Water Lines" version="1.1.0.0" required="false" fileHash="aac0a683793e07c110fb41a071f8849e"/>
+    <mod modName="FS25_YukonNPCBuyers" title="Yukon NPC Buyers" version="1.2.0.0" required="false" fileHash="a1cd981b3e4b2046a7a4694918da0afa"/>
+    <mod modName="FS25_YukonNorthernIndustries" title="Yukon Northern Industries" version="2.2.0.0" required="false" fileHash="1cb55f857e2937b4588017e1f86eaaaf"/>
+    <mod modName="FS25_YukonProductionLimit" title="Yukon Production Limit" version="1.0.1.0" required="false" fileHash="ff98b3c70aecda6f6cd9482d7ea39a27"/>
+    <mod modName="FS25_YukonRockCrusher" title="Yukon Rock Crusher and Mineral Separator" version="1.0.0.1" required="false" fileHash="ac938b2aee015686656a2d602bb8ef75"/>
+    <mod modName="FS25_YukonUSDisplay" title="Yukon US Display" version="1.1.0.0" required="false" fileHash="d09af7c15e8205914757f0df4898cdc0"/>
+    <mod modName="FS25_YukonWetScreen" title="Klondike S7 Wet Screen" version="1.0.0.0" required="false" fileHash="6699cb7aad763a1231f5a1f417530b29"/>
+    <mod modName="FS25_ZYX_CrushableLimestones" title="Limestone Rocks" version="1.0.0.1" required="false" fileHash="94680b2c33a957d0b4064571a004d26e"/>
+    <mod modName="FS25_ZYX_FillTypesPatch" title="FillType Conflict Resolver" version="1.0.0.0" required="false" fileHash="c169975832783dfbb3006a3f71d680fe"/>
+    <mod modName="FS25_extendedFinances" title="Extended Finances" version="1.0.0.0" required="false" fileHash="82b0b1e3966ff7ad4179b76a4e10f5a5"/>
+    <mod modName="FS25_interactiveControl" title="Interactive Control" version="1.2.0.1" required="false" fileHash="a69ff20e4fe330e5b25c1a86b3034113"/>
+    <mod modName="RMC25_Oilfield_WaterStorage" title="Oilfield Placeable Storage Tanks" version="1.0.0.0" required="false" fileHash="4932fe0530f480a6f8c19cc3b8689cac"/>
+</careerSavegame>

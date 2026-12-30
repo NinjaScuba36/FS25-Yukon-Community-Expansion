@@ -1,0 +1,537 @@
+[
+ {
+  "modName": "RGC_Back_Country_TF",
+  "title": "Back Country",
+  "version": "1.0.0.5"
+ },
+ {
+  "modName": "FNG_MiningAssets",
+  "title": "FNG Mining Assets",
+  "version": "1.3.0.0"
+ },
+ {
+  "modName": "FS25_0_TerraFarm",
+  "title": "TerraFarm",
+  "version": "1.6.5.0"
+ },
+ {
+  "modName": "FS25_0_dlcBoatExtension",
+  "title": "DLC Boat Extension mod",
+  "version": "1.2.1.0"
+ },
+ {
+  "modName": "FS25_83_GoldProduction",
+  "title": "Gold Mining",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_ASM_DynamicCrushableRocksPack",
+  "title": "Dynamic Crushable Rocks Pack",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_AdditionalFilltypes",
+  "title": "Additional Filltypes",
+  "version": "1.1.2.1"
+ },
+ {
+  "modName": "FS25_AdvancedSilageTypes",
+  "title": "Advanced Silage Types",
+  "version": "1.4.0.1"
+ },
+ {
+  "modName": "FS25_BGA_Construction_Kit",
+  "title": "BGA Construction Set",
+  "version": "1.0.1.1"
+ },
+ {
+  "modName": "FS25_BasicProduction_Pack",
+  "title": "Basic Production-Pack",
+  "version": "1.0.0.4"
+ },
+ {
+  "modName": "FS25_BigRedWashplant",
+  "title": "Big Red Washplant",
+  "version": "1.0.4.0"
+ },
+ {
+  "modName": "FS25_CatDieselGeneratorTrailer",
+  "title": "CAT Diesel Generator Trailer",
+  "version": "1.2.0.3"
+ },
+ {
+  "modName": "FS25_ConstructiblesTwister",
+  "title": "Constructible Twister",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_Construction_Pack",
+  "title": "Construction Asset Pack",
+  "version": "2.0.0.0"
+ },
+ {
+  "modName": "FS25_CrudeOilProduction",
+  "title": "Crude Oil Production",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_DestructableObjects",
+  "title": "Yukon Destructable Objects - Local Compatibility",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_DieselProduction",
+  "title": "Diesel Production Pack",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_DoubleTroubleWashplant",
+  "title": "Double Trouble Washplant",
+  "version": "1.0.3.0"
+ },
+ {
+  "modName": "FS25_EmptyPalletProduction",
+  "title": "Empty Pallets Production",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_FishFarming",
+  "title": "Fish Farming",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_ForestrySellPoint",
+  "title": "Forestry Sell Point",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_Goldcrest_Decoration_Pack",
+  "title": "Goldcrest Decoration Pack",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_GrappleYarder",
+  "title": "Grapple Yarder",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_Impex_Hannibal_T50_MY18",
+  "title": "Impex Hannibal T50 MY 2018",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_Komatsu_HM300_Pack",
+  "title": "HM300 Articulated Truck Pack",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_LeLachat_cheese_production",
+  "title": "Le Lachat Production",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_LiebherrSC350T",
+  "title": "Liebherr SC350T",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_LiquidManureDryer",
+  "title": "LiquidManureDryer",
+  "version": "1.0.0.2"
+ },
+ {
+  "modName": "FS25_LizardLogGrapplePack",
+  "title": "Lizard Log Grapple Pack",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_Lizard_F28X_Forwarder",
+  "title": "Lizard F28X Forwarder",
+  "version": "1.0.0.5"
+ },
+ {
+  "modName": "FS25_MapsSupplementaryPackage",
+  "title": "Maps Supplementary Package",
+  "version": "1.3.0.0"
+ },
+ {
+  "modName": "FS25_PV235E",
+  "title": "PV-231 Diesel Rotary Drilling Rig",
+  "version": "1.0.7.13"
+ },
+ {
+  "modName": "FS25_Pallegney_Buildings_Pack",
+  "title": "Pallegney Buildings Pack",
+  "version": "1.2.0.0"
+ },
+ {
+  "modName": "FS25_Portable_Construction_Signs",
+  "title": "Portable Construction/Emergency Sign",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_ProductionContainer",
+  "title": "Yukon Cargo Container Terminal",
+  "version": "2.0.0.0"
+ },
+ {
+  "modName": "FS25_ProductionPointFirewood",
+  "title": "Firewood Production",
+  "version": "1.0.2.0"
+ },
+ {
+  "modName": "FS25_ProspectorBucketDredge",
+  "title": "Prospector 30 Bucket Dredge",
+  "version": "0.3.3.0"
+ },
+ {
+  "modName": "FS25_ProspectorDredge",
+  "title": "Prospector Suction Dredge",
+  "version": "0.9.6.0"
+ },
+ {
+  "modName": "FS25_ProspectorWashplants",
+  "title": "Prospector Washplants",
+  "version": "1.4.4.1"
+ },
+ {
+  "modName": "FS25_RoadSafetyPack",
+  "title": "Road Safety Pack",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_RoxanneWashplant",
+  "title": "Roxanne Washplant",
+  "version": "1.0.3.0"
+ },
+ {
+  "modName": "FS25_SawyersPride",
+  "title": "Sawyer\u2019s Pride",
+  "version": "1.0.0.13"
+ },
+ {
+  "modName": "FS25_Sinolinking400TPH",
+  "title": "Sinolinking 400 TPH Washplant",
+  "version": "0.9.0.5"
+ },
+ {
+  "modName": "FS25_SodFarming",
+  "title": "Sod Farming Pack - Yukon Turf",
+  "version": "1.2.1.1"
+ },
+ {
+  "modName": "FS25_SouthernStrawGoldBuyers",
+  "title": "Southern Straw Gold Buyers",
+  "version": "1.0.7.0"
+ },
+ {
+  "modName": "FS25_SouthernStrawPowerSluice",
+  "title": "Southern Straw Power Sluice",
+  "version": "1.9.8.1"
+ },
+ {
+  "modName": "FS25_SwitchbackGypsumQuarry",
+  "title": "Switchback Gypsum Quarry",
+  "version": "0.11.27.1"
+ },
+ {
+  "modName": "FS25_SwitchbackWallboard",
+  "title": "Switchback Gypsum &amp; Wallboard",
+  "version": "0.7.12.0"
+ },
+ {
+  "modName": "FS25_TPA_Production_Pack",
+  "title": "TPA Production Pack",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_Volvo_Cranes",
+  "title": "Volvo Cranes SMV 4531 TC5",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_WBG_GeologicalSurvey",
+  "title": "WBG Geological Survey",
+  "version": "0.1.0.5"
+ },
+ {
+  "modName": "FS25_WarningSigns",
+  "title": "Traffic Warning Signs",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_WoodChipSawmill",
+  "title": "OLD SAWMILL - Woodchips Production",
+  "version": "1.0.0.2"
+ },
+ {
+  "modName": "FS25_WoodchipProduction",
+  "title": "Woodchip Production",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_Woodchips_Processing",
+  "title": "Woodchips Processing Factory",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_YHI_HeavyEquipment",
+  "title": "YHI Heavy Equipment",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_YukonGeology",
+  "title": "Yukon Geology",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_YukonGoldMinerals",
+  "title": "Yukon Gold Minerals - Existing Mining Integration",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_YukonGroundFillExpansion",
+  "title": "Yukon Ground Fill Expansion",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_YukonMiningWater",
+  "title": "Yukon Mining Water Lines",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_YukonNPCBuyers",
+  "title": "Yukon NPC Buyers",
+  "version": "1.2.0.0"
+ },
+ {
+  "modName": "FS25_YukonNorthernIndustries",
+  "title": "Yukon Northern Industries",
+  "version": "2.2.0.0"
+ },
+ {
+  "modName": "FS25_YukonProductionLimit",
+  "title": "Yukon Production Limit",
+  "version": "1.0.1.0"
+ },
+ {
+  "modName": "FS25_YukonRockCrusher",
+  "title": "Yukon Rock Crusher and Mineral Separator",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_YukonSalvageYard",
+  "title": "Yukon Salvage Yard",
+  "version": "1.1.7.0"
+ },
+ {
+  "modName": "FS25_YukonTownworks",
+  "title": "Yukon Townworks",
+  "version": "2.6.0.0"
+ },
+ {
+  "modName": "FS25_YukonUSDisplay",
+  "title": "Yukon US Display",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_YukonWetScreen",
+  "title": "Klondike S7 Wet Screen",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_YukonWindfall",
+  "title": "Yukon Windfall",
+  "version": "2.8.0.0"
+ },
+ {
+  "modName": "FS25_ZYX_CrushableLimestones",
+  "title": "Limestone Rocks",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_ZYX_FillTypesPatch",
+  "title": "FillType Conflict Resolver",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_americanFarmBuildings",
+  "title": "American Farm Buildings",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_biomassHeatingPlant",
+  "title": "Biomass Heating Plant",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_bioplastic",
+  "title": "Bioplastic Production",
+  "version": "1.2.0.0"
+ },
+ {
+  "modName": "FS25_centralEthanol",
+  "title": "Central Ethanol And Feed",
+  "version": "1.0.0.2"
+ },
+ {
+  "modName": "FS25_compostProduction",
+  "title": "Compost Production Pack",
+  "version": "1.3.0.1"
+ },
+ {
+  "modName": "FS25_cornProductionPack",
+  "title": "Corn Production Pack",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_crusher",
+  "title": "Future Tech Production",
+  "version": "2.2.0.0"
+ },
+ {
+  "modName": "FS25_extendedFinances",
+  "title": "Extended Finances",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_interactiveControl",
+  "title": "Interactive Control",
+  "version": "1.2.0.1"
+ },
+ {
+  "modName": "FS25_maintenanceProduction",
+  "title": "Maintenance Production",
+  "version": "2.0.0.0"
+ },
+ {
+  "modName": "FS25_megaWashPlant",
+  "title": "Mega Wash Plant",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_refinedwoodchips",
+  "title": "Refined Wood Chips, Sawdust Factory And Fuel Production Pack",
+  "version": "1.0.0.3"
+ },
+ {
+  "modName": "FS25_saltProduction",
+  "title": "Salt Production",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_seedProductionPlant",
+  "title": "Seed Production Plant",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_sellEverything",
+  "title": "Sell Everything",
+  "version": "1.0.0.2"
+ },
+ {
+  "modName": "FS25_supermarketproductions",
+  "title": "Supermarket Productions",
+  "version": "1.2.0.2"
+ },
+ {
+  "modName": "FS25_timberproTF840B",
+  "title": "Timberpro TF840-B",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_townproductions",
+  "title": "Town Productions",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_weighing_Station_Large",
+  "title": "Weighing Station Large",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_woodchipFactory",
+  "title": "Woodchip Factory",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_woodchipStorageDF",
+  "title": "Woodchips Storage",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_Komatsu_575D_FS25",
+  "title": "Komatsu 575D",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_Komatsu_BR350_FS25",
+  "title": "Komatsu BR 350JG",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_Komatsu_D155AXi_FS25",
+  "title": "Komatsu D155AXi Dozer",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_Komatsu_GD655_FS25",
+  "title": "Komatsu GD 655",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_Komatsu_PC_8000_FS25",
+  "title": "Komatsu PC 8000",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_Placeable_Mining_Decorations_FS25",
+  "title": "Placeable Mining Decorations",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_RecyclingFacilities_FS25",
+  "title": "Recycling Facilities",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_SeillingPoints_For_RGC_FS25",
+  "title": "Mining Selling Points For RGC",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FSM_Terex_Finlay_Screen_FS25",
+  "title": "Terex Finlay Power Screen",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "HS25_USSignPack",
+  "title": "HS - US Sign Pack",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "RGC_FS25_EDITS",
+  "title": "RGC FS25 Edits",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "RGC_MarinePack",
+  "title": "RGC Marine Pack",
+  "version": "2.0.0.2"
+ },
+ {
+  "modName": "RGC_Productions",
+  "title": "RGC Productions",
+  "version": "1.0.0.3"
+ },
+ {
+  "modName": "RMC25_Oilfield_WaterStorage",
+  "title": "Oilfield Placeable Storage Tanks",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "pdlc_strawHarvestPack",
+  "title": "Straw Harvest Pack",
+  "version": "1.3.0.0"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "modName": "RGC_Riverbend_Timbers_TF4x",
+  "title": "Riverbend Timbers 4X",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_0_TerraFarm",
+  "title": "TerraFarm",
+  "version": "1.6.5.0"
+ },
+ {
+  "modName": "FS25_83_GoldProduction",
+  "title": "Gold Mining",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_ASM_DynamicCrushableRocksPack",
+  "title": "Dynamic Crushable Rocks Pack",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_AdditionalFilltypes",
+  "title": "Additional Filltypes",
+  "version": "1.1.2.1"
+ },
+ {
+  "modName": "FS25_AdvancedSilageTypes",
+  "title": "Advanced Silage Types",
+  "version": "1.4.0.1"
+ },
+ {
+  "modName": "FS25_CatDieselGeneratorTrailer",
+  "title": "CAT Diesel Generator Trailer",
+  "version": "1.2.0.3"
+ },
+ {
+  "modName": "FS25_Construction_Pack",
+  "title": "Construction Asset Pack",
+  "version": "2.0.0.0"
+ },
+ {
+  "modName": "FS25_CrudeOilProduction",
+  "title": "Crude Oil Production",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_DestructableObjects",
+  "title": "Yukon Destructable Objects - Local Compatibility",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_PV235E",
+  "title": "PV-231 Diesel Rotary Drilling Rig",
+  "version": "1.0.7.13"
+ },
+ {
+  "modName": "FS25_ProspectorWashplants",
+  "title": "Prospector Washplants",
+  "version": "1.4.4.1"
+ },
+ {
+  "modName": "FS25_RoadSafetyPack",
+  "title": "Road Safety Pack",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_Sinolinking400TPH",
+  "title": "Sinolinking 400 TPH Washplant",
+  "version": "0.9.0.5"
+ },
+ {
+  "modName": "FS25_SouthernStrawGoldBuyers",
+  "title": "Southern Straw Gold Buyers",
+  "version": "1.0.7.0"
+ },
+ {
+  "modName": "FS25_SouthernStrawPowerSluice",
+  "title": "Southern Straw Power Sluice",
+  "version": "1.9.8.1"
+ },
+ {
+  "modName": "FS25_SwitchbackGypsumQuarry",
+  "title": "Switchback Gypsum Quarry",
+  "version": "0.11.27.1"
+ },
+ {
+  "modName": "FS25_SwitchbackWallboard",
+  "title": "Switchback Gypsum &amp; Wallboard",
+  "version": "0.7.12.0"
+ },
+ {
+  "modName": "FS25_WBG_GeologicalSurvey",
+  "title": "WBG Geological Survey",
+  "version": "0.1.0.5"
+ },
+ {
+  "modName": "FS25_YHI_HeavyEquipment",
+  "title": "YHI Heavy Equipment",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_YukonGeology",
+  "title": "Yukon Geology",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_YukonGoldMinerals",
+  "title": "Yukon Gold Minerals - Existing Mining Integration",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_YukonGroundFillExpansion",
+  "title": "Yukon Ground Fill Expansion",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_YukonMiningWater",
+  "title": "Yukon Mining Water Lines",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_YukonNPCBuyers",
+  "title": "Yukon NPC Buyers",
+  "version": "1.2.0.0"
+ },
+ {
+  "modName": "FS25_YukonNorthernIndustries",
+  "title": "Yukon Northern Industries",
+  "version": "2.2.0.0"
+ },
+ {
+  "modName": "FS25_YukonProductionLimit",
+  "title": "Yukon Production Limit",
+  "version": "1.0.1.0"
+ },
+ {
+  "modName": "FS25_YukonRockCrusher",
+  "title": "Yukon Rock Crusher and Mineral Separator",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_YukonUSDisplay",
+  "title": "Yukon US Display",
+  "version": "1.1.0.0"
+ },
+ {
+  "modName": "FS25_YukonWetScreen",
+  "title": "Klondike S7 Wet Screen",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_ZYX_CrushableLimestones",
+  "title": "Limestone Rocks",
+  "version": "1.0.0.1"
+ },
+ {
+  "modName": "FS25_ZYX_FillTypesPatch",
+  "title": "FillType Conflict Resolver",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_extendedFinances",
+  "title": "Extended Finances",
+  "version": "1.0.0.0"
+ },
+ {
+  "modName": "FS25_interactiveControl",
+  "title": "Interactive Control",
+  "version": "1.2.0.1"
+ },
+ {
+  "modName": "RGC_Productions",
+  "title": "RGC Productions",
+  "version": "1.0.0.3"
+ },
+ {
+  "modName": "RMC25_Oilfield_WaterStorage",
+  "title": "Oilfield Placeable Storage Tanks",
+  "version": "1.0.0.0"
+ }
+]
