@@ -13,5 +13,5 @@ Fresh-start career on RGC Yukon Valley 16x with every world change from Save 9 k
 ### Notes
 
 - `yukonOutpost.xml` is a marker. Townworks 2.5.9 and Windfall 2.7.2 only build the island in a save that has it.
-- Some files contain the owner's local profile path; the game ignores those on other PCs. Do not make this repo public with the save in it.
+- Local profile paths and the owner's nickname have been removed from the save files.
 - `FS25_YukonNorthernIndustries`, `FS25_YukonRockCrusher` and `FS25_YukonWetScreen` are local builds that include third-party assets. They are not uploaded. `FS25_YukonNorthernIndustries` is required for this save.

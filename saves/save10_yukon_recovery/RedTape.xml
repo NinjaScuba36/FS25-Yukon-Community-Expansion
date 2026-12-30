@@ -144,12 +144,12 @@
                 <propItems>
                     <item key="expiryMonth" value="13"/>
                     <item key="durationMonths" value="2"/>
-                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_claasAxion800_870/axion800.xml"/>
+                    <item key="vehicleToSpawn1" value="$moddir$FS25_claasAxion800_870/axion800.xml"/>
                 </propItems>
             </scheme>
             <scheme id="e51cf43e-8888-4f3c-8c07-7654d3f4c37e" schemeIndex="8" farmId="-1" tier="1" watched="false" spawnedVehicles="false">
                 <propItems>
-                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_springerWinterEquipmentPack/xml/springerSD211.xml"/>
+                    <item key="vehicleToSpawn1" value="$moddir$FS25_springerWinterEquipmentPack/xml/springerSD211.xml"/>
                 </propItems>
             </scheme>
             <scheme id="4a0ac67a-e145-4b77-a8ce-b47fff165f1b" schemeIndex="3" farmId="-1" tier="2" watched="false" spawnedVehicles="false"/>
@@ -165,7 +165,7 @@
             </scheme>
             <scheme id="17c23a51-1845-41af-b95d-1338eb0697e5" schemeIndex="8" farmId="-1" tier="2" watched="false" spawnedVehicles="false">
                 <propItems>
-                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_SaltSpreader/salt_spreader.xml"/>
+                    <item key="vehicleToSpawn1" value="$moddir$FS25_SaltSpreader/salt_spreader.xml"/>
                 </propItems>
             </scheme>
             <scheme id="d308bf6e-eaac-41f1-b51d-c5fdb4a6f087" schemeIndex="4" farmId="-1" tier="3" watched="false" spawnedVehicles="false"/>
@@ -173,7 +173,7 @@
             <scheme id="bff80605-30b5-4d2e-bd49-ffa1d688bf80" schemeIndex="3" farmId="-1" tier="3" watched="false" spawnedVehicles="false"/>
             <scheme id="da85562b-b03f-401f-8c3a-a52fc0ddb3ff" schemeIndex="8" farmId="-1" tier="3" watched="false" spawnedVehicles="false">
                 <propItems>
-                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_springerWinterEquipmentPack/xml/springerTSS1300.xml"/>
+                    <item key="vehicleToSpawn1" value="$moddir$FS25_springerWinterEquipmentPack/xml/springerTSS1300.xml"/>
                 </propItems>
             </scheme>
             <scheme id="ef8afc50-3ac2-4c51-94fb-a552606ba4d4" schemeIndex="2" farmId="-1" tier="4" watched="false" spawnedVehicles="false"/>
@@ -181,7 +181,7 @@
             <scheme id="36e71c2f-501c-47bb-98a1-5234ffebd0ab" schemeIndex="3" farmId="-1" tier="4" watched="false" spawnedVehicles="false"/>
             <scheme id="1baced37-74ac-44b0-bef4-01bbbfc5928a" schemeIndex="8" farmId="-1" tier="4" watched="false" spawnedVehicles="false">
                 <propItems>
-                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_springerWinterEquipmentPack/xml/springerTSS1300.xml"/>
+                    <item key="vehicleToSpawn1" value="$moddir$FS25_springerWinterEquipmentPack/xml/springerTSS1300.xml"/>
                 </propItems>
             </scheme>
         </schemes>

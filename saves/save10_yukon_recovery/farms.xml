@@ -2,7 +2,7 @@
 <farms>
     <farm farmId="1" name="My farm" color="1" loan="0.000000" money="100000.000000">
         <players>
-            <player uniqueUserId="H2fVLNHh1pgF30CAwF02k21PRZItcjb5Njx+QY5Yq/A=" farmManager="true" lastNickname="skair" timeLastConnected="2026/12/29 15:35" buyVehicle="true" sellVehicle="true" buyPlaceable="true" sellPlaceable="true" manageContracts="true" tradeAnimals="true" createFields="true" landscaping="true" hireAssistant="true" resetVehicle="true" manageProductions="true" cutTrees="true" manageRights="true" transferMoney="true" updateFarm="true" manageContracting="true" ecSettings="true" superSpeed="true" superStrength="true" chainsawSettings="true" redTapeSettings="true"/>
+            <player uniqueUserId="H2fVLNHh1pgF30CAwF02k21PRZItcjb5Njx+QY5Yq/A=" farmManager="true" lastNickname="NinjaScuba" timeLastConnected="2026/12/29 15:35" buyVehicle="true" sellVehicle="true" buyPlaceable="true" sellPlaceable="true" manageContracts="true" tradeAnimals="true" createFields="true" landscaping="true" hireAssistant="true" resetVehicle="true" manageProductions="true" cutTrees="true" manageRights="true" transferMoney="true" updateFarm="true" manageContracting="true" ecSettings="true" superSpeed="true" superStrength="true" chainsawSettings="true" redTapeSettings="true"/>
         </players>
         <statistics>
             <farmId>945634</farmId>
