@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<inflation>
+    <settings enabled="true" modeIdx="3" cycles="true" affectMarket="true" affectServices="true" variableLoans="true" affectSales="true" affectSeasonal="true" annualReset="false" hudMode="0" showHUD="false" notifications="true" hudDefault="0" notifDefault="true"/>
+    <state index="99.860817" accumulated="-0.139186" monthRate="-0.001392" lastMonth="10" lastYear="-1" lastDay="17"/>
+    <economy phase="2" phaseMonthsLeft="4" phaseMonth="1" loanRate="0.126950" monthTarget="0.005554" monthStartIndex="100.000000" lastDayRate="0.000000" lastMonthRate="0.000000" fxBase="100.000000" history="">
+        <sectors>
+            <fx index="99.905533" monthStart="100.000000" target="-0.003595" posted="99.905533" monthStartPosted="100.000000"/>
+            <oil index="97.577896" monthStart="100.000000" target="0.000000" posted="97.577896" monthStartPosted="100.000000"/>
+            <machinery index="99.805046" monthStart="100.000000" target="-0.003395" posted="100.000000" monthStartPosted="100.000000"/>
+            <inputs index="99.984665" monthStart="100.000000" target="-0.000716" posted="100.000000" monthStartPosted="100.000000"/>
+            <fuel index="98.768929" monthStart="100.000000" target="-0.001691" posted="100.000000" monthStartPosted="100.000000"/>
+            <construction index="100.198189" monthStart="100.000000" target="0.005983" posted="100.000000" monthStartPosted="100.000000"/>
+            <services index="100.152756" monthStart="100.000000" target="0.006494" posted="100.000000" monthStartPosted="100.000000"/>
+        </sectors>
+    </economy>
+</inflation>

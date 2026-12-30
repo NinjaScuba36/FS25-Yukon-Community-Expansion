@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RandomWorldEvents>
+    <events>
+        <enabled>true</enabled>
+        <frequency>4</frequency>
+        <intensity>3</intensity>
+        <showNotifications>true</showNotifications>
+        <showWarnings>true</showWarnings>
+        <showHUD>true</showHUD>
+        <cooldown>240</cooldown>
+        <arcadePhysics>false</arcadePhysics>
+        <weatherEvents>false</weatherEvents>
+        <economicEvents>true</economicEvents>
+        <vehicleEvents>true</vehicleEvents>
+        <fieldEvents>true</fieldEvents>
+        <wildlifeEvents>true</wildlifeEvents>
+        <specialEvents>true</specialEvents>
+        <debugLevel>1</debugLevel>
+    </events>
+    <hudScale>0.800000</hudScale>
+    <debug>
+        <enabled>false</enabled>
+        <debugLevel>1</debugLevel>
+        <showDebugInfo>false</showDebugInfo>
+    </debug>
+    <physics>
+        <enabled>true</enabled>
+        <wheelGripMultiplier>1.000000</wheelGripMultiplier>
+        <articulationDamping>0.500000</articulationDamping>
+        <comStrength>1.000000</comStrength>
+        <suspensionStiffness>1.000000</suspensionStiffness>
+        <showPhysicsInfo>false</showPhysicsInfo>
+        <debugMode>false</debugMode>
+    </physics>
+    <experimentalSystems>false</experimentalSystems>
+    <eventState>
+        <activeEvent></activeEvent>
+        <cooldownRemainingMs>3521657.500000</cooldownRemainingMs>
+        <settlement>
+            <farm id="1">
+                <line event="loan_interest" amount="-60000" type="LOAN_INTEREST" label="rwe_event_loan_interest_title" day="17"/>
+                <line event="loan_interest" amount="-60000" type="LOAN_INTEREST" label="rwe_event_loan_interest_title" day="17"/>
+                <line event="vehicle_repair_bill" amount="-10057" type="VEHICLE_REPAIR" label="rwe_event_vehicle_repair_bill_title" day="17"/>
+            </farm>
+        </settlement>
+    </eventState>
+</RandomWorldEvents>

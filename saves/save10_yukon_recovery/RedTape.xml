@@ -1,0 +1,448 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RedTape monthStarted="8">
+    <policySystem>
+        <policies>
+            <policy id="0f47c9c0-5aa4-4c1b-a3de-6a5581cd45ec" policyIndex="3" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Hours without straw" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Hours without straw" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="c3c77a35-69db-47d2-8442-2c9e593a90e9" policyIndex="5" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Hours without food" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Hours without food" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="626cab4c-1449-4367-8313-ef01ba066d28" policyIndex="2" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Spray Violations" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Spray Violations" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="fa939768-36c9-45d9-800f-e3c80f6c0f1e" policyIndex="9" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Restricted slurry violations" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="20" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Restricted slurry violations" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="20" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="1d4a8385-2dec-4f7c-ae94-32ef78d86752" policyIndex="4" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Hours with full slurry" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Hours with full slurry" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="adcc35eb-5507-4493-aad2-64eb8945f1fc" policyIndex="7" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Hours with low productivity" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Hours with low productivity" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="5" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="60ba1efb-ae17-48b1-aad4-1e198ca96ec5" policyIndex="1" nextEvaluationMonth="20" evaluationCount="0"/>
+            <policy id="67198eab-b39c-4a7b-8962-9c20ae986850" policyIndex="8" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Month 1" cell2="0 lbs" cell3=""/>
+                        <line cell1="Month 2" cell2="0 l" cell3=""/>
+                        <line cell1="Month 3" cell2="0 l" cell3=""/>
+                        <line cell1="Month 4" cell2="0 l" cell3=""/>
+                        <line cell1="Month 5" cell2="0 l" cell3=""/>
+                        <line cell1="Month 6" cell2="0 l" cell3=""/>
+                        <line cell1="Total Produced Manure" cell2="0 l" cell3=""/>
+                        <line cell1="Max allowed storage" cell2="100,000 l" cell3=""/>
+                        <line cell1="Current manure stored" cell2="0 l" cell3=""/>
+                        <line cell1="Points" cell2="0" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Month 1" cell2="0 lbs" cell3=""/>
+                        <line cell1="Month 2" cell2="0 l" cell3=""/>
+                        <line cell1="Month 3" cell2="0 l" cell3=""/>
+                        <line cell1="Month 4" cell2="0 l" cell3=""/>
+                        <line cell1="Month 5" cell2="0 l" cell3=""/>
+                        <line cell1="Month 6" cell2="0 l" cell3=""/>
+                        <line cell1="Total Produced Manure" cell2="0 l" cell3=""/>
+                        <line cell1="Max allowed storage" cell2="100,000 l" cell3=""/>
+                        <line cell1="Current manure stored" cell2="0 l" cell3=""/>
+                        <line cell1="Points" cell2="0" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="a8eccf47-8682-47c6-a1aa-36a698dc7132" policyIndex="10" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Trees Planted" cell2="79" cell3=""/>
+                        <line cell1="Trees Cut" cell2="153" cell3=""/>
+                        <line cell1="Points" cell2="-370" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Trees Planted" cell2="0" cell3=""/>
+                        <line cell1="Trees Cut" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="0" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+            <policy id="131fad5d-3adc-4f83-88c8-81e1d5d3276e" policyIndex="6" nextEvaluationMonth="13" evaluationCount="4">
+                <evaluationReports>
+                    <item farmId="1">
+                        <line cell1="Animal space violations" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="10" cell3=""/>
+                    </item>
+                    <item farmId="14">
+                        <line cell1="Animal space violations" cell2="0" cell3=""/>
+                        <line cell1="Points" cell2="10" cell3=""/>
+                    </item>
+                </evaluationReports>
+            </policy>
+        </policies>
+        <points>
+            <farm farmId="1" points="10"/>
+            <farm farmId="14" points="250"/>
+        </points>
+    </policySystem>
+    <schemeSystem>
+        <schemes>
+            <scheme id="5b561f22-749a-438c-bda6-a241d5d7c494" schemeIndex="2" farmId="-1" tier="1" watched="false" spawnedVehicles="false"/>
+            <scheme id="bebd4bb0-3449-4d73-8248-ea94cb934c94" schemeIndex="3" farmId="-1" tier="1" watched="false" spawnedVehicles="false"/>
+            <scheme id="aa9bb210-fc37-427d-91d1-b16207a1cf9c" schemeIndex="4" farmId="-1" tier="1" watched="false" spawnedVehicles="false"/>
+            <scheme id="ca17424e-6781-461e-a4ab-b3009140fe10" schemeIndex="6" farmId="-1" tier="1" watched="false" spawnedVehicles="false">
+                <propItems>
+                    <item key="expiryMonth" value="13"/>
+                    <item key="durationMonths" value="2"/>
+                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_claasAxion800_870/axion800.xml"/>
+                </propItems>
+            </scheme>
+            <scheme id="e51cf43e-8888-4f3c-8c07-7654d3f4c37e" schemeIndex="8" farmId="-1" tier="1" watched="false" spawnedVehicles="false">
+                <propItems>
+                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_springerWinterEquipmentPack/xml/springerSD211.xml"/>
+                </propItems>
+            </scheme>
+            <scheme id="4a0ac67a-e145-4b77-a8ce-b47fff165f1b" schemeIndex="3" farmId="-1" tier="2" watched="false" spawnedVehicles="false"/>
+            <scheme id="b11e40be-540d-44aa-93b2-b12db2bcfa21" schemeIndex="2" farmId="-1" tier="2" watched="false" spawnedVehicles="false"/>
+            <scheme id="899b1b17-ea43-4979-861b-f19c69916bc5" schemeIndex="4" farmId="-1" tier="2" watched="false" spawnedVehicles="false"/>
+            <scheme id="c1d04ba1-fa96-488b-8591-231a0360ba29" schemeIndex="9" farmId="-1" tier="2" watched="false" spawnedVehicles="false">
+                <propItems>
+                    <item key="expiryMonth" value="13"/>
+                    <item key="durationMonths" value="2"/>
+                    <item key="vehicleToSpawn2" value="data/vehicles/pfanzelt/felix/felix.xml"/>
+                    <item key="vehicleToSpawn1" value="data/vehicles/pfanzelt/rwgP13/rwgP13.xml"/>
+                </propItems>
+            </scheme>
+            <scheme id="17c23a51-1845-41af-b95d-1338eb0697e5" schemeIndex="8" farmId="-1" tier="2" watched="false" spawnedVehicles="false">
+                <propItems>
+                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_SaltSpreader/salt_spreader.xml"/>
+                </propItems>
+            </scheme>
+            <scheme id="d308bf6e-eaac-41f1-b51d-c5fdb4a6f087" schemeIndex="4" farmId="-1" tier="3" watched="false" spawnedVehicles="false"/>
+            <scheme id="20a5d5a0-b56c-40df-b00a-7267486ff656" schemeIndex="2" farmId="-1" tier="3" watched="false" spawnedVehicles="false"/>
+            <scheme id="bff80605-30b5-4d2e-bd49-ffa1d688bf80" schemeIndex="3" farmId="-1" tier="3" watched="false" spawnedVehicles="false"/>
+            <scheme id="da85562b-b03f-401f-8c3a-a52fc0ddb3ff" schemeIndex="8" farmId="-1" tier="3" watched="false" spawnedVehicles="false">
+                <propItems>
+                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_springerWinterEquipmentPack/xml/springerTSS1300.xml"/>
+                </propItems>
+            </scheme>
+            <scheme id="ef8afc50-3ac2-4c51-94fb-a552606ba4d4" schemeIndex="2" farmId="-1" tier="4" watched="false" spawnedVehicles="false"/>
+            <scheme id="6d9b6a5b-50fd-4f0d-83c2-2fcc54c339c1" schemeIndex="4" farmId="-1" tier="4" watched="false" spawnedVehicles="false"/>
+            <scheme id="36e71c2f-501c-47bb-98a1-5234ffebd0ab" schemeIndex="3" farmId="-1" tier="4" watched="false" spawnedVehicles="false"/>
+            <scheme id="1baced37-74ac-44b0-bef4-01bbbfc5928a" schemeIndex="8" farmId="-1" tier="4" watched="false" spawnedVehicles="false">
+                <propItems>
+                    <item key="vehicleToSpawn1" value="C:/Users/skair/OneDrive/Documents/My Games/FarmingSimulator2025/mods/FS25_springerWinterEquipmentPack/xml/springerTSS1300.xml"/>
+                </propItems>
+            </scheme>
+        </schemes>
+    </schemeSystem>
+    <taxSystem>
+        <lineItems>
+            <lineItem farmId="1" month="10" amount="-3333" statistic="loanInterest"/>
+            <lineItem farmId="1" month="10" amount="-279" statistic="propertyMaintenance"/>
+            <lineItem farmId="1" month="10" amount="10778" statistic="interestPaid"/>
+            <lineItem farmId="1" month="10" amount="-5038975" statistic="newVehiclesCost"/>
+            <lineItem farmId="1" month="10" amount="183556" statistic="soldVehicles"/>
+            <lineItem farmId="1" month="10" amount="-1787" statistic="vehicleRunningCost"/>
+            <lineItem farmId="1" month="10" amount="0" statistic="wagePayment"/>
+            <lineItem farmId="1" month="10" amount="312500" statistic="soldBuildings"/>
+            <lineItem farmId="1" month="10" amount="-78102" statistic="constructionCost"/>
+            <lineItem farmId="1" month="10" amount="31985510" statistic="soldProducts"/>
+            <lineItem farmId="1" month="10" amount="-16189" statistic="purchaseWater"/>
+            <lineItem farmId="1" month="9" amount="-3333" statistic="loanInterest"/>
+            <lineItem farmId="1" month="9" amount="-339" statistic="propertyMaintenance"/>
+            <lineItem farmId="1" month="9" amount="16350" statistic="interestPaid"/>
+            <lineItem farmId="1" month="9" amount="-16178520" statistic="newVehiclesCost"/>
+            <lineItem farmId="1" month="9" amount="-13883" statistic="wagePayment"/>
+            <lineItem farmId="1" month="9" amount="-573" statistic="vehicleRunningCost"/>
+            <lineItem farmId="1" month="9" amount="-679689" statistic="purchaseFuel"/>
+            <lineItem farmId="1" month="9" amount="7140505" statistic="soldVehicles"/>
+            <lineItem farmId="1" month="9" amount="-546262" statistic="constructionCost"/>
+            <lineItem farmId="1" month="9" amount="322632" statistic="soldBuildings"/>
+            <lineItem farmId="1" month="9" amount="3458274" statistic="soldProducts"/>
+            <lineItem farmId="1" month="9" amount="-162204" statistic="fieldPurchase"/>
+            <lineItem farmId="1" month="8" amount="-1546943" statistic="constructionCost"/>
+            <lineItem farmId="1" month="8" amount="1834086" statistic="fieldSelling"/>
+            <lineItem farmId="1" month="8" amount="-861708" statistic="fieldPurchase"/>
+            <lineItem farmId="1" month="8" amount="-8131582" statistic="newVehiclesCost"/>
+            <lineItem farmId="1" month="8" amount="-9542" statistic="wagePayment"/>
+            <lineItem farmId="1" month="8" amount="-1" statistic="productionCosts"/>
+            <lineItem farmId="1" month="8" amount="-679925" statistic="purchaseFertilizer"/>
+            <lineItem farmId="1" month="8" amount="1486833" statistic="soldVehicles"/>
+            <lineItem farmId="1" month="8" amount="-463680" statistic="purchaseSeeds"/>
+            <lineItem farmId="1" month="8" amount="-2302" statistic="newHandtoolsCost"/>
+            <lineItem farmId="1" month="11" amount="-3333" statistic="loanInterest"/>
+            <lineItem farmId="1" month="11" amount="-544" statistic="propertyMaintenance"/>
+            <lineItem farmId="1" month="11" amount="34460" statistic="interestPaid"/>
+            <lineItem farmId="1" month="11" amount="-10035325" statistic="newVehiclesCost"/>
+            <lineItem farmId="1" month="11" amount="-4138744" statistic="constructionCost"/>
+            <lineItem farmId="1" month="11" amount="479000" statistic="soldBuildings"/>
+            <lineItem farmId="1" month="11" amount="9945" statistic="propertyIncome"/>
+            <lineItem farmId="1" month="11" amount="-2701849" statistic="fieldPurchase"/>
+            <lineItem farmId="1" month="11" amount="-9112" statistic="wagePayment"/>
+            <lineItem farmId="1" month="11" amount="-2576" statistic="vehicleRunningCost"/>
+            <lineItem farmId="1" month="11" amount="1013820" statistic="soldVehicles"/>
+            <lineItem farmId="1" month="12" amount="-64637" statistic="loanInterest"/>
+            <lineItem farmId="1" month="12" amount="-224" statistic="propertyMaintenance"/>
+            <lineItem farmId="1" month="12" amount="21565" statistic="interestPaid"/>
+            <lineItem farmId="1" month="12" amount="-18500" statistic="policyFine"/>
+            <lineItem farmId="1" month="12" amount="-2929875" statistic="newVehiclesCost"/>
+            <lineItem farmId="1" month="12" amount="-9187" statistic="wagePayment"/>
+            <lineItem farmId="1" month="12" amount="-1459" statistic="vehicleRunningCost"/>
+            <lineItem farmId="1" month="12" amount="-11704524" statistic="constructionCost"/>
+            <lineItem farmId="1" month="12" amount="23296" statistic="soldVehicles"/>
+            <lineItem farmId="1" month="12" amount="3390" statistic="propertyIncome"/>
+            <lineItem farmId="1" month="12" amount="463000" statistic="soldBuildings"/>
+            <lineItem farmId="1" month="12" amount="300" statistic="harvestIncome"/>
+            <lineItem farmId="1" month="12" amount="-153" statistic="productionCosts"/>
+            <lineItem farmId="1" month="12" amount="-4159" statistic="purchaseFuel"/>
+            <lineItem farmId="14" month="10" amount="0" statistic="loanInterest"/>
+            <lineItem farmId="14" month="9" amount="0" statistic="loanInterest"/>
+            <lineItem farmId="14" month="12" amount="0" statistic="loanInterest"/>
+            <lineItem farmId="14" month="11" amount="0" statistic="loanInterest"/>
+        </lineItems>
+    </taxSystem>
+    <eventLog>
+        <events>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Animal Bedding" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Animal Feed" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Water Contamination" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Restricted Slurry Application" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Slurry Management" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Animal Conditions" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Crop Rotation" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Manure Management" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Sustainable Forestry" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="3" detail="A new policy has been activated: Animal Spacing" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Reduced Bale Wrapping (Tier A)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Grazing (Tier A)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Brand Demo (Tier A)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Fertiliser (Tier A)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Grazing (Tier B)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Reduced Bale Wrapping (Tier B)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Tractor Demo (Tier B)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Fertiliser (Tier B)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Fertiliser (Tier C)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Tractor Demo (Tier C)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Reduced Bale Wrapping (Tier D)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Tractor Demo (Tier D)" month="8" year="1" hour="8"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Fertiliser (Tier D)" month="8" year="1" hour="8"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="9" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="9" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="9" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="9" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="9" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="9" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="9" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="9" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="9" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="9" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="9" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="9" year="1" hour="0"/>
+            <event farmId="-1" eventType="7" detail="A scheme is no longer available: Tractor Demo (Tier D)" month="9" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Reduced Bale Wrapping (Tier C)" month="9" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Grazing (Tier C)" month="9" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Natural Grazing (Tier D)" month="9" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Brand Demo (Tier D)" month="9" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="10" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="10" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="10" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="10" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="10" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="10" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="20 points awarded during evaluation of policy Restricted Slurry Application" month="10" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="20 points awarded during evaluation of policy Restricted Slurry Application" month="10" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="10" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="10" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="10" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="10" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="10" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="10" year="1" hour="0"/>
+            <event farmId="-1" eventType="7" detail="A scheme is no longer available: Brand Demo (Tier A)" month="10" year="1" hour="0"/>
+            <event farmId="-1" eventType="7" detail="A scheme is no longer available: Tractor Demo (Tier B)" month="10" year="1" hour="0"/>
+            <event farmId="-1" eventType="7" detail="A scheme is no longer available: Tractor Demo (Tier C)" month="10" year="1" hour="0"/>
+            <event farmId="-1" eventType="7" detail="A scheme is no longer available: Brand Demo (Tier D)" month="10" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Brand Demo (Tier C)" month="10" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="20 points awarded during evaluation of policy Restricted Slurry Application" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="20 points awarded during evaluation of policy Restricted Slurry Application" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="50 points awarded during evaluation of policy Manure Management" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="50 points awarded during evaluation of policy Manure Management" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="11" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="11" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Tractor Demo (Tier A)" month="11" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="12" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Bedding" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="12" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Feed" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="12" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Water Contamination" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="20 points awarded during evaluation of policy Restricted Slurry Application" month="12" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="20 points awarded during evaluation of policy Restricted Slurry Application" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="12" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Slurry Management" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="12" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="5 points awarded during evaluation of policy Animal Conditions" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="9" detail="You received a 18,500 $ fine for violating the Sustainable Forestry policy" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="-370 points awarded during evaluation of policy Sustainable Forestry" month="12" year="1" hour="0"/>
+            <event farmId="1" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="12" year="1" hour="0"/>
+            <event farmId="14" eventType="2" detail="10 points awarded during evaluation of policy Animal Spacing" month="12" year="1" hour="0"/>
+            <event farmId="-1" eventType="7" detail="A scheme is no longer available: Brand Demo (Tier C)" month="12" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Brand Demo (Tier B)" month="12" year="1" hour="0"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Road Snow Clearing (Tier A)" month="12" year="1" hour="1"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Road Snow Clearing (Tier B)" month="12" year="1" hour="1"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Road Snow Clearing (Tier C)" month="12" year="1" hour="1"/>
+            <event farmId="-1" eventType="5" detail="A new scheme has become available: Road Snow Clearing (Tier D)" month="12" year="1" hour="1"/>
+        </events>
+    </eventLog>
+    <infoGatherer>
+        <gatherers>
+            <farmGatherer snowOnGround="true">
+                <farms>
+                    <farm id="1" monthlySprayViolations="0" monthlyEmptyStrawCount="0" monthlyFullSlurryCount="0" monthlyEmptyFoodCount="0" monthlyLowProductivityHusbandry="0" monthlyAnimalSpaceViolations="0" currentManureLevel="0" monthlyRestrictedSlurryViolations="0" monthlyAnimalGrazingHours="0" monthlyScaledAnimalGrazingHours="0" monthlyAnimalHours="0" biAnnualCutTrees="0" biAnnualPlantedTrees="80" saltCount="0">
+                        <sprayHistory>
+                            <spray month="8" name="LIQUIDMANURE" amount="161517"/>
+                            <spray month="8" name="FERTILIZER" amount="11148"/>
+                            <spray month="8" name="LIME" amount="102676"/>
+                            <spray month="8" name="LIQUIDLIME" amount="286"/>
+                            <spray month="9" name="LIQUIDMANURE" amount="242460"/>
+                            <spray month="9" name="FERTILIZER" amount="1"/>
+                            <spray month="9" name="LIQUIDLIME" amount="20648"/>
+                        </sprayHistory>
+                    </farm>
+                    <farm id="0" monthlySprayViolations="0" monthlyEmptyStrawCount="0" monthlyFullSlurryCount="0" monthlyEmptyFoodCount="0" monthlyLowProductivityHusbandry="0" monthlyAnimalSpaceViolations="0" currentManureLevel="0" monthlyRestrictedSlurryViolations="0" monthlyAnimalGrazingHours="0" monthlyScaledAnimalGrazingHours="0" monthlyAnimalHours="0" biAnnualCutTrees="18" biAnnualPlantedTrees="8885" saltCount="0"/>
+                    <farm id="14" monthlySprayViolations="0" monthlyEmptyStrawCount="0" monthlyFullSlurryCount="0" monthlyEmptyFoodCount="0" monthlyLowProductivityHusbandry="0" monthlyAnimalSpaceViolations="0" currentManureLevel="0" monthlyRestrictedSlurryViolations="0" monthlyAnimalGrazingHours="0" monthlyScaledAnimalGrazingHours="0" monthlyAnimalHours="0" biAnnualCutTrees="0" biAnnualPlantedTrees="0" saltCount="0"/>
+                    <farm id="15" monthlySprayViolations="0" monthlyEmptyStrawCount="0" monthlyFullSlurryCount="0" monthlyEmptyFoodCount="0" monthlyLowProductivityHusbandry="0" monthlyAnimalSpaceViolations="0" currentManureLevel="0" monthlyRestrictedSlurryViolations="0" monthlyAnimalGrazingHours="0" monthlyScaledAnimalGrazingHours="0" monthlyAnimalHours="0" biAnnualCutTrees="229" biAnnualPlantedTrees="925" saltCount="0"/>
+                </farms>
+            </farmGatherer>
+            <farmlandGatherer>
+                <farmlands>
+                    <farmland id="1" fallowMonths="5" areaHa="2" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="0"/>
+                    <farmland id="2" fallowMonths="5" areaHa="1" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="0"/>
+                    <farmland id="3" fallowMonths="5" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="0"/>
+                    <farmland id="4" fallowMonths="5" areaHa="4" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="5" fallowMonths="5" areaHa="3" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="6" fallowMonths="5" areaHa="1" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="0"/>
+                    <farmland id="7" fallowMonths="0" areaHa="7" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1">
+                        <fruitHistory>
+                            <fruit month="10" name="WHEAT" growthState="1"/>
+                            <fruit month="11" name="WHEAT" growthState="2"/>
+                            <fruit month="12" name="WHEAT" growthState="3"/>
+                        </fruitHistory>
+                    </farmland>
+                    <farmland id="8" fallowMonths="0" areaHa="7" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1">
+                        <fruitHistory>
+                            <fruit month="10" name="BARLEY" growthState="1"/>
+                            <fruit month="11" name="BARLEY" growthState="2"/>
+                            <fruit month="12" name="BARLEY" growthState="3"/>
+                        </fruitHistory>
+                    </farmland>
+                    <farmland id="9" fallowMonths="0" areaHa="3" lastGrassHarvest="12" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1">
+                        <fruitHistory>
+                            <fruit month="10" name="GRASS" growthState="1"/>
+                            <fruit month="9" name="OILSEEDRADISH" growthState="1"/>
+                            <fruit month="12" name="GRASS" growthState="5"/>
+                            <fruit month="11" name="GRASS" growthState="2"/>
+                        </fruitHistory>
+                        <harvestedCropsHistory>
+                            <harvest name="GRASS" month="11"/>
+                        </harvestedCropsHistory>
+                    </farmland>
+                    <farmland id="10" fallowMonths="0" areaHa="3" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1">
+                        <fruitHistory>
+                            <fruit month="10" name="CANOLA" growthState="2"/>
+                            <fruit month="9" name="CANOLA" growthState="1"/>
+                            <fruit month="12" name="CANOLA" growthState="4"/>
+                            <fruit month="11" name="CANOLA" growthState="3"/>
+                        </fruitHistory>
+                    </farmland>
+                    <farmland id="11" fallowMonths="0" areaHa="13" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="0">
+                        <fruitHistory>
+                            <fruit month="12" name="BARLEY" growthState="2"/>
+                            <fruit month="11" name="BARLEY" growthState="1"/>
+                        </fruitHistory>
+                    </farmland>
+                    <farmland id="12" fallowMonths="5" areaHa="9" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="0"/>
+                    <farmland id="13" fallowMonths="5" areaHa="12" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="0"/>
+                    <farmland id="18" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="19" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="20" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="21" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="22" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="23" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="24" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="25" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                    <farmland id="46" fallowMonths="0" areaHa="0" lastGrassHarvest="-1" monthlyWrappedBales="0" isHarvested="false" rotationExceptions="1"/>
+                </farmlands>
+            </farmlandGatherer>
+        </gatherers>
+    </infoGatherer>
+    <settings>
+        <taxEnabled value="true"/>
+        <taxRecordingEnabled value="true"/>
+        <policiesAndSchemesEnabled value="true"/>
+        <grantsEnabled value="true"/>
+        <baseTaxRate value="40.000000"/>
+        <productivityRecovery value="1.000000"/>
+        <manureStorageLimit value="100000.000000"/>
+    </settings>
+</RedTape>

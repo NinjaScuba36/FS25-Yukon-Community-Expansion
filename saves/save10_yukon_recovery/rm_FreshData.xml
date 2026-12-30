@@ -1,0 +1,488 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<freshData version="4">
+    <containers>
+        <container id="fresh_4be382464ca5720b" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_007141c184c7b8d3" entityType="vehicle">
+            <worldObject uniqueId="vehicle279d73779ffbb1819c5f0eadabe0ca58"/>
+            <storage fillTypeName="SOD" amount="1485.395142"/>
+            <batches>
+                <batch amount="1485.395142" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Harvester 1040 Direct"/>
+        </container>
+        <container id="fresh_5271cd42aeca04dc" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_1feeb55ac093a2cc" entityType="vehicle">
+            <worldObject uniqueId="vehicle6df3acabb7781982f14e3a40a3010813"/>
+            <storage fillTypeName="GRASS_WINDROW" amount="9932.026367"/>
+            <batches>
+                <batch amount="9932.026367" ageInPeriods="0.708335"/>
+            </batches>
+            <metadata farmId="1" location="Titan Super Collect 533"/>
+        </container>
+        <container id="fresh_6990194dc9691fee" entityType="vehicle">
+            <worldObject uniqueId="vehiclec7f4345554a88a0a1d0e14c6824306c1"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="1.604165"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_140bac6071a43a42" entityType="vehicle">
+            <worldObject uniqueId="vehicle26c26152cb59fb31bc2303589650a534"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="0.770833"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_b12197496a42e8fb" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="5040.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_64dd6efc5c86816d" entityType="vehicle">
+            <worldObject uniqueId="vehicle26a19d58a6d7bd74acdf10cee505cfb3"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="1.437498"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_25d063f068420f74" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_c3112d49c12a4a43" entityType="vehicle">
+            <worldObject uniqueId="vehiclee44382ab29743b933c655474f2aad55c"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="0.624999"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_600c22ff79ec47ac" entityType="vehicle">
+            <worldObject uniqueId="vehicled36b022f9f3bd4b3125be556170ab3d2"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_785a83371e491565" entityType="vehicle">
+            <worldObject uniqueId="vehicle95b4121a65b5be6186ed85ddedcb60cf"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_9e478704314d1971" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_5f3750ea25fcb36f" entityType="vehicle">
+            <worldObject uniqueId="vehiclea31216581b5635dbdd60556133ca3e0a"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="0.979167"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_78d95fe54b106e04" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_d46deb44eff00bc7" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="5040.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_6f7aecf54787e6bc" entityType="vehicle">
+            <worldObject uniqueId="vehicle6e6a40b7418db0b10c00240dc9c0b6e6"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_4d8dca5813e4f4fb" entityType="vehicle">
+            <worldObject uniqueId="vehicleb15a140e77e9896da225d6cf4cf467a4"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="2.645831"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_b3b48309b161e16b" entityType="vehicle">
+            <worldObject uniqueId="vehicle1104072d4438b8ecdd287ab1b60f2971"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_185c99b266a939ed" entityType="vehicle">
+            <worldObject uniqueId="vehiclefde9b0caffbe8ab91532820e2601a0af"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_e0c249c6a481833e" entityType="vehicle">
+            <worldObject uniqueId="vehicle7db1d075309fc48a43d527126ae9cb07"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_9be45303682af0ec" entityType="vehicle">
+            <worldObject uniqueId="vehicle68c89c7f501847ac98ce9e48e002d784"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.520833"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_821a5c38c22ed1a2" entityType="vehicle">
+            <worldObject uniqueId="vehiclef1671eb5deedb34d6e6d4387c5b6dcc6"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_ad93740c58947a90" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="5040.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_d6a21239eda59993" entityType="vehicle">
+            <worldObject uniqueId="vehicleb5fb1145d1eb3cc75363203ebb44109b"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="2.333331"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_6775fea70f575ce5" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_0dc6b3b240dfdef1" entityType="vehicle">
+            <worldObject uniqueId="vehicle15a3ac3a6e6ab6e48dac69955ab75c41"/>
+            <storage fillTypeName="SEEDS" amount="197819.359375"/>
+            <batches>
+                <batch amount="197819.359375" ageInPeriods="4.444450"/>
+            </batches>
+            <metadata farmId="1" location="Progress P50"/>
+        </container>
+        <container id="fresh_331d8cd95dc675be" entityType="bale">
+            <worldObject uniqueId="itemd3233ce57431bef1a1ad78585ec13466"/>
+            <storage fillTypeName="SOD" amount="5040.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="0" location="Bale"/>
+        </container>
+        <container id="fresh_3f00822dd3158c21" entityType="vehicle">
+            <worldObject uniqueId="vehicleffda6b4a927517262a3c7e73394b5d4e"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_2d40c9d398fc9af4" entityType="vehicle">
+            <worldObject uniqueId="vehicle37d1b94f1915fbafb371e41732f198d6"/>
+            <storage fillTypeName="SEEDS" amount="3582.852539"/>
+            <batches>
+                <batch amount="3582.852539" ageInPeriods="4.444450"/>
+            </batches>
+            <metadata farmId="1" location="Progress TF"/>
+        </container>
+        <container id="fresh_290eb72836474f90" entityType="vehicle">
+            <worldObject uniqueId="vehicle18111fd7996d5b64c40c657d3f738d89"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="2.499998"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_ba6e981cd51033e3" entityType="vehicle">
+            <worldObject uniqueId="vehicle6874e1088f49f455c62dfea377ddf45a"/>
+            <storage fillTypeName="SOD" amount="3415.317139"/>
+            <batches>
+                <batch amount="2095.887451" ageInPeriods="0.430558"/>
+                <batch amount="1043.029907" ageInPeriods="0.347224"/>
+                <batch amount="276.399689" ageInPeriods="0.333335"/>
+            </batches>
+            <metadata farmId="1" location="Sod Harvester 1040 Direct"/>
+        </container>
+        <container id="fresh_61c54b7b46bdef36" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_fd838dac7386c6cf" entityType="vehicle">
+            <worldObject uniqueId="vehicleb6d554a25fda5825e62bd1ebfadf450b"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_62fbab0a173954c4" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_7b5e0bfe0e693f2c" entityType="bale">
+            <worldObject uniqueId="item6f0b724cc7d60ff5ccf0f277d0b9e9c8"/>
+            <storage fillTypeName="SOD" amount="5040.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="0" location="Bale"/>
+        </container>
+        <container id="fresh_5fe11259ef49d0a2" entityType="vehicle">
+            <worldObject uniqueId="vehicle29840a95fc565655eec35295f2ba27d8"/>
+            <storage fillTypeName="SEEDS" amount="4646.553223"/>
+            <batches>
+                <batch amount="4646.553223" ageInPeriods="4.444450"/>
+            </batches>
+            <metadata farmId="1" location="Progress TF"/>
+        </container>
+        <container id="fresh_008dbdb10f5f000b" entityType="vehicle">
+            <worldObject uniqueId="vehicle49435b1adcad1c872e27a48f1653445b"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_db154db484f899ba" entityType="bale">
+            <worldObject uniqueId="item679fcf3b3288be76ea408c1d6e7a8985"/>
+            <storage fillTypeName="SOD" amount="5040.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="0" location="Bale"/>
+        </container>
+        <container id="fresh_344aaf57537d41af" entityType="vehicle">
+            <worldObject uniqueId="vehicle742c93b9fb1b10992892e92787b138ce"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="0.041667"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_d90916ba3c3169ec" entityType="bale">
+            <worldObject uniqueId="iteme10d82432289d49bdcbee858d24d24db"/>
+            <storage fillTypeName="SOD" amount="5040.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="0" location="Bale"/>
+        </container>
+        <container id="fresh_d58fbfcfed7b62e6" entityType="vehicle">
+            <worldObject uniqueId="vehicle251c38780508e78df20373ed7d98f78d"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="1.770832"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_564cbe9b720d3231" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_623cd7eeae0d287a" entityType="vehicle">
+            <worldObject uniqueId="vehicle8d7d48e6e5424807f7b3d5bdbb9a4978"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="1.937498"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_d13275aae8cee5f2" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="5040.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+        <container id="fresh_ef8add7ac36c31a9" entityType="bale">
+            <worldObject uniqueId="item1a5fd48272b1b15197e6b98bb620504d"/>
+            <storage fillTypeName="SOD" amount="5040.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="0" location="Bale"/>
+        </container>
+        <container id="fresh_68d201c6799f6480" entityType="bale">
+            <worldObject uniqueId="item74cd84f4280a5484f2f124b5a2118f39"/>
+            <storage fillTypeName="SOD" amount="5040.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="0" location="Bale"/>
+        </container>
+        <container id="fresh_487b9f04cadda558" entityType="bale">
+            <worldObject uniqueId="item406a68679ed331ecb2893eddc0f6aee0"/>
+            <storage fillTypeName="SOD" amount="5040.000000"/>
+            <batches>
+                <batch amount="5040.000000" ageInPeriods="0.645832"/>
+            </batches>
+            <metadata farmId="1" fermenting="false" location="Bale"/>
+        </container>
+        <container id="fresh_cf99ba803303af51" entityType="vehicle">
+            <worldObject uniqueId="vehiclee80c1557f6cfdb089df496f434845576"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="1.270831"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_b0175120ee4a2161" entityType="vehicle">
+            <worldObject uniqueId="vehicle8eccc748e83bb3abfe35a9f491e38166"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="2.145831"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_48ff14c739eefd2e" entityType="vehicle">
+            <worldObject uniqueId="vehiclec8340fe5cb377cbc51948e5a80093def"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_818114f2aece4db7" entityType="vehicle">
+            <worldObject uniqueId="vehicle7268aa6826815b65b47d75a8c3795330"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="1.145832"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_72a9bf19811f69d0" entityType="vehicle">
+            <worldObject uniqueId="vehicle36b41bd5731312e3cbe00e993ca033cd"/>
+            <storage fillTypeName="SEEDS" amount="176155.718750"/>
+            <batches>
+                <batch amount="176155.718750" ageInPeriods="4.444450"/>
+            </batches>
+            <metadata farmId="1" location="Progress P50"/>
+        </container>
+        <container id="fresh_8fe8cf49d90086bf" entityType="vehicle">
+            <worldObject uniqueId="vehicle8bc8f6d96d36009a80f2a65a973b42c1"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="0.291666"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_cd7746d494813e2e" entityType="vehicle">
+            <worldObject uniqueId="vehicle0353fbc65a450b37c7460ba625375e74"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="2.229164"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_f251fc2ed4a3ebcf" entityType="vehicle">
+            <worldObject uniqueId="vehicle0091726c9861f11b57b6bc0a83fe3bc4"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="2.749997"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_f865d223b6978478" entityType="vehicle">
+            <worldObject uniqueId="vehicle4c824fb33d4b1bbd9034e756fabe88a7"/>
+            <storage fillTypeName="HONEY" amount="3000.000000"/>
+            <batches>
+                <batch amount="3000.000000" ageInPeriods="1.687498"/>
+            </batches>
+            <metadata farmId="1" location="Honey Pallet"/>
+        </container>
+        <container id="fresh_82234aad95633364" entityType="vehicle">
+            <worldObject uniqueId="vehiclec09254e3c8af6af386d9a602b2e15c3e"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_0ec5a5fff8eaf797" entityType="vehicle">
+            <worldObject uniqueId="vehicle1cdcbc9f28235bd8bddca2e18ec8f5cd"/>
+            <storage fillTypeName="FOREST_HONEY" amount="1000.000000"/>
+            <batches>
+                <batch amount="1000.000000" ageInPeriods="0.666666"/>
+            </batches>
+            <metadata farmId="1" location="Forest honey"/>
+        </container>
+        <container id="fresh_e13d0bccfb524e4e" entityType="stored">
+            <worldObject uniqueId="placeable6f6caa351e8faadeea705776bd65614b"/>
+            <storage fillTypeName="SOD" amount="3500.000000" className="Bale" storageFarmId="1" variationIndex="1" isMissionBale="false" wrappingState="0.000000"/>
+            <batches>
+                <batch amount="3500.000000" ageInPeriods="0.444447"/>
+            </batches>
+            <metadata farmId="1" location="Sod Roll Storage"/>
+        </container>
+    </containers>
+    <statistics totalExpired="0"/>
+</freshData>

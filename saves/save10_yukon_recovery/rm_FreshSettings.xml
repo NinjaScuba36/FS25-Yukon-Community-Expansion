@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<freshSettings version="2">
+    <global>
+        <setting name="overviewSortBy" value="fillType"/>
+        <setting name="overviewExpiryHours" value="24"/>
+    </global>
+</freshSettings>
