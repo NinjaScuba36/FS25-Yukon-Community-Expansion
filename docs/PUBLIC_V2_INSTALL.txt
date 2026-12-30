@@ -1,0 +1,40 @@
+YUKON RECOVERY - Save 10, public version v2
+FS25 - RGC Yukon Valley 16x - Mod for Farming Simulator
+========================================================
+
+A fresh start in a storm-wrecked Yukon Valley: $100,000, no land, no vehicles.
+There are 97 worn salvage machines to buy and repair, and logs, washouts and
+rock falls across the back roads. Lot 47 is the Yukon Northern Outpost, a
+whole-island FED production base reached by a causeway. Every sell point on
+the island pays the best price on the map plus 15%.
+
+WHAT YOU NEED
+- Farming Simulator 25 (PC). No paid DLC is required.
+- The map: RGC Yukon Valley 16x - https://realisticgamingcrew.itch.io/yukon-valley-16x
+- Every mod in REQUIRED_MODS.md (126 mods, about 7 GB). 19 Yukon mods
+  are included in the "mods" folder of this download. Get the rest from
+  GIANTS ModHub, itch.io or the author: search for the Title shown in the list.
+- FED Production Pack 3.3.0.0 or newer. The Lot 47 buildings use it.
+
+INSTALL
+1. Install the map and every mod in REQUIRED_MODS.md into:
+      Documents\My Games\FarmingSimulator2025\mods
+2. Copy the zips from this download's "mods" folder into the same folder.
+   Leave them as .zip files. Do not unzip them.
+3. Copy the "savegame10" folder into:
+      Documents\My Games\FarmingSimulator2025\
+   If slot 10 is in use, rename the folder to a free slot first, for example
+   savegame15. Keep the file yukonOutpost.xml inside it.
+4. Start FS25 and load "Yukon Recovery". The first load is long while the
+   terrain rebuilds and the outpost roads and logs are laid. Save once after
+   the "Back country laid down" message.
+
+DIFFERENCES FROM NINJASCUBA'S STREAM SAVE
+- The Yukon Northern Industries sell points (Defence Logistics, Bullion,
+  Jewellery and others) are replaced by "Sell Everything XL" sell points in
+  the same spots, because that mod includes third-party assets that can't be
+  shared. On Lot 47 they still pay the outpost top price.
+- One rock crusher and one DLC garage were removed, so no paid DLC is needed.
+
+Not affiliated with GIANTS Software or Realistic Gaming Crew.
+Free to download. Do not re-upload or sell.

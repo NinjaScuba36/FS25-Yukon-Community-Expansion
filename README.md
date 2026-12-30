@@ -2,7 +2,7 @@
 
 An independently developed, free community expansion for Farming Simulator 25 and RGC's Yukon Valley 16x. The goal is a believable northern industrial town, with accessible deliveries, coherent production chains, and a small installation footprint.
 
-**Status: public development repository. Playable save: [Yukon Recovery — Save 10](https://github.com/NinjaScuba36/FS25-Yukon-Community-Expansion/releases/tag/save10-v1) (needs the mods in its required list).** No affiliation with or endorsement by RGC or GIANTS Software is implied. Mod for Farming Simulator.
+**Status: public development repository.** **Download the playable save: [Yukon Recovery — public v2](https://github.com/NinjaScuba36/FS25-Yukon-Community-Expansion/releases/latest)** (needs the mods in [its required list](manifests/PUBLIC_V2_REQUIRED_MODS.md); no paid DLC). No affiliation with or endorsement by RGC or GIANTS Software is implied. Mod for Farming Simulator.
 
 ## Design direction
 
