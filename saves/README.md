@@ -1,5 +1,10 @@
 # Saves
 
+> [!WARNING]
+> **Single player only. Not tested on multiplayer or dedicated servers.**
+> These saves and mods have only ever been run solo. Most of the Yukon mods are marked single-player only, so the game won't offer them in multiplayer. Some of the others are marked multiplayer-capable, but that has never been tested either.
+> Solo testing is also partial: not every map, mod or feature has been checked in game. Back up your saves first.
+
 ## save10_yukon_recovery — "Yukon Recovery" (Save 10)
 
 Fresh-start career on RGC Yukon Valley 16x with every world change from Save 9 kept, plus the lot 47 Yukon Northern Outpost. $100,000, no loan, no land, no vehicles. See [docs/SAVE10_GO_LIVE_HANDOFF.md](../docs/SAVE10_GO_LIVE_HANDOFF.md).

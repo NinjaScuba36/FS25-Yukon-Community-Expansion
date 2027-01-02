@@ -1,5 +1,10 @@
 # NinjaScuba — Yukon Valley Community Expansion
 
+> [!WARNING]
+> **Single player only. Not tested on multiplayer or dedicated servers.**
+> These saves and mods have only ever been run solo. Most of the Yukon mods are marked single-player only, so the game won't offer them in multiplayer. Some of the others are marked multiplayer-capable, but that has never been tested either.
+> Solo testing is also partial: not every map, mod or feature has been checked in game. Back up your saves first.
+
 An independently developed, free community expansion for Farming Simulator 25 and RGC's Yukon Valley 16x. The goal is a believable northern industrial town, with accessible deliveries, coherent production chains, and a small installation footprint.
 
 **Status: public development repository.** **Download the playable save: [Yukon Recovery — public v2](https://github.com/NinjaScuba36/FS25-Yukon-Community-Expansion/releases/latest)** (needs the mods in [its required list](manifests/PUBLIC_V2_REQUIRED_MODS.md); no paid DLC). **New: [Saves 11–15](saves/README.md#saves-1115--one-fresh-career-per-map-2026-12-30)** — fresh careers on Yukon 16x, Back Country TF, Riverbend Timbers, Yukon Back Country V2 and Mountain Gold, each with its own minimal mod list. No affiliation with or endorsement by RGC or GIANTS Software is implied. Mod for Farming Simulator.
@@ -20,6 +25,10 @@ An independently developed, free community expansion for Farming Simulator 25 an
 3. Start a new career using the supported map version and enable the expansion and its required dependencies.
 
 No purchase, donation, or subscription will be required. The goal is fewer than ten required ZIPs including the map, ideally fewer. The dependency count remains unverified.
+
+## Solo pack for Saves 11–15
+
+Pick a map in [saves/README.md](saves/README.md), get the mods in its list, and copy in our own mods from [`yukon-mods/`](yukon-mods/README.md). The maps and everyone else's mods are not included; download them from their authors.
 
 ## Development
 

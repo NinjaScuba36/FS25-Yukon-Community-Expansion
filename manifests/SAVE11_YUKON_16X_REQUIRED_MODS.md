@@ -1,5 +1,7 @@
 # Save 11 — Yukon Valley 16x — mods needed
 
+> **Single player only. Not tested on multiplayer or dedicated servers.**
+
 Generated 2026-12-30 from the save itself: every building, vehicle and object in it, the Yukon world scripts, the gold gameplay set, and each mod's own dependencies.
 
 Equipment is **not** in this list on purpose: cranes, trucks and machines are your choice. Turn on what you want in the mod screen when you load the save.
@@ -120,19 +122,19 @@ Equipment is **not** in this list on purpose: cranes, trucks and machines are yo
 | 110 | `FS25_YukonGeology` | Yukon Geology | 1.0.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 111 | `FS25_YukonGoldMinerals` | Yukon Gold Minerals - Existing Mining Integration | 1.0.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 112 | `FS25_YukonGroundFillExpansion` | Yukon Ground Fill Expansion | 1.0.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
-| 113 | `FS25_YukonMiningWater` | Yukon Mining Water Lines | 1.1.0.0 | 0.1 | gameplay script / dependency | in this repo: `yukon-mods/` |
+| 113 | `FS25_YukonMiningWater` | Yukon Mining Water Lines | 1.1.0.1 | 0.1 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 114 | `FS25_YukonNorthDivide` | Yukon North Divide - Road Recovery | 1.0.1.0 | 0.1 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 115 | `FS25_YukonNorthernIndustries` | Yukon Northern Industries | 2.2.0.0 | 58.2 | 18 buildings/objects | **not public** (includes third-party gold-mining models) — the save loads without it; its items are skipped |
-| 116 | `FS25_YukonNPCBuyers` | Yukon NPC Buyers | 1.2.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
+| 116 | `FS25_YukonNPCBuyers` | Yukon NPC Buyers | 1.2.0.2 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 117 | `FS25_YukonOutpost` | Yukon Outpost Prices | 1.0.1.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 118 | `FS25_YukonProductionLimit` | Yukon Production Limit | 1.0.1.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 119 | `FS25_YukonRockCrusher` | Yukon Rock Crusher and Mineral Separator | 1.0.0.1 | 4.4 | 1 buildings/objects | **not public** (includes third-party assets) — the save loads without it; its items are skipped |
-| 120 | `FS25_YukonSalvageYard` | Yukon Salvage Yard | 1.1.7.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
-| 121 | `FS25_YukonTownworks` | Yukon Townworks | 2.6.0.0 | 0.3 | gameplay script / dependency | in this repo: `yukon-mods/` |
+| 120 | `FS25_YukonSalvageYard` | Yukon Salvage Yard | 1.2.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
+| 121 | `FS25_YukonTownworks` | Yukon Townworks | 2.8.1.0 | 0.3 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 122 | `FS25_YukonUSDisplay` | Yukon US Display | 1.1.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 123 | `FS25_YukonValleyEconomy` | Yukon Valley Economy | 1.0.2.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 124 | `FS25_YukonWetScreen` | Klondike S7 Wet Screen | 1.0.0.0 | 4.3 | gameplay script / dependency | **not public** (includes third-party assets) — the save loads without it; its items are skipped |
-| 125 | `FS25_YukonWindfall` | Yukon Windfall | 2.8.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
+| 125 | `FS25_YukonWindfall` | Yukon Windfall | 2.10.0.0 | 0.0 | gameplay script / dependency | in this repo: `yukon-mods/` |
 | 126 | `FS25_ZYX_CrushableLimestones` | Limestone Rocks | 1.0.0.1 | 12.0 | 346 buildings/objects | download from the author / ModHub |
 | 127 | `FS25_ZYX_FillTypesPatch` | FillType Conflict Resolver | 1.0.0.0 | 0.1 | gameplay script / dependency | download from the author / ModHub |
 | 128 | `FSM_CAT_349NG_FS25` | CAT 349 Excavator | 1.0.0.0 | 86.5 | 4 vehicles/objects | download from the author / ModHub |
